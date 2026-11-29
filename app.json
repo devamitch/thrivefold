@@ -16,7 +16,7 @@
     },
     "android": {
       "package": "com.amit.thrivefold",
-      "versionCode": 20,
+      "versionCode": 22,
       "allowBackup": false,
       "icon": "./assets/images/app-icon-android-legacy.png",
       "adaptiveIcon": {
