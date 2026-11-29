@@ -62,7 +62,12 @@ class AnvaykoshAiEngine {
         maxTokens = maxTokens,
         topP = topP,
         topK = topK,
-        repeatPenalty = repeatPenalty
+        repeatPenalty = repeatPenalty,
+        contextLength = 2048,
+        numThreads = optimalThreads,
+        useMmap = true,
+        flashAttention = false,
+        batchSize = 512
       )
 
       val startTime = SystemClock.elapsedRealtime()
