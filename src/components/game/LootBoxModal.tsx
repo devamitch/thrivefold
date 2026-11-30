@@ -99,6 +99,18 @@ export function LootBoxModal({ chest, onClose }: { chest: LevelChest | null; onC
     return () => cancelAnimation(bob);
   }, [chest, reduced, bob, flip, raysOpacity, chestScale, tilt]);
 
+  const chestStyle = useAnimatedStyle(() => ({
+    transform: [{ translateY: bob.value }, { rotate: `${tilt.value}deg` }, { scale: chestScale.value }],
+  }));
+  const raysStyle = useAnimatedStyle(() => ({
+    opacity: raysOpacity.value,
+    transform: [{ rotate: `${rays.value}deg` }],
+  }));
+  const cardStyle = useAnimatedStyle(() => ({
+    opacity: flip.value < 89 ? 1 : 0,
+    transform: [{ perspective: 800 }, { rotateY: `${flip.value}deg` }],
+  }));
+
   if (!chest) return null;
   const chestArt = getChestAssets(chest.level);
   const cardArt = getCardAsset(chest.card.id);
@@ -153,18 +165,6 @@ export function LootBoxModal({ chest, onClose }: { chest: LevelChest | null; onC
 
     timerRef.current.push(t1, t2);
   };
-
-  const chestStyle = useAnimatedStyle(() => ({
-    transform: [{ translateY: bob.value }, { rotate: `${tilt.value}deg` }, { scale: chestScale.value }],
-  }));
-  const raysStyle = useAnimatedStyle(() => ({
-    opacity: raysOpacity.value,
-    transform: [{ rotate: `${rays.value}deg` }],
-  }));
-  const cardStyle = useAnimatedStyle(() => ({
-    opacity: flip.value < 89 ? 1 : 0,
-    transform: [{ perspective: 800 }, { rotateY: `${flip.value}deg` }],
-  }));
 
   return (
     <Modal visible transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
