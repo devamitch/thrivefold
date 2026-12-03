@@ -69,7 +69,15 @@
         "NSPhotoLibraryUsageDescription": "Thrivefold accesses your library to select nutrition meal photos and attach letter stamps.",
         "NSPhotoLibraryAddUsageDescription": "Thrivefold saves your exported wellness data spreadsheets, summaries, and receipts to your device.",
         "NSHealthShareUsageDescription": "Thrivefold reads your steps, heart rate, and sleep to provide mindful daily guidance.",
-        "NSHealthUpdateUsageDescription": "Thrivefold syncs completed mindful workouts and training sessions to your health records."
+        "NSHealthUpdateUsageDescription": "Thrivefold syncs completed mindful workouts and training sessions to your health records.",
+        "NSMotionUsageDescription": "Thrivefold uses motion and step data on your device to track daily movement and walking goals.",
+        "UIFileSharingEnabled": true,
+        "LSSupportsOpeningDocumentsInPlace": true,
+        "UIBackgroundModes": ["fetch", "processing"],
+        "BGTaskSchedulerPermittedIdentifiers": [
+          "com.amit.thrivefold.sync",
+          "com.amit.thrivefold.modeldownload"
+        ]
       },
       "privacyManifests": {
         "NSPrivacyAccessedAPITypes": [

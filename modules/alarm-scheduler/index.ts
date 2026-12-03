@@ -17,12 +17,12 @@ interface AlarmSchedulerNative {
   cancelAlarm(id: string): Promise<boolean>;
 }
 
-const AlarmScheduler = Platform.OS === 'android'
+const AlarmScheduler = (Platform.OS === 'android' || Platform.OS === 'ios')
   ? requireOptionalNativeModule<AlarmSchedulerNative>('AlarmScheduler')
   : null;
 
 export async function canScheduleExactAlarms(): Promise<boolean> {
-  if (Platform.OS !== 'android' || !AlarmScheduler) return true;
+  if ((Platform.OS !== 'android' && Platform.OS !== 'ios') || !AlarmScheduler) return true;
   try {
     return await AlarmScheduler.canScheduleExactAlarms();
   } catch {
@@ -31,7 +31,7 @@ export async function canScheduleExactAlarms(): Promise<boolean> {
 }
 
 export async function requestExactAlarmPermission(): Promise<boolean> {
-  if (Platform.OS !== 'android' || !AlarmScheduler) return true;
+  if ((Platform.OS !== 'android' && Platform.OS !== 'ios') || !AlarmScheduler) return true;
   try {
     return await AlarmScheduler.requestExactAlarmPermission();
   } catch {
@@ -40,7 +40,7 @@ export async function requestExactAlarmPermission(): Promise<boolean> {
 }
 
 export async function syncNativeAlarms(alarms: NativeAlarmItem[]): Promise<boolean> {
-  if (Platform.OS !== 'android' || !AlarmScheduler) return true;
+  if ((Platform.OS !== 'android' && Platform.OS !== 'ios') || !AlarmScheduler) return true;
   try {
     return await AlarmScheduler.syncAlarms(alarms);
   } catch {
@@ -50,7 +50,7 @@ export async function syncNativeAlarms(alarms: NativeAlarmItem[]): Promise<boole
 }
 
 export async function cancelNativeAlarm(id: string): Promise<boolean> {
-  if (Platform.OS !== 'android' || !AlarmScheduler) return true;
+  if ((Platform.OS !== 'android' && Platform.OS !== 'ios') || !AlarmScheduler) return true;
   try {
     return await AlarmScheduler.cancelAlarm(id);
   } catch {

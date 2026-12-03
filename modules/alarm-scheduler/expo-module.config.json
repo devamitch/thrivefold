@@ -1,7 +1,9 @@
 {
-  "platforms": ["android"],
+  "platforms": ["android", "apple"],
   "android": {
     "modules": ["expo.modules.alarmscheduler.AlarmSchedulerModule"]
+  },
+  "apple": {
+    "modules": ["AlarmSchedulerModule"]
   }
 }
-

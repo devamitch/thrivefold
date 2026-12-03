@@ -27,7 +27,9 @@ interface StepCounterNative {
 }
 
 const native =
-  Platform.OS === 'android' ? requireOptionalNativeModule<StepCounterNative>('StepCounter') : null;
+  Platform.OS === 'android' || Platform.OS === 'ios'
+    ? requireOptionalNativeModule<StepCounterNative>('StepCounter')
+    : null;
 
-/** The hardware step counter (Android). Null where unsupported (iOS, web, no sensor module). */
+/** The hardware step counter (Android Sensor / iOS CMPedometer). Null on web or builds without native module. */
 export const StepCounter = native;

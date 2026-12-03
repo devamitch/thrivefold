@@ -175,7 +175,7 @@ interface LocalAINative {
 }
 
 const native: LocalAINative | null =
-  Platform.OS === 'android'
+  Platform.OS === 'android' || Platform.OS === 'ios'
     ? (() => {
         try {
           return requireNativeModule<LocalAINative>('LocalAI');

@@ -27,7 +27,7 @@ export interface ExpoSquircleViewProps extends ViewProps {
 }
 
 const NativeView: React.ComponentType<ExpoSquircleViewProps> | null =
-  Platform.OS === 'android'
+  Platform.OS === 'android' || Platform.OS === 'ios'
     ? (() => {
         try {
           return requireNativeView<ExpoSquircleViewProps>('ExpoSquircleView');
