@@ -4,7 +4,6 @@ import * as Notifications from 'expo-notifications';
 import { coachVoice } from '../../services/ai/coachVoice';
 import { applyKosh, pullProfile, pushProfile } from '../../services/account/profileSync';
 import { syncProgress } from '../../services/account/progressSync';
-import { brainReady, getSetupState, pendingDownload, resumeSetup, setUpBrain } from '../../services/ai/modelSetup';
 import React, { useEffect, useRef } from 'react';
 import { AppState, StyleSheet, View } from 'react-native';
 import type { ViewInstance } from 'react-native';
@@ -12,6 +11,7 @@ import { Redirect, Stack, usePathname, useRouter, type Href } from 'expo-router'
 import { restorableRoute } from '../../navigation/restore';
 
 import { useRootStore } from '../../stores/useRootStore';
+import { markProfileSyncDirty, markProgressSyncDirty, startBackgroundCoordinator } from '../../services/sync/backgroundCoordinator';
 import { flushProgressionSync } from '../../services/sync/progressionSync';
 import { syncQuestReminders } from '../../services/notifications/questReminders';
 import { AppDrawer } from '../../components/navigation/AppDrawer';
@@ -80,13 +80,21 @@ export default function AppLayout() {
       .then((r) => {
         if (r) applyKosh(r);
       })
-      .finally(() => void pushProfile());
+      .finally(() =>
+        void pushProfile().then((ok) => {
+          if (!ok) void markProfileSyncDirty(true);
+        }),
+      );
     const unsub = useRootStore.subscribe((st) => {
       const k = key(st);
       if (k === last) return;
       last = k;
       if (timer) clearTimeout(timer);
-      timer = setTimeout(() => void pushProfile(), 4000);
+      timer = setTimeout(() => {
+        void pushProfile().then((ok) => {
+          void markProfileSyncDirty(!ok);
+        });
+      }, 4000);
     });
     return () => {
       unsub();
@@ -99,12 +107,18 @@ export default function AppLayout() {
   useEffect(() => {
     let last = useRootStore.getState().rewardLedger.length;
     let timer: ReturnType<typeof setTimeout> | null = null;
-    void syncProgress();
+    void syncProgress().then((ok) => {
+      if (!ok) void markProgressSyncDirty(true);
+    });
     const unsub = useRootStore.subscribe((st) => {
       if (st.rewardLedger.length === last) return;
       last = st.rewardLedger.length;
       if (timer) clearTimeout(timer);
-      timer = setTimeout(() => void syncProgress(), 5000);
+      timer = setTimeout(() => {
+        void syncProgress().then((ok) => {
+          void markProgressSyncDirty(!ok);
+        });
+      }, 5000);
     });
     return () => {
       unsub();
@@ -112,19 +126,9 @@ export default function AppLayout() {
     };
   }, []);
 
-  // The offline brain downloads quietly in the background once, so Thrive can answer without
-  // internet. Progress shows on the coach sheet and the On-device AI screen; nothing pops up.
-  useEffect(() => {
-    const t = setTimeout(() => {
-      void brainReady().then(async (ready) => {
-        if (ready || getSetupState().phase !== 'idle') return;
-        // Continue a download paused earlier; otherwise start the light model for this phone.
-        if (await pendingDownload()) void resumeSetup();
-        else void setUpBrain();
-      });
-    }, 15_000);
-    return () => clearTimeout(t);
-  }, []);
+  // Restore installed on-device AI models, resume interrupted downloads, and keep
+  // persistent sync queues flowing across foreground transitions and network reconnects.
+  useEffect(() => startBackgroundCoordinator(), []);
 
   // Tapping a reminder (medicine, appointment, trip check-in) opens its screen.
   useEffect(() => {
