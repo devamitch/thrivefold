@@ -28,13 +28,40 @@ const UNIT_LABEL: Partial<Record<VitalKind, string>> = {
 const shortDate = (iso: string) =>
   new Date(`${iso}T12:00:00`).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
 
+const VITAL_SCOPE_TO_KIND: Record<string, VitalKind> = {
+  'read:OxygenSaturation': 'spo2_pct',
+  'read:RestingHeartRate': 'resting_hr',
+  'read:HeartRateVariabilityRmssd': 'hrv_ms',
+  'read:RespiratoryRate': 'respiratory_rate',
+  'read:BloodPressure': 'bp_systolic',
+  'read:BloodGlucose': 'glucose_mmol',
+};
+
 /**
- * Latest device-measured vitals from Health Connect (last 14 days). Hidden when there are none:
- * the phone itself measures none of these, so nothing is ever shown without a real source.
+ * Latest device-measured vitals from Health Connect (last 14 days). Hidden when there are none
+ * and no Health Connect vital scopes are connected.
  */
-export function VitalsCard({ readings, today }: { readings: DeviceReading[]; today: string }) {
+export function VitalsCard({
+  readings,
+  today,
+  healthConnectScopes,
+}: {
+  readings: DeviceReading[];
+  today: string;
+  healthConnectScopes?: string[];
+}) {
   const router = useRouter();
   const { colors, typography, spacing } = useTheme();
+
+  const grantedVitalKinds = useMemo(
+    () =>
+      new Set(
+        (healthConnectScopes ?? [])
+          .map((sc) => VITAL_SCOPE_TO_KIND[sc])
+          .filter((k): k is VitalKind => Boolean(k)),
+      ),
+    [healthConnectScopes],
+  );
 
   const rows = useMemo(() => {
     const cutoff = new Date(Date.parse(`${today}T12:00:00`) - 14 * 86_400_000);
@@ -45,14 +72,19 @@ export function VitalsCard({ readings, today }: { readings: DeviceReading[]; tod
         .reduce<DeviceReading | null>((a, r) => (!a || r.date > a.date ? r : a), null);
     return ROWS.flatMap((row) => {
       const r = latest(row.kind);
-      if (!r) return [];
+      if (!r) {
+        if (grantedVitalKinds.has(row.kind)) {
+          return [{ ...row, value: 'No recent data', when: 'Synced' }];
+        }
+        return [];
+      }
       const value =
         row.kind === 'bp_systolic'
           ? `${r.value}/${latest('bp_diastolic')?.value ?? '–'}${UNIT_LABEL.bp_systolic}`
           : `${r.value}${UNIT_LABEL[row.kind] ?? ''}`;
       return [{ ...row, value, when: r.date === today ? 'Today' : shortDate(r.date) }];
     });
-  }, [readings, today]);
+  }, [readings, today, grantedVitalKinds]);
 
   if (rows.length === 0) return null;
 

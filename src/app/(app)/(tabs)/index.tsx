@@ -138,6 +138,7 @@ export default function HomeScreen() {
       dailyGoalReached: st.dailyGoalReached,
       weightKg: st.weightKg,
       readings: st.deviceReadings,
+      healthConnect: st.healthConnect,
       hydration: st.hydration,
       waterLogs: st.waterLogs,
       activityLogs: st.activityLogs,
@@ -529,7 +530,11 @@ export default function HomeScreen() {
         />
       </View>
 
-      <VitalsCard readings={s.readings} today={today()} />
+      <VitalsCard
+        readings={s.readings}
+        today={today()}
+        healthConnectScopes={s.healthConnect?.scopes}
+      />
 
       {/* Analytics: real records only, over a week or a month. */}
       <View style={{ marginTop: spacing.lg }}>

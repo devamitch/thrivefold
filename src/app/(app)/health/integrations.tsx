@@ -434,7 +434,32 @@ export default function IntegrationsScreen() {
             {latest('exercise_minutes')
               ? row('Workouts (latest day)', `${latest('exercise_minutes')!.value} min`)
               : null}
+            {latest('hrv_ms')
+              ? row('Heart rate variability (HRV RMSSD)', `${latest('hrv_ms')!.value} ms`)
+              : null}
+            {latest('resting_hr')
+              ? row('Resting heart rate', `${latest('resting_hr')!.value} bpm`)
+              : null}
+            {latest('spo2_pct')
+              ? row('Blood oxygen (SpO₂)', `${latest('spo2_pct')!.value}%`)
+              : null}
+            {latest('respiratory_rate')
+              ? row('Breathing rate', `${latest('respiratory_rate')!.value} /min`)
+              : null}
+            {latest('bp_systolic')
+              ? row(
+                  'Blood pressure',
+                  `${latest('bp_systolic')!.value}/${latest('bp_diastolic')?.value ?? '–'} mmHg`,
+                )
+              : null}
+            {latest('glucose_mmol')
+              ? row('Blood glucose', `${latest('glucose_mmol')!.value} mmol/L`)
+              : null}
           </View>
+        ) : s.healthConnect ? (
+          <Text style={[typography.caption, { color: colors.text.muted, marginTop: spacing.sm }]}>
+            Connected. No records found in Health Connect for the last 30 days.
+          </Text>
         ) : null}
       </Card>
 
