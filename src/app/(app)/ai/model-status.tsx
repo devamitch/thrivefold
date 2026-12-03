@@ -18,9 +18,12 @@ import { Button } from '../../../components/ui/Button';
 import { Card } from '../../../components/ui/Card';
 import { ScreenContainer } from '../../../components/ui/ScreenContainer';
 import { askLocal, ensureLocalModel } from '../../../services/ai/localModel';
+import { discoverInstalledModels, removeModelRegistryEntry } from '../../../services/ai/modelRegistry';
 import { deleteImportedModel, importModelFile, listImportedModels, type ImportedModel } from '../../../services/ai/modelImport';
 import {
   cancelSetup,
+  connectPersistentModelFolder,
+  getPersistentFolderStatus,
   pauseSetup,
   resumeSetup,
   setUpBrain,
@@ -106,7 +109,10 @@ export default function ModelStatusScreen() {
 
   const [imported, setImported] = useState<ImportedModel[]>([]);
   const [importing, setImporting] = useState(false);
+  const [safStatus, setSafStatus] = useState(() => getPersistentFolderStatus());
   const refresh = async () => {
+    setSafStatus(getPersistentFolderStatus());
+    await discoverInstalledModels();
     const out: Record<string, boolean> = {};
     for (const m of MODEL_PRESETS) out[m.id] = await isModelDownloaded(m.id);
     setHave(out);
@@ -293,6 +299,46 @@ export default function ModelStatusScreen() {
       </Card>
 
       <Card style={styles.card}>
+        <View style={styles.row}>
+          <Ionicons name="folder-outline" size={20} color={colors.primary} />
+          <View style={styles.flex}>
+            <Text style={[typography.bodyBold, { color: colors.text.primary }]}>Persistent AI Model Folder</Text>
+            <Text style={[typography.caption, { color: colors.text.secondary }]}>
+              {safStatus?.connected
+                ? `Connected (${Math.round((safStatus.availableBytes ?? 0) / (1024 * 1024 * 1024))} GB free). Models here survive app uninstall and reinstall.`
+                : 'Choose a folder on your device so downloaded AI models survive uninstalls and can be reconnected after reinstall.'}
+            </Text>
+          </View>
+          <Badge
+            label={safStatus?.connected ? 'Persistent' : 'Not set'}
+            variant={safStatus?.connected ? 'success' : 'neutral'}
+          />
+        </View>
+        <Button
+          label={safStatus?.connected ? 'Reconnect / Change Folder' : 'Connect Persistent Folder'}
+          size="sm"
+          variant={safStatus?.connected ? 'outline' : 'primary'}
+          style={{ marginTop: 10 }}
+          onPress={async () => {
+            try {
+              setError(null);
+              const res = await connectPersistentModelFolder();
+              if (res.connected) {
+                await refresh();
+                setReply(
+                  res.discoveredCount > 0
+                    ? `Persistent folder connected. Restored ${res.discoveredCount} model(s) without re-downloading.`
+                    : 'Persistent folder connected. Future downloads will be saved here.',
+                );
+              }
+            } catch (e) {
+              setError(e instanceof Error ? e.message : 'Could not connect persistent folder.');
+            }
+          }}
+        />
+      </Card>
+
+      <Card style={styles.card}>
         <Text style={[typography.bodyBold, { color: colors.text.primary }]}>Your own model</Text>
         <Text style={[typography.caption, { color: colors.text.secondary }]}>
           Import a .gguf model file from this phone (llama.cpp format). It is copied once into the app and works offline.
@@ -409,6 +455,7 @@ export default function ModelStatusScreen() {
                       setState('idle');
                     }
                     await deleteLocalModel(m.id);
+                    await removeModelRegistryEntry(m.id);
                     void refresh();
                   }}
                 />

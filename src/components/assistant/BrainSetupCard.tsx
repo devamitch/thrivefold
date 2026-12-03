@@ -6,6 +6,9 @@ import { StyleSheet, Text, View } from 'react-native';
 import {
   brainReady,
   cancelSetup,
+  connectPersistentModelFolder,
+  getPersistentFolderStatus,
+  hasInstalledModel,
   pauseSetup,
   resumeSetup,
   recommendedModel,
@@ -25,15 +28,29 @@ export function BrainSetupCard({ compact = false }: { compact?: boolean }) {
   const { colors, typography } = useTheme();
   const router = useRouter();
   const [ready, setReady] = useState<boolean | null>(null);
+  const [installed, setInstalled] = useState(false);
+  const [safConnected, setSafConnected] = useState(() => Boolean(getPersistentFolderStatus()?.connected));
   const [setup, setSetup] = useState<SetupState | null>(null);
   const model = recommendedModel();
 
   useEffect(() => subscribeSetup(setSetup), []);
   useEffect(() => {
-    void brainReady().then(setReady);
+    let active = true;
+    void (async () => {
+      setSafConnected(Boolean(getPersistentFolderStatus()?.connected));
+      const hasDisk = await hasInstalledModel();
+      if (!active) return;
+      setInstalled(hasDisk);
+      const ok = hasDisk ? await brainReady() : false;
+      if (active) setReady(ok);
+    })();
+    return () => {
+      active = false;
+    };
   }, [setup?.phase]);
 
   if (!model || ready === null || ready || setup?.phase === 'ready') return null;
+  if (installed && setup?.phase !== 'failed' && setup?.phase !== 'loading') return null;
   const busy =
     setup?.phase === 'downloading' || setup?.phase === 'verifying' || setup?.phase === 'loading';
   const pct = Math.round((setup?.progress ?? 0) * 100);
@@ -102,6 +119,23 @@ export function BrainSetupCard({ compact = false }: { compact?: boolean }) {
               size="sm"
               onPress={() => void setUpBrain(model)}
             />
+            {!safConnected ? (
+              <Button
+                label="Connect Model Folder"
+                size="sm"
+                variant="outline"
+                onPress={() => {
+                  void connectPersistentModelFolder().then(async (res) => {
+                    if (res.connected) {
+                      setSafConnected(true);
+                      const hasDisk = await hasInstalledModel();
+                      setInstalled(hasDisk);
+                      if (hasDisk) setReady(await brainReady());
+                    }
+                  });
+                }}
+              />
+            ) : null}
             <Button
               label="Use Cloud Key (BYOK)"
               size="sm"
