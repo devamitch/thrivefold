@@ -1,8 +1,8 @@
-jest.mock('../../modules/pose-landmarker/food', () => ({ resizeForUpload: jest.fn() }));
+jest.mock('@/modules/pose-landmarker/food', () => ({ resizeForUpload: jest.fn() }));
 jest.mock('expo-file-system/legacy', () => ({}));
-jest.mock('../../src/services/supabase/supabaseClient', () => ({ supabase: null }));
+jest.mock('@/services/supabase/supabaseClient', () => ({ supabase: null }));
 
-import { timeFromTiming } from '../../src/services/documents/docReader';
+import { timeFromTiming } from '@/services/documents/docReader';
 
 describe('prescription timing to reminder times', () => {
   it.each([

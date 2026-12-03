@@ -3,7 +3,7 @@ import {
   evaluateMindset,
   profileUserBehavior,
   type CheckInRecord,
-} from '../../src/domain/ai/userProfiler';
+} from '@/domain/ai/userProfiler';
 
 describe('userProfiler', () => {
   test('determines morning chronotype correctly', () => {

@@ -1,4 +1,4 @@
-import { format12Hour, parseRoutineRequest, parseTime, routineTimes, to24Hour } from '../../src/domain/routines';
+import { format12Hour, parseRoutineRequest, parseTime, routineTimes, to24Hour } from '@/domain/routines';
 
 describe('routines', () => {
   it('converts between 12-hour AM/PM and 24-hour formats', () => {

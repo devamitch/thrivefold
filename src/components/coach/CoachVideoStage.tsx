@@ -19,7 +19,7 @@ import { PressableScale } from '../ui/PressableScale';
 import { Button } from '../ui/Button';
 import { CoachGlass } from '../workout/CoachGlass';
 import { YouTubePlayer, type YouTubePlayerHandle } from '../workout/YouTubePlayer';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 export type VideoDisplayMode = 'fullscreen' | 'pip' | 'minimized' | 'hidden';
 

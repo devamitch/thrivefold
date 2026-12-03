@@ -3,8 +3,8 @@ import { useRouter, type Href } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { Card } from '../ui/Card';
 import { Header } from '../ui/Header';

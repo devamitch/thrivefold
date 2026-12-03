@@ -1,29 +1,29 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Text, StyleSheet, TextInput, View } from 'react-native';
 import { Image } from 'expo-image';
-import { watchHref } from '../../../../content/exerciseVideos';
+import { watchHref } from '@/content/exerciseVideos';
 import { Link, useLocalSearchParams, useRouter, type Href } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSuccess } from '../../../../services/haptics';
+import { hapticSuccess } from '@/services/haptics';
 
-import { ScreenWrapper } from '../../../../components/ui/ScreenWrapper';
-import { Header } from '../../../../components/ui/Header';
-import { Card } from '../../../../components/ui/Card';
-import { Button } from '../../../../components/ui/Button';
-import { Chip } from '../../../../components/ui/Chip';
-import { useTheme } from '../../../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../../../utils/illustrationResolver';
-import { useRootStore, useShallow } from '../../../../stores/useRootStore';
-import { formatLocalDate } from '../../../../domain/calendar/universalCalendarEngine';
-import { writeWorkoutToHealthConnect } from '../../../../services/integrations/healthConnect';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Header } from '@/components/ui/Header';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { Chip } from '@/components/ui/Chip';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { writeWorkoutToHealthConnect } from '@/services/integrations/healthConnect';
 import {
   exerciseById,
   planById,
   suggestNext,
   type LoggedSet,
-} from '../../../../domain/fitness/workouts';
-import { PressableScale } from '../../../../components/ui/PressableScale';
+} from '@/domain/fitness/workouts';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 type Draft = Record<string, { value: string; weight: string; done: boolean }[]>;
 

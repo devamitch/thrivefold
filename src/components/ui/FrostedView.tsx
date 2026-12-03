@@ -19,7 +19,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 export type FrostTone = 'surface' | 'canvas' | 'dark';
 

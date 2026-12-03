@@ -1,4 +1,4 @@
-import { mergeBackup } from '../../src/domain/privacy/backupMerge';
+import { mergeBackup } from '@/domain/privacy/backupMerge';
 
 describe('mergeBackup', () => {
   it('fills empty fields and adds missing list items without overwriting', () => {

@@ -1,4 +1,4 @@
-import { EMPTY_KOSH, koshCompleteness, mergeKosh, splitList } from '../../src/domain/account/koshProfile';
+import { EMPTY_KOSH, koshCompleteness, mergeKosh, splitList } from '@/domain/account/koshProfile';
 
 describe('kosh profile', () => {
   it('splits and de-duplicates lists', () => {

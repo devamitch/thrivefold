@@ -1,5 +1,5 @@
-import type { OnboardingAnswers } from '../../stores/slices/appSlice';
-import { ProductExperience } from '../../theme/tokens';
+import type { OnboardingAnswers } from '@/stores/slices/appSlice';
+import { ProductExperience } from '@/theme/tokens';
 
 // Plain goals; each one steers which kinds of quests come first (see GOAL_FAMILIES).
 export const SHARED_GOALS = [

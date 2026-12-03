@@ -3,8 +3,8 @@ import { Link, type Href } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { hoursUntil, type ServerLetter } from '../../services/supabase/letters';
-import { useTheme } from '../../theme/useTheme';
+import { hoursUntil, type ServerLetter } from '@/services/supabase/letters';
+import { useTheme } from '@/theme/useTheme';
 import { Badge } from '../ui/Badge';
 import { PressableScale } from '../ui/PressableScale';
 import { SquircleSurface } from '../ui/SquircleSurface';

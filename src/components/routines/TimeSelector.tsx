@@ -2,8 +2,8 @@ import React, { useEffect, useRef } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 
-import { hapticLight } from '../../services/haptics/hapticFeedback';
-import { useTheme } from '../../theme/useTheme';
+import { hapticLight } from '@/services/haptics/hapticFeedback';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from '../ui/PressableScale';
 import { ITEM_H, VISIBLE_ROWS, WheelPicker } from './WheelPicker';
 

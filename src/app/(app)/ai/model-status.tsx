@@ -9,17 +9,17 @@ import {
   getRecommendedModel,
   isModelDownloaded,
   type ModelPreset,
-} from '../../../../modules/local-ai';
-import { anvayFtsStore } from '../../../services/local-ai/search/anvayFtsStore';
-import { BrainSetupCard } from '../../../components/assistant/BrainSetupCard';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { askLocal, ensureLocalModel } from '../../../services/ai/localModel';
-import { discoverInstalledModels, removeModelRegistryEntry } from '../../../services/ai/modelRegistry';
-import { deleteImportedModel, importModelFile, listImportedModels, type ImportedModel } from '../../../services/ai/modelImport';
+} from '@/modules/local-ai';
+import { anvayFtsStore } from '@/services/local-ai/search/anvayFtsStore';
+import { BrainSetupCard } from '@/components/assistant/BrainSetupCard';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { askLocal, ensureLocalModel } from '@/services/ai/localModel';
+import { discoverInstalledModels, removeModelRegistryEntry } from '@/services/ai/modelRegistry';
+import { deleteImportedModel, importModelFile, listImportedModels, type ImportedModel } from '@/services/ai/modelImport';
 import {
   cancelSetup,
   connectPersistentModelFolder,
@@ -29,9 +29,9 @@ import {
   setUpBrain,
   subscribeSetup,
   type SetupState,
-} from '../../../services/ai/modelSetup';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/ai/modelSetup';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 type StreamProbe = {
   ttftMs: number | null;

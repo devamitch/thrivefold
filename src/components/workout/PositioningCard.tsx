@@ -6,8 +6,8 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { FramingCue } from '../../domain/pose/movement';
-import { useTheme } from '../../theme/useTheme';
+import type { FramingCue } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from '../ui/PressableScale';
 import { CoachGlass } from '../workout/CoachGlass';
 

@@ -12,9 +12,9 @@
 import * as DocumentPicker from 'expo-document-picker';
 import * as ImagePicker from 'expo-image-picker';
 
-import { LocalAI, scriptForLanguage, type ExtractedDocument } from '../../../modules/local-ai';
-import { useRootStore } from '../../stores/useRootStore';
-import { hashText } from '../../domain/assistant/appKnowledge';
+import { LocalAI, scriptForLanguage, type ExtractedDocument } from '@/modules/local-ai';
+import { useRootStore } from '@/stores/useRootStore';
+import { hashText } from '@/domain/assistant/appKnowledge';
 import { thriveRag } from '../local-ai/rag/thriveRag';
 import { globalVoiceController } from '../voice/globalVoiceController';
 

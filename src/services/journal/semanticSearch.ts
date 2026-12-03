@@ -2,8 +2,8 @@
  * Search journal entries by meaning, on the phone (MediaPipe Text Embedder, Universal Sentence
  * Encoder). Embeddings are cached in memory per entry for this session and never stored or sent.
  */
-import { MediaPipeTools, cosine } from '../../../modules/pose-landmarker/tools';
-import type { JournalEntry } from '../../stores/slices/healthSlice';
+import { MediaPipeTools, cosine } from '@/modules/pose-landmarker/tools';
+import type { JournalEntry } from '@/stores/slices/healthSlice';
 
 const cache = new Map<string, number[]>();
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { StyleProp, StyleSheet, Text, TextInput, TextInputProps, TextStyle, ViewStyle, View } from 'react-native';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { SquircleSurface } from './SquircleSurface';
 
 export interface TextFieldProps extends TextInputProps {

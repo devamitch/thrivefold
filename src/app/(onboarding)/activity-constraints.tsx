@@ -1,14 +1,14 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { useRouter } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { PressableScale } from '../../components/ui/PressableScale';
-import { OnboardingScaffold } from '../../components/onboarding/OnboardingScaffold';
-import { Chip } from '../../components/ui/Chip';
-import { constraintsFor, ROUTINE_LENGTHS } from '../../domain/onboarding/options';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { OnboardingScaffold } from '@/components/onboarding/OnboardingScaffold';
+import { Chip } from '@/components/ui/Chip';
+import { constraintsFor, ROUTINE_LENGTHS } from '@/domain/onboarding/options';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 export default function ActivityConstraintsScreen() {
   const router = useRouter();

@@ -1,5 +1,5 @@
-import { buildTable, GUIDES, matchMedicine, parseChatAction, type TableInput } from '../../src/domain/assistant/chatActions';
-import { storeDocs, type StoreDocsInput } from '../../src/domain/assistant/appKnowledge';
+import { buildTable, GUIDES, matchMedicine, parseChatAction, type TableInput } from '@/domain/assistant/chatActions';
+import { storeDocs, type StoreDocsInput } from '@/domain/assistant/appKnowledge';
 
 jest.mock('react-native', () => ({
   Platform: { OS: 'android' },
@@ -133,9 +133,9 @@ describe('chat attachments', () => {
   // The service imports native modules; the pure helpers are tested with light mocks.
   jest.mock('expo-document-picker', () => ({}));
   jest.mock('expo-image-picker', () => ({}));
-  jest.mock('../../modules/local-ai', () => ({ LocalAI: {} }));
-  jest.mock('../../src/services/local-ai/rag/thriveRag', () => ({ thriveRag: {} }));
-  jest.mock('../../src/services/voice/globalVoiceController', () => ({ globalVoiceController: {} }));
+  jest.mock('@/modules/local-ai', () => ({ LocalAI: {} }));
+  jest.mock('@/services/local-ai/rag/thriveRag', () => ({ thriveRag: {} }));
+  jest.mock('@/services/voice/globalVoiceController', () => ({ globalVoiceController: {} }));
 
   it('recognises the kind of a picked file', () => {
     const { kindOf } = require('../../src/services/assistant/chatAttachments');

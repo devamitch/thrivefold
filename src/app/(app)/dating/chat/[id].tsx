@@ -4,15 +4,15 @@ import { useLocalSearchParams, useRouter, type Href } from 'expo-router';
 import React, { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { ChipComposer } from '../../../../components/dating/ChipComposer';
-import { AppBottomSheetModal } from '../../../../components/ui/AppBottomSheetModal';
-import { Button } from '../../../../components/ui/Button';
-import { Card } from '../../../../components/ui/Card';
-import { Chip } from '../../../../components/ui/Chip';
-import { Header } from '../../../../components/ui/Header';
-import { PressableScale } from '../../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { ChipComposer } from '@/components/dating/ChipComposer';
+import { AppBottomSheetModal } from '@/components/ui/AppBottomSheetModal';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import {
   REPORT_LABEL,
   datingErrorText,
@@ -25,9 +25,9 @@ import {
   useReportDatingConversation,
   useSendDatingMessage,
   type DatingReportCategory,
-} from '../../../../services/supabase/dating';
-import { useRootStore } from '../../../../stores/useRootStore';
-import { useTheme } from '../../../../theme/useTheme';
+} from '@/services/supabase/dating';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** One dating conversation: card messages, end it, block or report. */
 export default function DatingChatScreen() {

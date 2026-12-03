@@ -3,15 +3,15 @@ import { Image } from 'expo-image';
 import { useEffect, useState } from 'react';
 import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import { GestureHandlerRootView, Touchable } from 'react-native-gesture-handler';
-import { hapticLight, hapticMedium, hapticSuccess } from '../../../services/haptics';
+import { hapticLight, hapticMedium, hapticSuccess } from '@/services/haptics';
 
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { useTheme } from '../../../theme/useTheme';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { useTheme } from '@/theme/useTheme';
 
 interface MemoryCard {
   id: number;

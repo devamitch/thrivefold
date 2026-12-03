@@ -2,24 +2,24 @@ import { Link, useRouter, type Href } from 'expo-router';
 import React, { useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Chip } from '../../../components/ui/Chip';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SettingsRow } from '../../../components/ui/SettingsRow';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { TextField } from '../../../components/ui/TextField';
-import { policyConfig } from '../../../domain/policy/engine';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SettingsRow } from '@/components/ui/SettingsRow';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { TextField } from '@/components/ui/TextField';
+import { policyConfig } from '@/domain/policy/engine';
 import {
   communityErrorText,
   useCommunities,
   useCreateCommunity,
   useMyMemberships,
   useServerGates,
-} from '../../../services/supabase/queries';
-import { isBackendConfigured } from '../../../services/supabase/supabaseClient';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/supabase/queries';
+import { isBackendConfigured } from '@/services/supabase/supabaseClient';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const TOPICS = ['Gym partners', 'Therapy and support', 'Meditation', 'Aerobics', 'Sports', 'Running', 'Yoga'] as const;
 const JOIN_AT = policyConfig.progressionGates.join_community;

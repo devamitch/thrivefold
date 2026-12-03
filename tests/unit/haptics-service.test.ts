@@ -54,8 +54,8 @@ import {
   hapticWarning,
   hapticError,
   triggerHaptic,
-} from '../../src/services/haptics/hapticFeedback';
-import { useRootStore } from '../../src/stores/useRootStore';
+} from '@/services/haptics/hapticFeedback';
+import { useRootStore } from '@/stores/useRootStore';
 
 describe('Haptics Service', () => {
   beforeEach(() => {

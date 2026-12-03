@@ -1,6 +1,6 @@
 import React from 'react';
 import { StyleProp, ViewStyle } from 'react-native';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from './PressableScale';
 import { SquircleSurface } from './SquircleSurface';
 

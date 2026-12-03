@@ -4,15 +4,15 @@ import { useRouter, type Href } from 'expo-router';
 import React, { useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { analyzePortrait, portraitVisionAvailable } from '../../../../modules/pose-landmarker/portrait';
-import { CameraCapture } from '../../../components/camera/CameraCapture';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { TextField } from '../../../components/ui/TextField';
+import { analyzePortrait, portraitVisionAvailable } from '@/modules/pose-landmarker/portrait';
+import { CameraCapture } from '@/components/camera/CameraCapture';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { TextField } from '@/components/ui/TextField';
 import {
   analyseBody,
   analyseColours,
@@ -23,14 +23,14 @@ import {
   type ColourResult,
   type FaceResult,
   type PostureResult,
-} from '../../../domain/vision/portrait';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { askLocal } from '../../../services/ai/localModel';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { CoachGuide } from '../../../components/beta/CoachGuide';
+} from '@/domain/vision/portrait';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { askLocal } from '@/services/ai/localModel';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { CoachGuide } from '@/components/beta/CoachGuide';
 
 const SHAPE_LABEL: Record<FaceResult['shape'], string> = {
   oval: 'Oval',

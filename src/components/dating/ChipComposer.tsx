@@ -1,10 +1,10 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection } from '../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 import React, { useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { APPROVED_CHIPS, type ChipCategory } from '../../domain/chips/catalog';
-import { useTheme } from '../../theme/useTheme';
+import { APPROVED_CHIPS, type ChipCategory } from '@/domain/chips/catalog';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
 import { PressableScale } from '../ui/PressableScale';

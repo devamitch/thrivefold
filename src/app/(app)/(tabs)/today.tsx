@@ -1,4 +1,4 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 /**
  * Today: the day's quests and points toward the daily goal, the calendar, and quick
  * routines for the selected experience.
@@ -8,13 +8,13 @@ import React, { useState, useMemo, useCallback } from 'react';
 import { Text, StyleSheet, Modal, KeyboardAvoidingView, Platform, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter, type Href } from 'expo-router';
-import { hapticSelection, hapticLight, hapticSuccess } from '../../../services/haptics';
+import { hapticSelection, hapticLight, hapticSuccess } from '@/services/haptics';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useShallow } from 'zustand/react/shallow';
 
-import { SanctuaryImageBackground } from '../../../components/ui/SanctuaryImageBackground';
-import { AssetIllustrations } from '../../../constants/assets';
-import { useTheme } from '../../../theme/useTheme';
+import { SanctuaryImageBackground } from '@/components/ui/SanctuaryImageBackground';
+import { AssetIllustrations } from '@/constants/assets';
+import { useTheme } from '@/theme/useTheme';
 import {
   ScreenContainer,
   AppHeader,
@@ -25,18 +25,18 @@ import {
   TabItem,
   Button,
   AppBottomSheetModal,
-} from '../../../components/ui';
+} from '@/components/ui';
 import {
   MonthGridView,
   SelectedDateOverviewCard,
   MultiMonthCycleForecast,
   MultiMonthForecastItem,
   CycleHistoryView,
-} from '../../../components/calendar';
-import { QuestsSection, QuestSheet, SomaticWellnessArcade } from '../../../components/game';
-import { PersonalizedNourishmentCard, AthleticCheckInCard } from '../../../components/wellness';
+} from '@/components/calendar';
+import { QuestsSection, QuestSheet, SomaticWellnessArcade } from '@/components/game';
+import { PersonalizedNourishmentCard, AthleticCheckInCard } from '@/components/wellness';
 
-import { useRootStore, PersonalCalendarEvent } from '../../../stores/useRootStore';
+import { useRootStore, PersonalCalendarEvent } from '@/stores/useRootStore';
 import {
   generateMonthGrid,
   generateDayAgenda,
@@ -46,11 +46,11 @@ import {
   formatLocalDate,
   parseLocalDate,
   CalendarEvent,
-} from '../../../domain/calendar/universalCalendarEngine';
-import { currentLevelProgress } from '../../../domain/game/gameCatalogService';
-import { useAgendaSources } from '../../../hooks/useAgendaSources';
-import { routeForEvent } from '../../../navigation/eventRoutes';
-import { PHASE_CONFIG, computeAdvancedCycleMetrics } from '../../../domain/health/cycleCalculations';
+} from '@/domain/calendar/universalCalendarEngine';
+import { currentLevelProgress } from '@/domain/game/gameCatalogService';
+import { useAgendaSources } from '@/hooks/useAgendaSources';
+import { routeForEvent } from '@/navigation/eventRoutes';
+import { PHASE_CONFIG, computeAdvancedCycleMetrics } from '@/domain/health/cycleCalculations';
 
 type ActiveTab = 'quests' | 'calendar' | 'arcade' | 'forecast' | 'recovery';
 

@@ -8,7 +8,7 @@ import { StyleSheet } from 'react-native';
 
 import { PressableScale } from '../ui/PressableScale';
 import { CoachGlass } from '../workout/CoachGlass';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 interface GlassButtonProps {
   icon: keyof typeof Ionicons.glyphMap;

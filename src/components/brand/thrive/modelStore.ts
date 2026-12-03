@@ -19,7 +19,7 @@
 import * as FileSystem from 'expo-file-system/legacy';
 import * as Network from 'expo-network';
 import * as Crypto from 'expo-crypto';
-import { asyncKeyValueStorage as storage } from '../../../stores/persistStorage';
+import { asyncKeyValueStorage as storage } from '@/stores/persistStorage';
 
 export interface ModelSpec {
   id: string; // e.g. 'emotion-fer-int8'

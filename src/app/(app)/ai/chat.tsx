@@ -3,16 +3,16 @@ import React, { useRef, useState } from 'react';
 import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { ScrollViewInstance } from 'react-native';
 
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { TextField } from '../../../components/ui/TextField';
-import { aiErrorText, askThrive, type ChatTurn } from '../../../services/ai/cloudChat';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { TextField } from '@/components/ui/TextField';
+import { aiErrorText, askThrive, type ChatTurn } from '@/services/ai/cloudChat';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const STARTERS = [
   'Help me plan a calmer evening',

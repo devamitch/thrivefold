@@ -8,7 +8,7 @@ import {
   normalize,
   pursuitDirectionH,
   pursuitDirectionOrbit,
-} from '../../src/domain/vision/gaze';
+} from '@/domain/vision/gaze';
 
 const blend = (o: Partial<Record<string, number>>) => ({
   eyeLookInLeft: 0, eyeLookOutLeft: 0, eyeLookUpLeft: 0, eyeLookDownLeft: 0,

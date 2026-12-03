@@ -8,7 +8,7 @@ import {
   streakMultiplier,
   TIER_COST,
   withStreak,
-} from '../../src/domain/game/rewards';
+} from '@/domain/game/rewards';
 
 describe('gem rewards', () => {
   it('pays once per item per day and stops at the daily cap', () => {

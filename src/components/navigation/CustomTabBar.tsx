@@ -24,11 +24,11 @@ import Animated, {
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { ClipPath, Defs, Path } from 'react-native-svg';
-import { hapticMedium, hapticSelection } from '../../services/haptics';
-import { globalVoiceController } from '../../services/voice/globalVoiceController';
+import { hapticMedium, hapticSelection } from '@/services/haptics';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
 import { AnvayCompanion } from '../brand/AnvayCompanion';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from '../ui/PressableScale';
 
 import {
@@ -38,8 +38,8 @@ import {
   useScrollAwareTabBar,
 } from './useScrollAwareDock';
 
-import { getExperienceIcons } from '../../theme/icons';
-import { useLayout } from '../../theme/layout';
+import { getExperienceIcons } from '@/theme/icons';
+import { useLayout } from '@/theme/layout';
 
 type OrbMood = 'idle' | 'listening' | 'thinking' | 'speaking' | 'success' | 'error';
 const ORB_LABEL: Record<OrbMood, string> = {

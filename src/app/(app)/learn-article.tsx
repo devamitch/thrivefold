@@ -5,16 +5,16 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown, useReducedMotion } from 'react-native-reanimated';
 
-import { useCoach } from '../../components/assistant/CoachProvider';
-import { AppHeader } from '../../components/ui/AppHeader';
-import { Badge } from '../../components/ui/Badge';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { ARTICLES, articlesFor } from '../../content/learn';
-import { speakCoachLine, stopCoachSpeech } from '../../services/ai/coachVoiceService';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
-import { getArticleIllustration } from '../../utils/illustrationResolver';
+import { useCoach } from '@/components/assistant/CoachProvider';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { ARTICLES, articlesFor } from '@/content/learn';
+import { speakCoachLine, stopCoachSpeech } from '@/services/ai/coachVoiceService';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { getArticleIllustration } from '@/utils/illustrationResolver';
 
 /** One Learn article: read, listen, ask the coach, mark read, watch videos, related reading. */
 export default function LearnArticleScreen() {

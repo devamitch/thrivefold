@@ -2,9 +2,9 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import type { Baseline } from '../../domain/game/setupProfile';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import type { Baseline } from '@/domain/game/setupProfile';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Chip } from '../ui/Chip';
 
 type Question<K extends keyof Baseline> = {

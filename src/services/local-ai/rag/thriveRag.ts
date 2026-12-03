@@ -11,10 +11,10 @@
  */
 import type { Embeddings, GetResult, LLM, Message, QueryResult, VectorStore } from 'react-native-rag';
 
-import { LocalAI } from '../../../../modules/local-ai';
-import { bestFileLines, type FileLine } from '../../../domain/ai/fileEvidence';
-import { isConversationRecallQuery } from '../../../domain/ai/localRetrieval';
-import { asyncKeyValueStorage } from '../../../stores/persistStorage';
+import { LocalAI } from '@/modules/local-ai';
+import { bestFileLines, type FileLine } from '@/domain/ai/fileEvidence';
+import { isConversationRecallQuery } from '@/domain/ai/localRetrieval';
+import { asyncKeyValueStorage } from '@/stores/persistStorage';
 import { answerWithHybridRag, retrieveHybridEvidence, type RagEvidenceHit, type RagResponse } from './hybridRagPipeline';
 import { knowledgeStore, type KnowledgeDocument } from './knowledgeStore';
 import { anvayFtsStore, type FtsSearchHit, type FtsBenchmarkResult } from '../search/anvayFtsStore';

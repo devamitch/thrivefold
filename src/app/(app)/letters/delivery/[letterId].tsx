@@ -3,11 +3,11 @@ import { Link, useLocalSearchParams, useRouter, type Href } from 'expo-router';
 import React, { useEffect, useRef } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { Button } from '../../../../components/ui/Button';
-import { Card } from '../../../../components/ui/Card';
-import { Header } from '../../../../components/ui/Header';
-import { ScreenWrapper } from '../../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import {
   hoursUntil,
   letterErrorText,
@@ -16,9 +16,9 @@ import {
   useLetterOutbox,
   useOpenLetter,
   usePseudonyms,
-} from '../../../../services/supabase/letters';
-import { useRootStore } from '../../../../stores/useRootStore';
-import { useTheme } from '../../../../theme/useTheme';
+} from '@/services/supabase/letters';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** One letter. Opening an arrived letter marks it read; you can reply or decline. */
 export default function LetterScreen() {

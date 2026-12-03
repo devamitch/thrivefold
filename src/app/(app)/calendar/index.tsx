@@ -1,27 +1,27 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection } from '../../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 import { useRouter, type Href } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader, HeaderIconButton } from '../../../components/ui/AppHeader';
-import { Chip } from '../../../components/ui/Chip';
-import { DatePickerModal } from '../../../components/ui/DatePickerModal';
-import { PersonalEventModal } from '../../../components/ui/PersonalEventModal';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { AppHeader, HeaderIconButton } from '@/components/ui/AppHeader';
+import { Chip } from '@/components/ui/Chip';
+import { DatePickerModal } from '@/components/ui/DatePickerModal';
+import { PersonalEventModal } from '@/components/ui/PersonalEventModal';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import {
   formatLocalDate,
   generateDayAgenda,
   generateMonthGrid,
   parseLocalDate,
   type CalendarEvent,
-} from '../../../domain/calendar/universalCalendarEngine';
-import { useAgendaSources } from '../../../hooks/useAgendaSources';
-import { routeForEvent } from '../../../navigation/eventRoutes';
-import { useRootStore, useShallow, type PersonalCalendarEvent } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/domain/calendar/universalCalendarEngine';
+import { useAgendaSources } from '@/hooks/useAgendaSources';
+import { routeForEvent } from '@/navigation/eventRoutes';
+import { useRootStore, useShallow, type PersonalCalendarEvent } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 type Mode = 'day' | 'week' | 'month' | 'year' | 'agenda';
 const MODES: { id: Mode; label: string }[] = [

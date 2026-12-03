@@ -2,16 +2,16 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { AppBottomSheetModal } from '../ui/AppBottomSheetModal';
 import { Card } from '../ui/Card';
 import { Chip } from '../ui/Chip';
 import { MetricBarChart } from './MetricBarChart';
-import { getWeeklyCalorieBars } from '../../domain/analytics/dashboardAnalytics';
-import { activeCalories, type CalorieBreakdown } from '../../domain/activity/calories';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import type { DeviceReading } from '../../domain/interop/readings';
-import { stepsByDate } from '../../domain/interop/readings';
+import { getWeeklyCalorieBars } from '@/domain/analytics/dashboardAnalytics';
+import { activeCalories, type CalorieBreakdown } from '@/domain/activity/calories';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import type { DeviceReading } from '@/domain/interop/readings';
+import { stepsByDate } from '@/domain/interop/readings';
 
 interface Props {
   visible: boolean;

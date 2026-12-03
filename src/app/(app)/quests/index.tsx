@@ -1,14 +1,14 @@
 import { View } from 'react-native';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useEffect, useMemo, useState } from 'react';
 
 
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { QuestsSection } from '../../../components/game/QuestsSection';
-import { QuestSheet } from '../../../components/game/QuestSheet';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { currentLevelProgress } from '../../../domain/game/gameCatalogService';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { QuestsSection } from '@/components/game/QuestsSection';
+import { QuestSheet } from '@/components/game/QuestSheet';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { currentLevelProgress } from '@/domain/game/gameCatalogService';
 
 /** Today's quest board: level, points toward the daily goal and the day's quests. */
 export default function QuestsScreen() {

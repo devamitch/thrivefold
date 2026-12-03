@@ -1,16 +1,16 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { useRouter } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { OnboardingScaffold } from '../../components/onboarding/OnboardingScaffold';
-import { Card } from '../../components/ui/Card';
-import { Icon, IconName } from '../../components/ui/Icon';
-import { useRootStore } from '../../stores/useRootStore';
-import { suggestedExperience } from '../../domain/account/googleProfile';
-import { ProductExperience } from '../../theme/tokens';
-import { TERMS_VERSION } from '../../domain/legal/terms';
-import { useTheme } from '../../theme/useTheme';
+import { OnboardingScaffold } from '@/components/onboarding/OnboardingScaffold';
+import { Card } from '@/components/ui/Card';
+import { Icon, IconName } from '@/components/ui/Icon';
+import { useRootStore } from '@/stores/useRootStore';
+import { suggestedExperience } from '@/domain/account/googleProfile';
+import { ProductExperience } from '@/theme/tokens';
+import { TERMS_VERSION } from '@/domain/legal/terms';
+import { useTheme } from '@/theme/useTheme';
 
 const EXPERIENCES: { id: ProductExperience; title: string; desc: string; icon: IconName }[] = [
   {

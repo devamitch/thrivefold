@@ -4,11 +4,11 @@
  * memories; never sign-in details) and the coach conversation go into Thrive RAG, where hybrid retrieval
  * (keywords plus vectors) finds them. Only changed documents are replaced; nothing leaves the phone.
  */
-import { ARTICLES } from '../../content/learn';
-import { chatDoc, hashText, learnDocs, recentDaysDoc, screensDoc, storeDocs, type KnowledgeDoc } from '../../domain/assistant/appKnowledge';
-import { foodById } from '../../domain/nutrition/foods';
-import { DESTINATIONS } from '../../domain/search/destinations';
-import { useRootStore } from '../../stores/useRootStore';
+import { ARTICLES } from '@/content/learn';
+import { chatDoc, hashText, learnDocs, recentDaysDoc, screensDoc, storeDocs, type KnowledgeDoc } from '@/domain/assistant/appKnowledge';
+import { foodById } from '@/domain/nutrition/foods';
+import { DESTINATIONS } from '@/domain/search/destinations';
+import { useRootStore } from '@/stores/useRootStore';
 import { thriveRag } from '../local-ai/rag/thriveRag';
 import { chatStore } from './chatStore';
 

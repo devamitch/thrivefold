@@ -1,4 +1,4 @@
-import { restorableRoute, RESTORE_WINDOW_MS } from '../../src/navigation/restore';
+import { restorableRoute, RESTORE_WINDOW_MS } from '@/navigation/restore';
 
 const now = Date.parse('2026-10-26T10:00:00Z');
 const recent = new Date(now - 60_000).toISOString();

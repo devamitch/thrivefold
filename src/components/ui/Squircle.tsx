@@ -17,8 +17,8 @@ import {
   type ViewStyle,
 } from 'react-native';
 import Svg, { Defs, G, LinearGradient, Path, Stop } from 'react-native-svg';
-import { squirclePath, squircleRadius } from '../../theme/squirclePath';
-import { useTheme } from '../../theme/useTheme';
+import { squirclePath, squircleRadius } from '@/theme/squirclePath';
+import { useTheme } from '@/theme/useTheme';
 import type { SquircleShape } from './SquircleSurface';
 
 export type Stops = readonly [string, string, ...string[]] | string[];

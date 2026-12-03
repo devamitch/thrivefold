@@ -62,8 +62,8 @@ import {
   joinAsBetaTester,
   shareBetaInvite,
   THRIVEFOLD_DISTRIBUTION,
-} from '../../src/services/distribution/appDistribution';
-import { calculateCalibratedConfidence } from '../../src/services/local-ai/rag/hybridRagPipeline';
+} from '@/services/distribution/appDistribution';
+import { calculateCalibratedConfidence } from '@/services/local-ai/rag/hybridRagPipeline';
 import { Share, Linking } from 'react-native';
 
 describe('App Distribution & Sharing', () => {

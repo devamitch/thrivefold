@@ -3,8 +3,8 @@ import { useRouter, type Href } from 'expo-router';
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import type { DeviceReading, VitalKind } from '../../domain/interop/readings';
-import { useTheme } from '../../theme/useTheme';
+import type { DeviceReading, VitalKind } from '@/domain/interop/readings';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 
 const ROWS: { kind: VitalKind; label: string; icon: keyof typeof Ionicons.glyphMap }[] = [

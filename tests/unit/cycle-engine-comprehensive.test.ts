@@ -7,16 +7,16 @@ import {
   generateAgendaRange,
   deriveCyclePhaseForDate,
   getDayRangeInfo,
-  } from '../../src/domain/calendar/universalCalendarEngine';
+  } from '@/domain/calendar/universalCalendarEngine';
 import {
   getCyclePredictions,
   calculatePregnancyProgress,
   computeAdvancedCycleMetrics,
-} from '../../src/domain/health/cycleCalculations';
+} from '@/domain/health/cycleCalculations';
 import {
   CycleData,
   PersonalCalendarEvent,
-} from '../../src/stores/useRootStore';
+} from '@/stores/useRootStore';
 
 describe('Comprehensive Cycle & Universal Calendar Engine', () => {
   beforeAll(() => {

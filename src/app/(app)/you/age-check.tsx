@@ -3,19 +3,19 @@ import { useFocusEffect } from 'expo-router';
 import React, { useCallback } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import {
   ageCheckErrorText,
   useAgeCheckStatus,
   useStartAgeCheck,
   useSyncAgeVerified,
-} from '../../../services/supabase/ageCheck';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/supabase/ageCheck';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const STATUS_TEXT: Record<string, string> = {
   started: 'Your check is in progress. Finish it on the provider’s page, then come back.',

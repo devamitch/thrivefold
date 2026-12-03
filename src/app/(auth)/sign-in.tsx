@@ -16,26 +16,26 @@ import Animated, {
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { AnimatedThrivefoldMark } from '../../components/brand/AnimatedThrivefoldMark';
-import { IntroSlider } from '../../components/onboarding/IntroSlider';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { suggestedExperience } from '../../domain/account/googleProfile';
-import { TERMS_VERSION } from '../../domain/legal/terms';
+import { AnimatedThrivefoldMark } from '@/components/brand/AnimatedThrivefoldMark';
+import { IntroSlider } from '@/components/onboarding/IntroSlider';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { suggestedExperience } from '@/domain/account/googleProfile';
+import { TERMS_VERSION } from '@/domain/legal/terms';
 import {
   googleAvailable,
   pendingGoogleProfile,
   requestBirthdayAndGender,
   signInWithGoogle,
-} from '../../services/account/googleAccount';
+} from '@/services/account/googleAccount';
 import {
   applyProfile,
   profileFromGoogle,
   pullProfile,
   pushProfile,
-} from '../../services/account/profileSync';
-import { joinAsBetaTester, shareApp } from '../../services/distribution/appDistribution';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+} from '@/services/account/profileSync';
+import { joinAsBetaTester, shareApp } from '@/services/distribution/appDistribution';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const PINS = [0, 1, 2, 3, 4];
 

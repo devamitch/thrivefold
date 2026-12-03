@@ -10,23 +10,23 @@
  * - Audited action results and tool dispatch
  */
 
-import { LocalAI } from '../../../modules/local-ai';
-import { parseCommand, splitSteps, type Command } from '../../domain/assistant/commands';
-import { executeTool, type ToolExecutionResult } from '../../domain/assistant/toolRegistry';
-import { resolveScreenCapability } from '../../domain/assistant/screenRegistry';
-import { resolveLocalCoachReply } from '../../domain/coach/localCoachAI';
-import { useRootStore } from '../../stores/useRootStore';
+import { LocalAI } from '@/modules/local-ai';
+import { parseCommand, splitSteps, type Command } from '@/domain/assistant/commands';
+import { executeTool, type ToolExecutionResult } from '@/domain/assistant/toolRegistry';
+import { resolveScreenCapability } from '@/domain/assistant/screenRegistry';
+import { resolveLocalCoachReply } from '@/domain/coach/localCoachAI';
+import { useRootStore } from '@/stores/useRootStore';
 import { askThrive } from '../ai/cloudChat';
 import { runCommand as runLegacyCommand } from './runCommand';
 import { ensureLocalModel } from '../ai/localModel';
 import { brainReady, recommendedModel, setUpBrain } from '../ai/modelSetup';
 import { thriveRag } from '../local-ai/rag/thriveRag';
-import { personaFor } from '../../domain/assistant/personas';
-import { findScreenFor } from '../../domain/search/destinations';
-import { parseChatAction } from '../../domain/assistant/chatActions';
+import { personaFor } from '@/domain/assistant/personas';
+import { findScreenFor } from '@/domain/search/destinations';
+import { parseChatAction } from '@/domain/assistant/chatActions';
 import { runChatAction } from './chatActions';
 import { isGuestAccount, logCoachTurnLocally } from '../ai/aiInteractionStore';
-import { recentDaysLines, standingLines } from '../../domain/assistant/appKnowledge';
+import { recentDaysLines, standingLines } from '@/domain/assistant/appKnowledge';
 import { detectCrisisIntent } from '../ai/emergencySupport';
 import { lookupMedicine } from '../ai/medicineResearch';
 

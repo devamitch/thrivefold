@@ -23,9 +23,9 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
-import { useLayout } from '../../theme/layout';
-import { squirclePath } from '../../theme/squirclePath';
-import { useTheme } from '../../theme/useTheme';
+import { useLayout } from '@/theme/layout';
+import { squirclePath } from '@/theme/squirclePath';
+import { useTheme } from '@/theme/useTheme';
 import { useTabBarInset } from '../navigation/CustomTabBar';
 import { updateDockOnScroll, useShowChromeOnFocus } from '../navigation/useScrollAwareDock';
 import { COMPACT_HEADER_CONTENT_HEIGHT } from './DashboardHeader';

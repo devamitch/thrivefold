@@ -1,4 +1,4 @@
-import { DESTINATIONS, keywordScore } from '../../src/domain/search/destinations';
+import { DESTINATIONS, keywordScore } from '@/domain/search/destinations';
 
 const top = (q: string) => [...DESTINATIONS].sort((a, b) => keywordScore(q, b) - keywordScore(q, a))[0].route;
 

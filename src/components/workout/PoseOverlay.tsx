@@ -8,8 +8,8 @@ import {
   type SharedValue,
 } from 'react-native-reanimated';
 
-import { LM, SKELETON } from '../../domain/pose/movement';
-import { useTheme } from '../../theme/useTheme';
+import { LM, SKELETON } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
 
 const EMPTY_PATHS = {
   bones: Skia.Path.Make(),

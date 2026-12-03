@@ -10,7 +10,7 @@
  */
 
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSuccess, hapticMedium } from '../../../../services/haptics';
+import { hapticSuccess, hapticMedium } from '@/services/haptics';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { PoseCameraView, poseLandmarkerAvailable } from 'pose-landmarker';
 import React, { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -44,32 +44,32 @@ import {
   SessionComplete,
   useCoachSession,
   usePoseTracking,
-} from '../../../../components/coach';
-import { Button } from '../../../../components/ui/Button';
-import { GlassIconButton, GlassMarks } from '../../../../components/ui/GlassOrbButton';
-import { CoachGlass } from '../../../../components/workout/CoachGlass';
-import { PoseOverlay } from '../../../../components/workout/PoseOverlay';
+} from '@/components/coach';
+import { Button } from '@/components/ui/Button';
+import { GlassIconButton, GlassMarks } from '@/components/ui/GlassOrbButton';
+import { CoachGlass } from '@/components/workout/CoachGlass';
+import { PoseOverlay } from '@/components/workout/PoseOverlay';
 import {
   YouTubePlayer,
   type YouTubePlayerHandle,
-} from '../../../../components/workout/YouTubePlayer';
-import { videoFor } from '../../../../content/exerciseVideos';
+} from '@/components/workout/YouTubePlayer';
+import { videoFor } from '@/content/exerciseVideos';
 import {
   parseVoiceCommand,
   voiceCommandResponseSpeech,
   type VoiceCommand,
-} from '../../../../domain/coach/voiceCommands';
-import { exerciseById } from '../../../../domain/fitness/workouts';
-import { gestureTriggerSpeech } from '../../../../domain/pose/coachVoice';
-import { type Gesture } from '../../../../domain/pose/gestures';
-import { liveCue, summarize } from '../../../../domain/pose/movement';
-import { PoseDetectionAdapter } from '../../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { getBetaSettings } from '../../../../features/beta-lab/flags/betaFlags';
-import { speakCoach } from '../../../../services/ai/coachVoiceService';
-import { useVoiceInput } from '../../../../services/voice/useVoiceInput';
-import { useRootStore } from '../../../../stores/useRootStore';
-import { useTheme } from '../../../../theme/useTheme';
-import { useBetaEnabled } from '../../../../hooks/useBetaEnabled';
+} from '@/domain/coach/voiceCommands';
+import { exerciseById } from '@/domain/fitness/workouts';
+import { gestureTriggerSpeech } from '@/domain/pose/coachVoice';
+import { type Gesture } from '@/domain/pose/gestures';
+import { liveCue, summarize } from '@/domain/pose/movement';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { getBetaSettings } from '@/features/beta-lab/flags/betaFlags';
+import { speakCoach } from '@/services/ai/coachVoiceService';
+import { useVoiceInput } from '@/services/voice/useVoiceInput';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
 
 /** Tutorial video re-renders only when its own props change, not on every rep update. */
 const TutorialVideo = memo(YouTubePlayer);

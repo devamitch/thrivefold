@@ -5,16 +5,16 @@ import { ActivityIndicator, StyleSheet, Text, TextInput, View } from 'react-nati
 import type { TextInputInstance } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { MediaPipeTools, cosine } from '../../../modules/pose-landmarker/tools';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { parseCommand } from '../../domain/assistant/commands';
-import { DESTINATIONS, keywordScore, type Destination } from '../../domain/search/destinations';
-import { askLocal } from '../../services/ai/localModel';
-import { runCommand } from '../../services/assistant/runCommand';
-import { searchJournal } from '../../services/journal/semanticSearch';
-import { useVoiceInput } from '../../services/voice/useVoiceInput';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { MediaPipeTools, cosine } from '@/modules/pose-landmarker/tools';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { parseCommand } from '@/domain/assistant/commands';
+import { DESTINATIONS, keywordScore, type Destination } from '@/domain/search/destinations';
+import { askLocal } from '@/services/ai/localModel';
+import { runCommand } from '@/services/assistant/runCommand';
+import { searchJournal } from '@/services/journal/semanticSearch';
+import { useVoiceInput } from '@/services/voice/useVoiceInput';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 type Result = { kind: 'screen'; d: Destination; score: number } | { kind: 'record'; title: string; sub: string; route: string; icon: string; score: number };
 

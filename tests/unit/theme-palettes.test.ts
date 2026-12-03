@@ -1,4 +1,4 @@
-import { getThemeColors, menLightColors } from '../../src/theme/colors';
+import { getThemeColors, menLightColors } from '@/theme/colors';
 
 describe('palette by audience', () => {
   it('gives guests the slate ink-blue palette whatever their experience', () => {

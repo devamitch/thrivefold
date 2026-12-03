@@ -3,16 +3,16 @@ import { useRouter } from 'expo-router';
 import React, { useCallback, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { hapticSelection, hapticSuccess } from '../../../services/haptics';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { Toggle } from '../../../components/ui/Toggle';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { hapticSelection, hapticSuccess } from '@/services/haptics';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { Toggle } from '@/components/ui/Toggle';
 
 export default function VoiceCoachBetaScreen() {
   const router = useRouter();

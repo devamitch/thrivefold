@@ -1,4 +1,4 @@
-import { formatLocalDate } from '../../src/domain/calendar/universalCalendarEngine';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 
 describe('local day keys', () => {
   const tz = process.env.TZ;

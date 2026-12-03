@@ -1,4 +1,4 @@
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 import { RoutineSheet, type RoutineFormValues } from './RoutineSheet';
 
 interface AddRoutineModalProps {

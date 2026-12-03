@@ -1,9 +1,9 @@
 import React from 'react';
-import { useRootStore } from '../../stores/useRootStore';
-import { getTaskById } from '../../domain/game/gameCatalogService';
+import { useRootStore } from '@/stores/useRootStore';
+import { getTaskById } from '@/domain/game/gameCatalogService';
 import { QuestPanel } from './QuestPanel';
 import { AppBottomSheetModal } from '../ui/AppBottomSheetModal';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 export interface QuestSheetProps {
   /** The assignment to run; null hides the sheet. */

@@ -1,14 +1,14 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useState } from 'react';
 import { Text, StyleSheet, ScrollView, View } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { ScreenWrapper } from '../../../../components/ui/ScreenWrapper';
-import { Card } from '../../../../components/ui/Card';
-import { Header } from '../../../../components/ui/Header';
-import { Button } from '../../../../components/ui/Button';
-import { Badge } from '../../../../components/ui/Badge';
-import { useTheme } from '../../../../theme/useTheme';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Button } from '@/components/ui/Button';
+import { Badge } from '@/components/ui/Badge';
+import { useTheme } from '@/theme/useTheme';
 
 export default function OrganizationDetailScreen() {
   const { organizationId } = useLocalSearchParams<{ organizationId: string }>();

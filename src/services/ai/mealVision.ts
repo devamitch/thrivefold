@@ -12,10 +12,10 @@
  */
 import * as FileSystem from 'expo-file-system/legacy';
 
-import { resizeForUpload } from '../../../modules/pose-landmarker/food';
-import { parseEstimate, type EstimatedFood } from '../../domain/nutrition/estimate';
-import { FOODS } from '../../domain/nutrition/foods';
-import { useRootStore } from '../../stores/useRootStore';
+import { resizeForUpload } from '@/modules/pose-landmarker/food';
+import { parseEstimate, type EstimatedFood } from '@/domain/nutrition/estimate';
+import { FOODS } from '@/domain/nutrition/foods';
+import { useRootStore } from '@/stores/useRootStore';
 import { supabase } from '../supabase/supabaseClient';
 import { isLocalOnly, pickGeminiKey } from './env';
 

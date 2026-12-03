@@ -9,14 +9,14 @@
  * - Audited execution results
  */
 
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 import { formatLocalDate } from '../calendar/universalCalendarEngine';
 import { stepsByDate } from '../interop/readings';
 import { activeCalories } from '../activity/calories';
-import { thriveRag } from '../../services/local-ai/rag/thriveRag';
-import { memoryStore } from '../../services/local-ai/memory/memoryStore';
-import { knowledgeStore } from '../../services/local-ai/rag/knowledgeStore';
-import { lookupMedicine, analyzePrescriptionText, fetchAuthoritativeMedicineEvidence } from '../../services/ai/medicineResearch';
+import { thriveRag } from '@/services/local-ai/rag/thriveRag';
+import { memoryStore } from '@/services/local-ai/memory/memoryStore';
+import { knowledgeStore } from '@/services/local-ai/rag/knowledgeStore';
+import { lookupMedicine, analyzePrescriptionText, fetchAuthoritativeMedicineEvidence } from '@/services/ai/medicineResearch';
 import { format12Hour } from '../routines';
 import { chestKey, LEVEL_CHESTS } from '../game/rewards';
 

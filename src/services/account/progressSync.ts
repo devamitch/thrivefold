@@ -3,8 +3,8 @@
  * owner-only), so a reinstall or a new phone keeps them. The reward ledger is the source of
  * truth: entries have unique keys, so merging two copies never counts anything twice.
  */
-import type { LedgerEntry } from '../../domain/game/progression';
-import { useRootStore } from '../../stores/useRootStore';
+import type { LedgerEntry } from '@/domain/game/progression';
+import { useRootStore } from '@/stores/useRootStore';
 import { supabase } from '../supabase/supabaseClient';
 import { crashReporting } from '../telemetry/crashReporting';
 

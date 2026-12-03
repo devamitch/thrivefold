@@ -1,7 +1,7 @@
 import type { StateCreator } from 'zustand';
 
 import type { RootState } from '../rootTypes';
-import { mergeReadings, type DeviceReading } from '../../domain/interop/readings';
+import { mergeReadings, type DeviceReading } from '@/domain/interop/readings';
 
 export type IntegrationSource = 'health_connect' | 'ble_heart_rate' | 'pose_camera' | 'fhir_export' | 'json_export' | 'local_data' | 'meal_photo_ai';
 

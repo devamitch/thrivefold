@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { LocalAI } from '../../../../modules/local-ai';
+import { LocalAI } from '@/modules/local-ai';
 
 export const SummaryResultSchema = z.object({
   headline: z.string(),

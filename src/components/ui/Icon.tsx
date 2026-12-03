@@ -2,8 +2,8 @@ import React from 'react';
 import { Image } from 'expo-image';
 import { Ionicons } from '@expo/vector-icons';
 import type { ImageStyle, StyleProp, ViewStyle } from 'react-native';
-import { ProductIcons, ProductIconName } from '../../constants/product-icons';
-import { useTheme } from '../../theme/useTheme';
+import { ProductIcons, ProductIconName } from '@/constants/product-icons';
+import { useTheme } from '@/theme/useTheme';
 
 export type IconName = ProductIconName | keyof typeof Ionicons.glyphMap;
 

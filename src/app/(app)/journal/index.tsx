@@ -1,13 +1,13 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useState } from 'react';
 import { ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { searchJournal, semanticSearchAvailable } from '../../../services/journal/semanticSearch';
-import { useTheme } from '../../../theme/useTheme';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { searchJournal, semanticSearchAvailable } from '@/services/journal/semanticSearch';
+import { useTheme } from '@/theme/useTheme';
 
 export default function JournalScreen() {
   const { colors, typography } = useTheme();

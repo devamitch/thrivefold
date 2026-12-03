@@ -1,6 +1,6 @@
 import { useCallback, useRef } from 'react';
 
-import { isCoachSpeechPlaying, speakCoachLine } from '../../../services/ai/coachVoiceService';
+import { isCoachSpeechPlaying, speakCoachLine } from '@/services/ai/coachVoiceService';
 
 // The speech-recognition native module may be missing (Expo Go, or a build made before it was added).
 // Loading it defensively means the character and TTS keep working instead of crashing the screen.

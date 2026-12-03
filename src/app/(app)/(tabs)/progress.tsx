@@ -1,34 +1,34 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { Link, useRouter, type Href } from 'expo-router';
 import React, { useState, useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Badge } from '../../../components/ui/Badge';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { ProgressionPanel } from '../../../components/game/ProgressionPanel';
-import { SETUP_REWARDS } from '../../../domain/game/setupProfile';
-import { SanctuaryImageBackground } from '../../../components/ui/SanctuaryImageBackground';
-import { AssetIllustrations } from '../../../constants/assets';
-import { useTheme } from '../../../theme/useTheme';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { MetricBarChart } from '../../../components/home/MetricBarChart';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { ProgressionPanel } from '@/components/game/ProgressionPanel';
+import { SETUP_REWARDS } from '@/domain/game/setupProfile';
+import { SanctuaryImageBackground } from '@/components/ui/SanctuaryImageBackground';
+import { AssetIllustrations } from '@/constants/assets';
+import { useTheme } from '@/theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { MetricBarChart } from '@/components/home/MetricBarChart';
 import {
   type EqualizerBar,
   getEqualizerBars,
   getWeeklyCalorieBars,
   getWeeklyHydrationBars,
   loggedActiveMinutes,
-} from '../../../domain/analytics/dashboardAnalytics';
-import { activeCalories } from '../../../domain/activity/calories';
-import { stepsByDate } from '../../../domain/interop/readings';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { BetaStudioEntries } from '../../../components/beta/BetaStudioEntries';
+} from '@/domain/analytics/dashboardAnalytics';
+import { activeCalories } from '@/domain/activity/calories';
+import { stepsByDate } from '@/domain/interop/readings';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { BetaStudioEntries } from '@/components/beta/BetaStudioEntries';
 
 interface Stats {
   questsCompleted: number;

@@ -2,14 +2,14 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import React, { useEffect } from 'react';
-import { hapticSuccess } from '../../services/haptics';
+import { hapticSuccess } from '@/services/haptics';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, useReducedMotion } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { setupLedgerKey, setupReward, SETUP_XP_TOTAL, type SetupSection } from '../../domain/game/setupProfile';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { setupLedgerKey, setupReward, SETUP_XP_TOTAL, type SetupSection } from '@/domain/game/setupProfile';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { PressableScale } from '../ui/PressableScale';
 

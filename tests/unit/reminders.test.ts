@@ -1,4 +1,4 @@
-import { inQuietHours, plannedReminders } from '../../src/domain/game/reminders';
+import { inQuietHours, plannedReminders } from '@/domain/game/reminders';
 
 const quiet = { enabled: true, start: '22:00', end: '07:00' };
 

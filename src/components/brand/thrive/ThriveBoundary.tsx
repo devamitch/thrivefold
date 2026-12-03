@@ -1,5 +1,5 @@
 import React from 'react';
-import { crashReporting } from '../../../services/telemetry/crashReporting';
+import { crashReporting } from '@/services/telemetry/crashReporting';
 
 /** Wrap any Thrive UI. If rendering throws, the fallback (e.g. the static brand icon) shows instead of a crash. */
 export class ThriveBoundary extends React.Component<

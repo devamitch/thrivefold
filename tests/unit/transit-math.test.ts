@@ -2,7 +2,7 @@ import {
   calculateDeliveryHours,
   computeScheduledDeliveryTime,
   formatTimeRemaining,
-} from '../../src/domain/letters/deliveryCalculator';
+} from '@/domain/letters/deliveryCalculator';
 
 describe('Thrivefold Postal Transit Math Tests (Slowly-inspired distance delay)', () => {
   test('Local band (<= 200km) takes exactly 1 hour', () => {

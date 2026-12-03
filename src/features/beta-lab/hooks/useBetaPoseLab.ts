@@ -2,7 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import { useSharedValue } from 'react-native-reanimated';
 import type { NativeSyntheticEvent } from 'react-native';
 import type { PoseFrame } from 'pose-landmarker';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
 
 export interface PoseTelemetry {
   fps: number;

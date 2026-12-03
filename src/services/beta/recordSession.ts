@@ -1,5 +1,5 @@
-import { useRootStore } from '../../stores/useRootStore';
-import type { BetaSession } from '../../stores/slices/appSlice';
+import { useRootStore } from '@/stores/useRootStore';
+import type { BetaSession } from '@/stores/slices/appSlice';
 
 /**
  * Saves a finished beta session and lets it count where its real result qualifies: a timed

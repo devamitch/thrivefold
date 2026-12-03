@@ -2,16 +2,16 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection } from '../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';
 import {
   DayCalendarCell,
   getDayRangeInfo,
-  } from '../../domain/calendar/universalCalendarEngine';
-import { CycleData, PersonalCalendarEvent } from '../../stores/useRootStore';
+  } from '@/domain/calendar/universalCalendarEngine';
+import { CycleData, PersonalCalendarEvent } from '@/stores/useRootStore';
 
 export interface WeekTimelineViewProps {
   weekGrid: DayCalendarCell[];

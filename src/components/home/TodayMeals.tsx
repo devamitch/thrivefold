@@ -4,10 +4,10 @@ import { Link, useRouter, type Href } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { totals } from '../../domain/nutrition/foods';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { totals } from '@/domain/nutrition/foods';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';

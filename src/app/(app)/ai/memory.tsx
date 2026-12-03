@@ -1,18 +1,18 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useMemo, useState } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
-import { Toggle } from '../../../components/ui/Toggle';
+import { Toggle } from '@/components/ui/Toggle';
 import { Ionicons } from '@expo/vector-icons';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { Button } from '../../../components/ui/Button';
-import { Badge } from '../../../components/ui/Badge';
-import { TextField } from '../../../components/ui/TextField';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { activeMemories, type MemoryItem } from '../../../domain/ai/types';
-import { PressableScale } from '../../../components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Button } from '@/components/ui/Button';
+import { Badge } from '@/components/ui/Badge';
+import { TextField } from '@/components/ui/TextField';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { activeMemories, type MemoryItem } from '@/domain/ai/types';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 const MAX_LENGTH = 280;
 

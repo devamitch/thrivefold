@@ -10,11 +10,11 @@ import React, { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-import { useTheme } from '../../../theme/useTheme';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { eyeBatteryManager } from '../../../domain/vision/eyeBattery';
-import { hapticSuccess, hapticSelection, hapticLight } from '../../../services/haptics';
+import { useTheme } from '@/theme/useTheme';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { eyeBatteryManager } from '@/domain/vision/eyeBattery';
+import { hapticSuccess, hapticSelection, hapticLight } from '@/services/haptics';
 
 export interface NearFarFocusExerciseProps {
   onComplete?: () => void;

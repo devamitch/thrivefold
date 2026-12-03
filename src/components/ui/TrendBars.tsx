@@ -2,7 +2,7 @@ import { SquircleSurface } from './SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 export interface TrendPoint {
   date: string; // YYYY-MM-DD

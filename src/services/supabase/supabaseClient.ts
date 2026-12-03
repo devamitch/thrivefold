@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js';
 
-import { asyncKeyValueStorage } from '../../stores/persistStorage';
+import { asyncKeyValueStorage } from '@/stores/persistStorage';
 
 // Thrivefold must use its own Supabase project. There is deliberately no fallback:
 // without these variables the app runs fully on-device and `supabase` is null.

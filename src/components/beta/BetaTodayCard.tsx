@@ -3,11 +3,11 @@ import { useRouter, type Href } from 'expo-router';
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { getPracticeMinuteBars } from '../../domain/analytics/dashboardAnalytics';
-import { betaInsights, betaTasksFor } from '../../domain/beta/betaTasks';
-import { useBetaEnabled } from '../../hooks/useBetaEnabled';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { getPracticeMinuteBars } from '@/domain/analytics/dashboardAnalytics';
+import { betaInsights, betaTasksFor } from '@/domain/beta/betaTasks';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { BetaBadge } from '../ui/Badge';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';

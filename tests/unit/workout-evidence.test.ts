@@ -1,6 +1,6 @@
-import { getGameCatalog } from '../../src/domain/game/gameCatalogService';
-import { evaluateObjective, objectiveFormFor } from '../../src/domain/game/objectives';
-import { evidenceFromWorkout } from '../../src/domain/game/workoutEvidence';
+import { getGameCatalog } from '@/domain/game/gameCatalogService';
+import { evaluateObjective, objectiveFormFor } from '@/domain/game/objectives';
+import { evidenceFromWorkout } from '@/domain/game/workoutEvidence';
 
 const tasks = getGameCatalog().tasks;
 const facts = { title: 'Home strength basics', minutes: 18, date: '2026-10-25', cameraChecked: true };

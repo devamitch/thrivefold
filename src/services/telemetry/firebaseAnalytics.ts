@@ -14,7 +14,7 @@
  */
 
 import { Platform } from 'react-native';
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 import { enqueueTelemetryEvent } from './sqliteAnalyticsStore';
 import { safeStackFrames, sanitizeDiagnosticContext } from './crashReporting';
 

@@ -1,16 +1,16 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../../components/ui/AppHeader';
-import { Button } from '../../../../components/ui/Button';
-import { Card } from '../../../../components/ui/Card';
-import { ScreenContainer } from '../../../../components/ui/ScreenContainer';
-import { exerciseById, planById } from '../../../../domain/fitness/workouts';
-import { useRootStore, useShallow } from '../../../../stores/useRootStore';
-import { useTheme } from '../../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { exerciseById, planById } from '@/domain/fitness/workouts';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** One saved workout: what was done, how it was recorded, and delete. */
 export default function WorkoutSessionScreen() {

@@ -1,6 +1,6 @@
 jest.mock('expo-document-picker', () => ({}));
 jest.mock('expo-file-system/legacy', () => ({ documentDirectory: 'file:///data/' }));
-import { importedFileOf, isImportedId, safeModelName } from '../../src/services/ai/modelImport';
+import { importedFileOf, isImportedId, safeModelName } from '@/services/ai/modelImport';
 
 describe('model import names', () => {
   it('makes safe .gguf file names', () => {

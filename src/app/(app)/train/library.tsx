@@ -1,19 +1,19 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { Link, type Href } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { FlatList, StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Chip } from '../../../components/ui/Chip';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { videoFor } from '../../../content/exerciseVideos';
-import { EXERCISES, type Equipment } from '../../../domain/fitness/workouts';
-import { movementForExercise } from '../../../domain/pose/movement';
-import { useTheme } from '../../../theme/useTheme';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { getWorkoutPlanIllustration } from '../../../utils/illustrationResolver';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { videoFor } from '@/content/exerciseVideos';
+import { EXERCISES, type Equipment } from '@/domain/fitness/workouts';
+import { movementForExercise } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { getWorkoutPlanIllustration } from '@/utils/illustrationResolver';
 
 const EQUIP: { id: 'all' | Equipment; label: string }[] = [
   { id: 'all', label: 'All' },

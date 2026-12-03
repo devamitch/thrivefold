@@ -1,5 +1,5 @@
-import { parseMedicineLabel } from '../../src/domain/health/medicineLabel';
-import { lookupMedicine } from '../../src/services/ai/medicineResearch';
+import { parseMedicineLabel } from '@/domain/health/medicineLabel';
+import { lookupMedicine } from '@/services/ai/medicineResearch';
 
 describe('medicine label & lookup boundaries', () => {
   it('finds the brand name and strength', () => {

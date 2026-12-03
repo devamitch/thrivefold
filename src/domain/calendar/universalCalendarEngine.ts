@@ -5,14 +5,14 @@
  * privacy segregation, and schedule adaptations.
  */
 
-import { ProductExperience } from '../../theme/tokens';
+import { ProductExperience } from '@/theme/tokens';
 import { getCyclePredictions } from '../health/cycleCalculations';
 import type {
   CycleData,
   FlowIntensity,
   PeriodLogRecord,
   PersonalCalendarEvent,
-} from '../../stores/useRootStore';
+} from '@/stores/useRootStore';
 
 export type CalendarEventKind =
   | 'period'

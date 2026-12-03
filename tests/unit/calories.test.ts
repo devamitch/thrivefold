@@ -1,4 +1,4 @@
-import { activeCalories } from '../../src/domain/activity/calories';
+import { activeCalories } from '@/domain/activity/calories';
 
 const base = { date: '2026-10-28', steps: null, weightKg: null, activityLogs: [], workoutSessions: [] };
 

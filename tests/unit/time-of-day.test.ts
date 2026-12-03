@@ -1,4 +1,4 @@
-import { bestDayPart, dayPartAt, splitByTime } from '../../src/domain/game/timeOfDay';
+import { bestDayPart, dayPartAt, splitByTime } from '@/domain/game/timeOfDay';
 
 const at = (h: number) => new Date(2026, 9, 25, h, 0, 0);
 

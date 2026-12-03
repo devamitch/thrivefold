@@ -1,14 +1,14 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, ScrollView, View } from 'react-native';
 import { Link, type Href } from 'expo-router';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { Button } from '../../../components/ui/Button';
-import { Badge } from '../../../components/ui/Badge';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Button } from '@/components/ui/Button';
+import { Badge } from '@/components/ui/Badge';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
 
 export default function LetterDraftsScreen() {
   const { colors, typography, spacing } = useTheme();

@@ -1,11 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection } from '../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { ScrollViewInstance } from 'react-native';
 
-import { formatLocalDate, parseLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { useTheme } from '../../theme/useTheme';
+import { formatLocalDate, parseLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { useTheme } from '@/theme/useTheme';
 import { AppBottomSheetModal, SheetFooterRow } from './AppBottomSheetModal';
 import { Button } from './Button';
 import { PressableScale } from './PressableScale';

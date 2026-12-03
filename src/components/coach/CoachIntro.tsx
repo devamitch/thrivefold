@@ -8,11 +8,11 @@ import React, { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { Exercise, WorkoutPlan } from '../../domain/fitness/workouts';
-import { exerciseById } from '../../domain/fitness/workouts';
-import { WORKOUT_FORM_MULTIPLIER, WORKOUT_XP_BASE } from '../../domain/game/progression';
-import { getExerciseCapability } from '../../domain/pose/capabilityRegistry';
-import { useTheme } from '../../theme/useTheme';
+import type { Exercise, WorkoutPlan } from '@/domain/fitness/workouts';
+import { exerciseById } from '@/domain/fitness/workouts';
+import { WORKOUT_FORM_MULTIPLIER, WORKOUT_XP_BASE } from '@/domain/game/progression';
+import { getExerciseCapability } from '@/domain/pose/capabilityRegistry';
+import { useTheme } from '@/theme/useTheme';
 import { AppHeader } from '../ui/AppHeader';
 import { Button } from '../ui/Button';
 import { Card } from '../ui/Card';

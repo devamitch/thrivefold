@@ -31,7 +31,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AnimatedThrivefoldMark } from '../brand/AnimatedThrivefoldMark';
 import { PressableScale } from '../ui/PressableScale';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 interface IntroSlide {
   id: string;

@@ -1,6 +1,6 @@
-import { FEATURE_UNLOCKS } from '../../domain/game/progression';
+import { FEATURE_UNLOCKS } from '@/domain/game/progression';
 import { supabase } from '../supabase/supabaseClient';
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 
 /**
  * Asks the server whether the signed-in account is a project owner (`tf_is_owner`). Owners see

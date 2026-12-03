@@ -1,15 +1,15 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Link, type Href } from 'expo-router';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
-import { Badge } from '../../../components/ui/Badge';
-import { Header } from '../../../components/ui/Header';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore } from '../../../stores/useRootStore';
-import { evaluateFeatureEligibility } from '../../../domain/policy/engine';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { Badge } from '@/components/ui/Badge';
+import { Header } from '@/components/ui/Header';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import { evaluateFeatureEligibility } from '@/domain/policy/engine';
 
 export default function SocialIntroScreen() {
   const { colors, typography, spacing, experience } = useTheme();

@@ -1,18 +1,18 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Image } from 'expo-image';
 import { Link, useRouter, type Href } from 'expo-router';
 
-import { ScreenContainer } from '../../../../components/ui/ScreenContainer';
-import { AppHeader } from '../../../../components/ui/AppHeader';
-import { Card } from '../../../../components/ui/Card';
-import { Button } from '../../../../components/ui/Button';
-import { useTheme } from '../../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../../stores/useRootStore';
-import { formatLocalDate } from '../../../../domain/calendar/universalCalendarEngine';
-import { planById, sessionsThisWeek } from '../../../../domain/fitness/workouts';
-import { BetaStudioEntries } from '../../../../components/beta/BetaStudioEntries';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { planById, sessionsThisWeek } from '@/domain/fitness/workouts';
+import { BetaStudioEntries } from '@/components/beta/BetaStudioEntries';
 
 /** Men's health hub: today's own check-in, training, recovery, reflection and education. */
 export default function MenHealthScreen() {

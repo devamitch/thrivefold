@@ -147,15 +147,15 @@ jest.mock('expo-sqlite', () => ({
   })),
 }));
 
-import { LocalAI, jsChunkDocument, jsComputeTermFrequencies } from '../../modules/local-ai';
-import { knowledgeStore } from '../../src/services/local-ai/rag/knowledgeStore';
+import { LocalAI, jsChunkDocument, jsComputeTermFrequencies } from '@/modules/local-ai';
+import { knowledgeStore } from '@/services/local-ai/rag/knowledgeStore';
 import {
   rankSparseBM25,
   retrieveHybridEvidence,
   answerWithHybridRag,
   type RagDocument,
-} from '../../src/services/local-ai/rag/hybridRagPipeline';
-import { executeTool } from '../../src/domain/assistant/toolRegistry';
+} from '@/services/local-ai/rag/hybridRagPipeline';
+import { executeTool } from '@/domain/assistant/toolRegistry';
 
 describe('Anvaykosh AI — Local Vector RAG & Document Processing Benchmark', () => {
   beforeEach(() => {

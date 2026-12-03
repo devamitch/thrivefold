@@ -2,19 +2,19 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { TextField } from '../../../components/ui/TextField';
-import { hapticSuccess } from '../../../services/haptics';
-import { memoryStore } from '../../../services/local-ai/memory/memoryStore';
-import type { UserMemory } from '../../../services/local-ai/memory/types';
-import { thriveRag } from '../../../services/local-ai/rag/thriveRag';
-import { knowledgeStore, type KnowledgeDocument } from '../../../services/local-ai/rag/knowledgeStore';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { TextField } from '@/components/ui/TextField';
+import { hapticSuccess } from '@/services/haptics';
+import { memoryStore } from '@/services/local-ai/memory/memoryStore';
+import type { UserMemory } from '@/services/local-ai/memory/types';
+import { thriveRag } from '@/services/local-ai/rag/thriveRag';
+import { knowledgeStore, type KnowledgeDocument } from '@/services/local-ai/rag/knowledgeStore';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const USER = 'local_user';
 

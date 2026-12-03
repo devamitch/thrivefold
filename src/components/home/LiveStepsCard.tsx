@@ -11,8 +11,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { hourLabel, stepInsights } from '../../domain/activity/stepInsights';
-import { useTheme } from '../../theme/useTheme';
+import { hourLabel, stepInsights } from '@/domain/activity/stepInsights';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 
 interface Props {

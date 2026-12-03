@@ -2,12 +2,12 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { ActivityRow } from './ActivityRow';
 import { Badge } from '../ui/Badge';
-import type { Quest } from '../../stores/slices/questSlice';
-import type { LevelProgress } from '../../domain/game/progression';
+import type { Quest } from '@/stores/slices/questSlice';
+import type { LevelProgress } from '@/domain/game/progression';
 
 export interface QuestsSectionProps {
   progress: LevelProgress;

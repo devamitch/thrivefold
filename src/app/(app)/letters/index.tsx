@@ -4,15 +4,15 @@ import { Link, type Href } from 'expo-router';
 import React from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { LetterRow } from '../../../components/letters/LetterRow';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { letterErrorText, useLetterInbox, useLetterOutbox, usePseudonyms } from '../../../services/supabase/letters';
-import { useTheme } from '../../../theme/useTheme';
+import { LetterRow } from '@/components/letters/LetterRow';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { letterErrorText, useLetterInbox, useLetterOutbox, usePseudonyms } from '@/services/supabase/letters';
+import { useTheme } from '@/theme/useTheme';
 
 const LINKS: { label: string; icon: keyof typeof Ionicons.glyphMap; route: string }[] = [
   { label: 'Inbox', icon: 'mail-outline', route: '/(app)/letters/inbox' },

@@ -15,9 +15,9 @@ jest.mock('pose-landmarker', () => ({
   landmarksOf: () => [],
 }));
 
-import { getBetaSettings, saveBetaSettings, resetBetaSettings } from '../../src/features/beta-lab/flags/betaFlags';
-import { isMotionBlurSupported, MotionBlurAdapter } from '../../src/features/beta-lab/experiments/motion-blur/MotionBlurAdapter';
-import { isPoseEngineAvailable } from '../../src/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { getBetaSettings, saveBetaSettings, resetBetaSettings } from '@/features/beta-lab/flags/betaFlags';
+import { isMotionBlurSupported, MotionBlurAdapter } from '@/features/beta-lab/experiments/motion-blur/MotionBlurAdapter';
+import { isPoseEngineAvailable } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
 
 describe('Beta Lab & Flag Isolation', () => {
   beforeEach(() => {

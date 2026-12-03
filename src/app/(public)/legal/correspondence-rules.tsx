@@ -1,10 +1,10 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { useTheme } from '../../../theme/useTheme';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { useTheme } from '@/theme/useTheme';
 
 export default function CorrespondenceRulesScreen() {
   const { colors, typography, spacing } = useTheme();

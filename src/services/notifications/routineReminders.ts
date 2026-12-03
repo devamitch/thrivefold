@@ -6,8 +6,8 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
-import { routineTimes, type Routine } from '../../domain/routines';
-import { syncNativeAlarms } from '../../../modules/alarm-scheduler';
+import { routineTimes, type Routine } from '@/domain/routines';
+import { syncNativeAlarms } from '@/modules/alarm-scheduler';
 
 const CHANNEL = 'routines_alarm';
 export const ROUTINE_KIND = 'routine';

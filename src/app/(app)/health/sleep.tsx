@@ -1,17 +1,17 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useMemo } from 'react';
 import { Link, type Href } from 'expo-router';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { Button } from '../../../components/ui/Button';
-import { GuidedTimer } from '../../../components/ui/GuidedTimer';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore } from '../../../stores/useRootStore';
-import { TrendBars, lastDays } from '../../../components/ui/TrendBars';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Button } from '@/components/ui/Button';
+import { GuidedTimer } from '@/components/ui/GuidedTimer';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import { TrendBars, lastDays } from '@/components/ui/TrendBars';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 
 export default function SleepScreen() {
   const { colors, typography, spacing } = useTheme();

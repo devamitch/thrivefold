@@ -1,4 +1,4 @@
-import { generateDayAgenda } from '../../src/domain/calendar/universalCalendarEngine';
+import { generateDayAgenda } from '@/domain/calendar/universalCalendarEngine';
 
 test('the day agenda shows the real saved workouts, meals, check-ins and quests for that date only', () => {
   const day = '2026-10-25';

@@ -1,4 +1,4 @@
-import { SNOOZE_MS, nextProfileQuestion, profileCompleteness, type ProfileState } from '../../src/domain/account/profileQuestions';
+import { SNOOZE_MS, nextProfileQuestion, profileCompleteness, type ProfileState } from '@/domain/account/profileQuestions';
 
 const base: ProfileState = {
   signedIn: true, birthDate: null, heightCm: null, weightKg: null, diet: null, routineMinutes: null, snoozedUntil: {}, lastAskedAt: null,

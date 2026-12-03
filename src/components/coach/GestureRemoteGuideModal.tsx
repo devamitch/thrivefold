@@ -7,14 +7,14 @@
  */
 
 import { Ionicons } from '@expo/vector-icons';
-import { hapticLight, hapticMedium } from '../../services/haptics';
+import { hapticLight, hapticMedium } from '@/services/haptics';
 import React, { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { gestureIntroSpeech } from '../../domain/pose/coachVoice';
-import { voiceCommandResponseSpeech, type VoiceCommand } from '../../domain/coach/voiceCommands';
-import { speakCoach, stopCoachSpeech } from '../../services/ai/coachVoiceService';
-import { useTheme } from '../../theme/useTheme';
+import { gestureIntroSpeech } from '@/domain/pose/coachVoice';
+import { voiceCommandResponseSpeech, type VoiceCommand } from '@/domain/coach/voiceCommands';
+import { speakCoach, stopCoachSpeech } from '@/services/ai/coachVoiceService';
+import { useTheme } from '@/theme/useTheme';
 import { AppBottomSheetModal, SheetFooterRow } from '../ui/AppBottomSheetModal';
 import { Button } from '../ui/Button';
 import { PressableScale } from '../ui/PressableScale';

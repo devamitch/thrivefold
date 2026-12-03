@@ -1,13 +1,13 @@
 import React from 'react';
 import { Text } from 'react-native';
-import { Toggle } from '../../../components/ui/Toggle';
+import { Toggle } from '@/components/ui/Toggle';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SettingsRow } from '../../../components/ui/SettingsRow';
-import { enableQuestReminders } from '../../../services/notifications/questReminders';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SettingsRow } from '@/components/ui/SettingsRow';
+import { enableQuestReminders } from '@/services/notifications/questReminders';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** Quest reminders and quiet hours. */
 export default function RemindersScreen() {

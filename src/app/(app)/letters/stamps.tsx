@@ -1,13 +1,13 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Badge } from '../../../components/ui/Badge';
-import { Header } from '../../../components/ui/Header';
-import { useTheme } from '../../../theme/useTheme';
-import { STAMP_CATALOG } from '../../../domain/letters/stampCatalog';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
+import { Header } from '@/components/ui/Header';
+import { useTheme } from '@/theme/useTheme';
+import { STAMP_CATALOG } from '@/domain/letters/stampCatalog';
 
 export default function StampsAlbumScreen() {
   const { colors, typography, spacing } = useTheme();

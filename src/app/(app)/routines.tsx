@@ -3,28 +3,28 @@ import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { AddRoutineModal } from '../../components/routines/AddRoutineModal';
-import { BedtimeSleepTimerCard } from '../../components/routines/BedtimeSleepTimerCard';
-import { EditRoutineModal } from '../../components/routines/EditRoutineModal';
-import type { RoutineFormValues } from '../../components/routines/RoutineSheet';
-import { AppHeader } from '../../components/ui/AppHeader';
-import { Button } from '../../components/ui/Button';
-import { Card } from '../../components/ui/Card';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { Toggle } from '../../components/ui/Toggle';
-import { byTimeOfDay, formatCountdown, nextTrigger } from '../../domain/routineSchedule';
+import { AddRoutineModal } from '@/components/routines/AddRoutineModal';
+import { BedtimeSleepTimerCard } from '@/components/routines/BedtimeSleepTimerCard';
+import { EditRoutineModal } from '@/components/routines/EditRoutineModal';
+import type { RoutineFormValues } from '@/components/routines/RoutineSheet';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { Toggle } from '@/components/ui/Toggle';
+import { byTimeOfDay, formatCountdown, nextTrigger } from '@/domain/routineSchedule';
 import {
   format12Hour,
   ROUTINE_PRESETS,
   routineTimes,
   type Routine,
   type RoutineKind,
-} from '../../domain/routines';
-import { hapticLight, hapticSuccess } from '../../services/haptics/hapticFeedback';
-import { globalVoiceController } from '../../services/voice/globalVoiceController';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+} from '@/domain/routines';
+import { hapticLight, hapticSuccess } from '@/services/haptics/hapticFeedback';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 

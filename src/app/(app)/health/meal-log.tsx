@@ -14,23 +14,23 @@ import {
   foodVisionAvailable,
   type FoodCameraHandle,
   type VisionLabel,
-} from '../../../../modules/pose-landmarker/food';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { foodSuggestions } from '../../../domain/nutrition/foodLabels';
-import { foodById, itemFood, searchFoods, totals, type MealItem } from '../../../domain/nutrition/foods';
-import { analyzeMealPhoto, photoAiRoute, type EstimatedFood, type PhotoAiRoute } from '../../../services/ai/mealVision';
-import { googleAvailable, signInWithGoogle } from '../../../services/account/googleAccount';
-import { hapticLight, hapticSuccess } from '../../../services/haptics';
-import { syncSmartHealthReminders } from '../../../services/notifications/smartHealthReminders';
-import type { MealLog } from '../../../stores/slices/healthSlice';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/modules/pose-landmarker/food';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { foodSuggestions } from '@/domain/nutrition/foodLabels';
+import { foodById, itemFood, searchFoods, totals, type MealItem } from '@/domain/nutrition/foods';
+import { analyzeMealPhoto, photoAiRoute, type EstimatedFood, type PhotoAiRoute } from '@/services/ai/mealVision';
+import { googleAvailable, signInWithGoogle } from '@/services/account/googleAccount';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
+import { syncSmartHealthReminders } from '@/services/notifications/smartHealthReminders';
+import type { MealLog } from '@/stores/slices/healthSlice';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const TYPES: { id: MealLog['type']; label: string }[] = [
   { id: 'breakfast', label: 'Breakfast' },

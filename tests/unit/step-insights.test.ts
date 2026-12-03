@@ -1,4 +1,4 @@
-import { hourLabel, stepInsights } from '../../src/domain/activity/stepInsights';
+import { hourLabel, stepInsights } from '@/domain/activity/stepInsights';
 
 describe('step insights', () => {
   it('estimates walking minutes and distance from steps', () => {

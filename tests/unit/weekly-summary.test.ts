@@ -1,4 +1,4 @@
-import { finishedWeeks, weekStartOf, weeklySummary } from '../../src/domain/sync/weeklySummary';
+import { finishedWeeks, weekStartOf, weeklySummary } from '@/domain/sync/weeklySummary';
 
 const data = {
   checkIns: [

@@ -10,8 +10,8 @@
  *   skipped quest can only be replaced by an eligible task from the same family with a
  *   comparable reward.
  */
-import economy from '../../content/game/progression_economy.v1.json';
-import { ProductExperience } from '../../theme/tokens';
+import economy from '@/content/game/progression_economy.v1.json';
+import { ProductExperience } from '@/theme/tokens';
 import { isObjectiveSupported } from './objectives';
 import type { Capacity } from './setupProfile';
 import type { LevelDefinition, SpecialQuestParent, TaskDefinition } from './types';

@@ -11,7 +11,7 @@ import {
   ownedFromLedger,
   ticketsFromLedger,
   tokensFromLedger,
-} from '../../src/domain/game/rewards';
+} from '@/domain/game/rewards';
 
 describe('Thrivefold Marketplace & Rewards Architecture', () => {
   describe('1. Catalogue Integrity & Semantic Pricing', () => {

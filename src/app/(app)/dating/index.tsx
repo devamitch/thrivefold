@@ -3,16 +3,16 @@ import { Link, useRouter, type Href } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { ChipComposer } from '../../../components/dating/ChipComposer';
-import { AppBottomSheetModal } from '../../../components/ui/AppBottomSheetModal';
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { ChipComposer } from '@/components/dating/ChipComposer';
+import { AppBottomSheetModal } from '@/components/ui/AppBottomSheetModal';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import {
   INTENTION_LABEL,
   PACE_LABEL,
@@ -24,9 +24,9 @@ import {
   useStartConversation,
   type DatingCandidate,
   type DatingGender,
-} from '../../../services/supabase/dating';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/supabase/dating';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** Letter exchange: verified adults, unhurried correspondence. */
 export default function DatingScreen() {

@@ -4,7 +4,7 @@
  */
 import * as SQLite from 'expo-sqlite';
 
-import type { ChatTable } from '../../domain/assistant/chatActions';
+import type { ChatTable } from '@/domain/assistant/chatActions';
 import { anvayFtsStore } from '../local-ai/search/anvayFtsStore';
 import { getSharedLocalMemoryDb } from '../local-ai/db/localMemoryDb';
 

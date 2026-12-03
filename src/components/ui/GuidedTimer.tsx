@@ -1,9 +1,9 @@
 import { SquircleSurface } from './SquircleSurface';
 import React, { useEffect, useRef, useState } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
-import { hapticSuccess } from '../../services/haptics';
+import { hapticSuccess } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from './Button';
 
 export interface GuidedTimerProps {

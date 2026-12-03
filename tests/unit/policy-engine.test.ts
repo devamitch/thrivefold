@@ -1,5 +1,5 @@
-import { evaluateFeatureEligibility, policyConfig } from '../../src/domain/policy/engine';
-import { UserEvaluationContext, RecipientEvaluationContext } from '../../src/domain/policy/types';
+import { evaluateFeatureEligibility, policyConfig } from '@/domain/policy/engine';
+import { UserEvaluationContext, RecipientEvaluationContext } from '@/domain/policy/types';
 
 // The under-25 pilot ships disabled; tests that exercise its rules enable it explicitly.
 const pilotEnabled = { ...policyConfig, under25Pilot: { ...policyConfig.under25Pilot, enabled: true } };

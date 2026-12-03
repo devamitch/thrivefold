@@ -1,9 +1,9 @@
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { useRootStore } from '../../stores/useRootStore';
-import type { BetaSession, BetaSessionKind } from '../../stores/slices/appSlice';
-import { useTheme } from '../../theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import type { BetaSession, BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 
 interface Props {

@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-import { DRAWER_SECTIONS } from '../../src/navigation/drawerItems';
+import { DRAWER_SECTIONS } from '@/navigation/drawerItems';
 
 const APP = path.join(__dirname, '../../src/app');
 

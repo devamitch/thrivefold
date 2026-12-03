@@ -1,22 +1,22 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSuccess } from '../../services/haptics';
+import { hapticSuccess } from '@/services/haptics';
 import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Button } from '../../components/ui/Button';
-import { DatePickerModal } from '../../components/ui/DatePickerModal';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { ageBandFor, ageOn, suggestedExperience } from '../../domain/account/googleProfile';
-import { pendingGoogleProfile, signOutGoogle } from '../../services/account/googleAccount';
-import { pushProfile } from '../../services/account/profileSync';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import type { ProductExperience } from '../../theme/tokens';
-import { useTheme } from '../../theme/useTheme';
+import { Button } from '@/components/ui/Button';
+import { DatePickerModal } from '@/components/ui/DatePickerModal';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { ageBandFor, ageOn, suggestedExperience } from '@/domain/account/googleProfile';
+import { pendingGoogleProfile, signOutGoogle } from '@/services/account/googleAccount';
+import { pushProfile } from '@/services/account/profileSync';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import type { ProductExperience } from '@/theme/tokens';
+import { useTheme } from '@/theme/useTheme';
 
 const SPACES: { id: ProductExperience; title: string; body: string; icon: keyof typeof Ionicons.glyphMap }[] = [
   { id: 'men_health', title: "Men's health", body: 'Training, recovery, sleep and health basics.', icon: 'barbell-outline' },

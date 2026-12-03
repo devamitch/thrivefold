@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Pressable, StyleSheet, type StyleProp, type ViewStyle } from 'react-native';
-import { hapticSelection } from '../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 import Animated, {
   Easing,
   interpolateColor,
@@ -10,7 +10,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 const W = 52;
 const H = 32;

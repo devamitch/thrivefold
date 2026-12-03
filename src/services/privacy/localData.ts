@@ -6,13 +6,13 @@
 import { Platform, Share } from 'react-native';
 import * as FileSystem from 'expo-file-system/legacy';
 
-import { wipeLocalData } from '../../stores/persistStorage';
+import { wipeLocalData } from '@/stores/persistStorage';
 import { wipeSummaryOutbox } from '../sync/summaryOutbox';
-import { useRootStore } from '../../stores/useRootStore';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { worldviewExportRows } from '../../domain/identity/worldview';
+import { useRootStore } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { worldviewExportRows } from '@/domain/identity/worldview';
 import { buildXlsx, toBase64, type Sheet } from './xlsx';
-import { mergeBackup } from '../../domain/privacy/backupMerge';
+import { mergeBackup } from '@/domain/privacy/backupMerge';
 
 export function buildLocalExport(): string {
   const state = useRootStore.getState();

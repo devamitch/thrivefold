@@ -3,15 +3,15 @@ import { Image } from 'expo-image';
 import { Link, useRouter, type Href } from 'expo-router';
 import { useState } from 'react';
 import { Linking, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { hapticMedium, hapticSuccess } from '../../../services/haptics';
-import { globalVoiceController } from '../../../services/voice/globalVoiceController';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { hapticMedium, hapticSuccess } from '@/services/haptics';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 export default function SafetyScreen() {
   const router = useRouter();

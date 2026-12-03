@@ -2,14 +2,14 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticLight } from '../../services/haptics';
+import { hapticLight } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
 import { PressableScale } from '../ui/PressableScale';
-import { CalendarEvent } from '../../domain/calendar/universalCalendarEngine';
+import { CalendarEvent } from '@/domain/calendar/universalCalendarEngine';
 
 export interface PersonalizedNourishmentCardProps {
   activeDiet: string | null;

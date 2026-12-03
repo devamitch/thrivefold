@@ -1,4 +1,4 @@
-import { useKeyboardInset } from '../../hooks/useKeyboardInset';
+import { useKeyboardInset } from '@/hooks/useKeyboardInset';
 import { SquircleSurface } from './SquircleSurface';
 import React, { isValidElement, useContext, useEffect, type ReactNode } from 'react';
 import { StyleProp, StyleSheet, View, ViewStyle } from 'react-native';
@@ -17,8 +17,8 @@ import {
   updateDockOnScroll,
   useShowChromeOnFocus,
 } from '../navigation/useScrollAwareDock';
-import { useLayout } from '../../theme/layout';
-import { useTheme } from '../../theme/useTheme';
+import { useLayout } from '@/theme/layout';
+import { useTheme } from '@/theme/useTheme';
 
 import { AppHeader, type AppHeaderProps } from './AppHeader';
 import {

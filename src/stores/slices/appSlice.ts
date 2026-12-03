@@ -1,13 +1,13 @@
-import type { PersonaId } from '../../domain/assistant/personas';
-import type { Routine } from '../../domain/routines';
+import type { PersonaId } from '@/domain/assistant/personas';
+import type { Routine } from '@/domain/routines';
 import type { StateCreator } from 'zustand';
 
 import type { RootState } from '../rootTypes';
 
-import { EMPTY_BASELINE, type Baseline } from '../../domain/game/setupProfile';
-import { ProductExperience } from '../../theme/tokens';
-import { normaliseWorldviewProfile, type WorldviewProfile } from '../../domain/identity/worldview';
-import { EMPTY_KOSH, type EmergencyContact, type KoshProfile } from '../../domain/account/koshProfile';
+import { EMPTY_BASELINE, type Baseline } from '@/domain/game/setupProfile';
+import { ProductExperience } from '@/theme/tokens';
+import { normaliseWorldviewProfile, type WorldviewProfile } from '@/domain/identity/worldview';
+import { EMPTY_KOSH, type EmergencyContact, type KoshProfile } from '@/domain/account/koshProfile';
 
 export type ThemeMode = 'system' | 'light' | 'dark';
 

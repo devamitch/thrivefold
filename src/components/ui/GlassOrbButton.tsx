@@ -38,7 +38,7 @@ import {
   type SharedValue,
 } from 'react-native-reanimated';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from './PressableScale';
 
 const PRESS_IN_TIMING = { duration: 90, easing: Easing.out(Easing.cubic) } as const;

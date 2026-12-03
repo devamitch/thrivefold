@@ -17,10 +17,10 @@
  */
 
 import { ExpoSpeechRecognitionModule } from 'expo-speech-recognition';
-import { LocalAI } from '../../../modules/local-ai';
-import { plainText } from '../../domain/assistant/plainText';
-import { languageOf } from '../../domain/languages';
-import type { ToolExecutionResult } from '../../domain/assistant/toolRegistry';
+import { LocalAI } from '@/modules/local-ai';
+import { plainText } from '@/domain/assistant/plainText';
+import { languageOf } from '@/domain/languages';
+import type { ToolExecutionResult } from '@/domain/assistant/toolRegistry';
 import { coachVoice } from '../ai/coachVoice';
 import { isCoachSpeechPlaying, queueCoachSpeech } from '../ai/coachVoiceService';
 import { agentEngine } from '../assistant/agentEngine';

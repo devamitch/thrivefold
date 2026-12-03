@@ -14,7 +14,7 @@ import { useRouter, type Href } from 'expo-router';
 import React, { useEffect } from 'react';
 import { Modal, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import { hapticSuccess } from '../../services/haptics';
+import { hapticSuccess } from '@/services/haptics';
 import Animated, {
   Easing,
   useAnimatedStyle,
@@ -23,8 +23,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Badge } from './Badge';
 import { Button } from './Button';
 import FrostedView from './FrostedView';

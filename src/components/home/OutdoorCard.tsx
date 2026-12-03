@@ -3,12 +3,12 @@ import { useRouter, type Href } from 'expo-router';
 import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Linking, StyleSheet, Text, View } from 'react-native';
 
-import { describeCode, planWalk, type OfficialAlert, type WalkPlan } from '../../domain/world/outdoor';
-import { alertsFor } from '../../services/world/officialAlerts';
-import { getForecast, searchPlaces, type Forecast, type Place } from '../../services/world/weather';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../utils/illustrationResolver';
+import { describeCode, planWalk, type OfficialAlert, type WalkPlan } from '@/domain/world/outdoor';
+import { alertsFor } from '@/services/world/officialAlerts';
+import { getForecast, searchPlaces, type Forecast, type Place } from '@/services/world/weather';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 import { BetaHero } from '../beta/BetaHero';
 import { Card } from '../ui/Card';
 import { Chip } from '../ui/Chip';

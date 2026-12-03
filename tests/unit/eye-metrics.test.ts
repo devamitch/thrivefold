@@ -27,21 +27,21 @@ jest.mock('expo-crypto', () => ({
   getRandomBytes: jest.fn(() => new Uint8Array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16])),
 }));
 
-import { EyeTrackerSession } from '../../src/domain/vision/eyeTracker';
+import { EyeTrackerSession } from '@/domain/vision/eyeTracker';
 import {
   drainRate,
   DRAIN,
   RECHARGE,
   eyeBatteryManager,
-} from '../../src/domain/vision/eyeBattery';
+} from '@/domain/vision/eyeBattery';
 import {
   estimateDistanceCm,
   estimateDownwardGazeAngle,
   evaluateErgonomics,
   HARMON_MIN_CM,
   HARMON_MAX_CM,
-} from '../../src/domain/vision/readingErgonomics';
-import { EyeAlertEngine, type EyeAlert } from '../../src/domain/vision/eyeAlerts';
+} from '@/domain/vision/readingErgonomics';
+import { EyeAlertEngine, type EyeAlert } from '@/domain/vision/eyeAlerts';
 
 describe('BlinkQuest Eye Metrics & Ergonomics Engine', () => {
   describe('1. Eye Battery Drain & Recharge Heuristics', () => {

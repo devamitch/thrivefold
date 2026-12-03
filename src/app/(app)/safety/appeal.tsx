@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Text, StyleSheet, TextInput, ScrollView } from 'react-native';
 import { useRouter } from 'expo-router';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { Button } from '../../../components/ui/Button';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore } from '../../../stores/useRootStore';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Button } from '@/components/ui/Button';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
 
 export default function SafetyAppealScreen() {
   const router = useRouter();

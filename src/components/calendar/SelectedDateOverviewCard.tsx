@@ -1,9 +1,9 @@
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection, hapticLight } from '../../services/haptics';
+import { hapticSelection, hapticLight } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
@@ -14,9 +14,9 @@ import {
   DayRangeInfo,
   parseLocalDate,
   formatLocalDate,
-} from '../../domain/calendar/universalCalendarEngine';
-import { PHASE_CONFIG, CyclePhase } from '../../domain/health/cycleCalculations';
-import { PersonalCalendarEvent, PeriodLogRecord } from '../../stores/useRootStore';
+} from '@/domain/calendar/universalCalendarEngine';
+import { PHASE_CONFIG, CyclePhase } from '@/domain/health/cycleCalculations';
+import { PersonalCalendarEvent, PeriodLogRecord } from '@/stores/useRootStore';
 
 export type PhaseConfig = (typeof PHASE_CONFIG)[CyclePhase];
 

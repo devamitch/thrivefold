@@ -2,13 +2,13 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { EyeTrackingStudio } from '../../../features/beta-lab/components/EyeTrackingStudio';
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { BetaBadge } from '@/components/ui/Badge';
+import { EyeTrackingStudio } from '@/features/beta-lab/components/EyeTrackingStudio';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
 
 const EYE_KINDS: BetaSessionKind[] = ['eye_scan', 'blink_bloom'];
 

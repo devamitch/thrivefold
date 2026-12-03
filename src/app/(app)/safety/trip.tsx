@@ -2,17 +2,17 @@ import { useRouter, type Href } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { TextField } from '../../../components/ui/TextField';
-import { currentMapLink, endTrip, messageContacts, startTrip } from '../../../services/safety/trip';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { TextField } from '@/components/ui/TextField';
+import { currentMapLink, endTrip, messageContacts, startTrip } from '@/services/safety/trip';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 
 const DURATIONS = [15, 30, 60, 90, 120];
 

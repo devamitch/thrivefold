@@ -16,8 +16,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from './Button';
 import FrostedView from './FrostedView';
 

@@ -16,21 +16,21 @@ import { StyleSheet, Text, View } from 'react-native';
 import { Image } from 'expo-image';
 import type { NativeSyntheticEvent } from 'react-native';
 
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { EyeTrackerSession, type EyeState } from '../../../domain/vision/eyeTracker';
-import { EyeScanFullScreen } from '../../../components/vision/EyeScanFullScreen';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { EyeTrackerSession, type EyeState } from '@/domain/vision/eyeTracker';
+import { EyeScanFullScreen } from '@/components/vision/EyeScanFullScreen';
 import { PoseDetectionAdapter } from '../experiments/pose-detection/PoseDetectionAdapter';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { hapticLight, hapticSuccess, hapticSelection } from '../../../services/haptics';
-import { useTheme } from '../../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { hapticLight, hapticSuccess, hapticSelection } from '@/services/haptics';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 import { VisualAcuityChart } from './VisualAcuityChart';
 import { BlinkBloomExercise } from './BlinkBloomExercise';
 import { NearFarFocusExercise } from './NearFarFocusExercise';
-import type { PoseFrame } from '../../../../modules/pose-landmarker';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import { recordBetaSession } from '../../../services/beta/recordSession';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import { recordBetaSession } from '@/services/beta/recordSession';
 
 type StudioMode = 'scanner' | 'bloom' | 'nearfar' | 'acuity';
 

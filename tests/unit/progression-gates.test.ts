@@ -1,5 +1,5 @@
-import { evaluateFeatureEligibility } from '../../src/domain/policy/engine';
-import type { UserEvaluationContext } from '../../src/domain/policy/types';
+import { evaluateFeatureEligibility } from '@/domain/policy/engine';
+import type { UserEvaluationContext } from '@/domain/policy/types';
 
 const adult = (over: Partial<UserEvaluationContext> = {}): UserEvaluationContext => ({
   userId: 'u1',

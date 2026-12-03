@@ -2,13 +2,13 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection } from '../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Badge } from '../ui/Badge';
 import { PressableScale } from '../ui/PressableScale';
-import { CycleData } from '../../stores/useRootStore';
+import { CycleData } from '@/stores/useRootStore';
 
 export interface MultiMonthForecastItem {
   monthLabel: string;

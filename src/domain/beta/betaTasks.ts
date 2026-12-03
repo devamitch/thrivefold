@@ -2,7 +2,7 @@
  * Daily beta tasks that sit inside today's quests: three a day, rotating, each done by a real
  * finished session of that kind today. Plus the numbers for the beta insights on Home.
  */
-import type { BetaSession, BetaSessionKind } from '../../stores/slices/appSlice';
+import type { BetaSession, BetaSessionKind } from '@/stores/slices/appSlice';
 
 export interface BetaTask {
   id: string;

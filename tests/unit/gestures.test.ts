@@ -1,5 +1,5 @@
-import { gestureIn, initialGestureState, stepGesture } from '../../src/domain/pose/gestures';
-import { LM, type Landmark } from '../../src/domain/pose/movement';
+import { gestureIn, initialGestureState, stepGesture } from '@/domain/pose/gestures';
+import { LM, type Landmark } from '@/domain/pose/movement';
 
 const p = (x: number, y: number): Landmark => ({ x, y, z: 0, visibility: 0.95 });
 function body(leftUp: boolean, rightUp: boolean): Landmark[] {

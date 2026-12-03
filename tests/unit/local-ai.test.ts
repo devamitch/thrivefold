@@ -1,5 +1,5 @@
-import { evaluateDeterministicRoutine } from '../../src/domain/ai/deterministicRules';
-import { classifyLocalInput } from '../../src/domain/ai/localClassifier';
+import { evaluateDeterministicRoutine } from '@/domain/ai/deterministicRules';
+import { classifyLocalInput } from '@/domain/ai/localClassifier';
 
 describe('Thrivefold Local-First AI & Deterministic Task Rules', () => {
   test('P0: High stress and low energy trigger breathing recommendation without cloud', () => {

@@ -3,11 +3,11 @@ import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { PressableScale } from '../ui/PressableScale';
-import { CycleData, PersonalCalendarEvent, PeriodLogRecord } from '../../stores/useRootStore';
+import { CycleData, PersonalCalendarEvent, PeriodLogRecord } from '@/stores/useRootStore';
 
 export interface CycleHistoryViewProps {
   isWomen: boolean;

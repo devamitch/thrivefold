@@ -1,24 +1,24 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Linking, Platform, Share, StyleSheet, Text, View } from 'react-native';
-import { Toggle } from '../../../components/ui/Toggle';
+import { Toggle } from '@/components/ui/Toggle';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { buildFhirBundle, fhirGender } from '../../../domain/interop/fhir';
-import { dailyHeartRate } from '../../../domain/interop/readings';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { buildFhirBundle, fhirGender } from '@/domain/interop/fhir';
+import { dailyHeartRate } from '@/domain/interop/readings';
 import {
   bluetoothOn,
   connectHeartRate,
   ensureBlePermissions,
   scanHeartRateMonitors,
   type HeartRateConnection,
-} from '../../../services/integrations/bleHeartRate';
+} from '@/services/integrations/bleHeartRate';
 import {
   HC_DATA_TYPES,
   connectHealthConnect,
@@ -28,10 +28,10 @@ import {
   syncHealthConnect,
   type HcDataType,
   type HcStatus,
-} from '../../../services/integrations/healthConnect';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { PressableScale } from '../../../components/ui/PressableScale';
+} from '@/services/integrations/healthConnect';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 /** Stable empty list: a new [] in a store selector would re-render forever. */
 const NO_PERIODS: never[] = [];

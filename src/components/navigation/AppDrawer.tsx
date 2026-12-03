@@ -22,14 +22,14 @@ import Animated, {
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Defs, RadialGradient, Stop } from 'react-native-svg';
-import { hapticSelection } from '../../services/haptics';
+import { hapticSelection } from '@/services/haptics';
 
-import { DRAWER_SECTIONS } from '../../navigation/drawerItems';
-import { globalVoiceController } from '../../services/voice/globalVoiceController';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import type { ThemeColors } from '../../theme/colors';
-import type { ProductExperience } from '../../theme/tokens';
-import { useTheme } from '../../theme/useTheme';
+import { DRAWER_SECTIONS } from '@/navigation/drawerItems';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import type { ThemeColors } from '@/theme/colors';
+import type { ProductExperience } from '@/theme/tokens';
+import { useTheme } from '@/theme/useTheme';
 import { Avatar } from '../ui/Avatar';
 import { PressableScale } from '../ui/PressableScale';
 import { SquircleSurface } from '../ui/SquircleSurface';

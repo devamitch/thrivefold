@@ -11,7 +11,7 @@ import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown, useReducedMotion } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { SquircleSurface } from '../ui/SquircleSurface';
 import { clock, type DoneSummary } from './useCoachSession';

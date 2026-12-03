@@ -8,7 +8,7 @@ import {
   stepReps,
   summarize,
   type Landmark,
-} from '../../src/domain/pose/movement';
+} from '@/domain/pose/movement';
 
 const point = (x: number, y: number, visibility = 0.95): Landmark => ({ x, y, z: 0, visibility });
 

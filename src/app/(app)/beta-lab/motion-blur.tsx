@@ -11,18 +11,18 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import {
   isMotionBlurSupported,
   MotionBlurAdapter,
-} from '../../../features/beta-lab/experiments/motion-blur/MotionBlurAdapter';
-import { useBetaSettings } from '../../../features/beta-lab/flags/betaFlags';
-import { hapticSelection } from '../../../services/haptics';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/features/beta-lab/experiments/motion-blur/MotionBlurAdapter';
+import { useBetaSettings } from '@/features/beta-lab/flags/betaFlags';
+import { hapticSelection } from '@/services/haptics';
+import { useTheme } from '@/theme/useTheme';
 
 export default function MotionBlurBetaScreen() {
   const router = useRouter();

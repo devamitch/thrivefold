@@ -37,8 +37,8 @@ jest.mock('expo-sqlite', () => ({
   })),
 }));
 
-import { useRootStore } from '../../src/stores/useRootStore';
-import type { LedgerEntry } from '../../src/domain/game/progression';
+import { useRootStore } from '@/stores/useRootStore';
+import type { LedgerEntry } from '@/domain/game/progression';
 
 const entry = (key: string, xp: number): LedgerEntry => ({
   key,

@@ -1,7 +1,7 @@
 import { Redirect, Stack } from 'expo-router';
 
-import { canUseCorrespondence } from '../../../navigation/eligibility';
-import { useRootStore } from '../../../stores/useRootStore';
+import { canUseCorrespondence } from '@/navigation/eligibility';
+import { useRootStore } from '@/stores/useRootStore';
 
 export default function SocialLayout() {
   const allowed = useRootStore(canUseCorrespondence);

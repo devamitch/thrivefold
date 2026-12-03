@@ -4,7 +4,7 @@
  * Each recent alert's polygon is checked against the person's chosen place; matching alerts
  * that have not expired are returned with their sender, times and instruction. Cached 20 minutes.
  */
-import { inPolygon, parsePolygon, type OfficialAlert } from '../../domain/world/outdoor';
+import { inPolygon, parsePolygon, type OfficialAlert } from '@/domain/world/outdoor';
 import { getText } from './http';
 
 const FEED = 'https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml';

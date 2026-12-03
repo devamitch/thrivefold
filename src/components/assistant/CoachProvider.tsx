@@ -18,18 +18,18 @@ import { usePathname } from 'expo-router';
 import React, { createContext, Suspense, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 
-import type { PersonaId } from '../../domain/assistant/personas';
-import { speakCoachLine, stopCoachSpeech } from '../../services/ai/coachVoiceService';
-import { agentEngine } from '../../services/assistant/agentEngine';
-import { articlesFor } from '../../content/learn';
-import { refreshAppKnowledge } from '../../services/assistant/appKnowledge';
-import { onlineLibrary } from '../../services/learn/onlineLibrary';
-import { chatStore } from '../../services/assistant/chatStore';
-import { thriveRag } from '../../services/local-ai/rag/thriveRag';
-import { syncCareReminders } from '../../services/notifications/careReminders';
-import { syncRoutineReminders } from '../../services/notifications/routineReminders';
-import { globalVoiceController } from '../../services/voice/globalVoiceController';
-import { useRootStore } from '../../stores/useRootStore';
+import type { PersonaId } from '@/domain/assistant/personas';
+import { speakCoachLine, stopCoachSpeech } from '@/services/ai/coachVoiceService';
+import { agentEngine } from '@/services/assistant/agentEngine';
+import { articlesFor } from '@/content/learn';
+import { refreshAppKnowledge } from '@/services/assistant/appKnowledge';
+import { onlineLibrary } from '@/services/learn/onlineLibrary';
+import { chatStore } from '@/services/assistant/chatStore';
+import { thriveRag } from '@/services/local-ai/rag/thriveRag';
+import { syncCareReminders } from '@/services/notifications/careReminders';
+import { syncRoutineReminders } from '@/services/notifications/routineReminders';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
+import { useRootStore } from '@/stores/useRootStore';
 
 // The sheet (list, composer, companion art) is loaded and mounted only once it is first opened,
 // so app start does not pay for it.

@@ -3,14 +3,14 @@ import { Image } from 'expo-image';
 import React, { useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 
-import { MediaPipeTools, type DetectedObject } from '../../../../modules/pose-landmarker/tools';
-import { CameraCapture } from '../../../components/camera/CameraCapture';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { describeObjects } from '../../../domain/assist/objects';
-import { useTheme } from '../../../theme/useTheme';
+import { MediaPipeTools, type DetectedObject } from '@/modules/pose-landmarker/tools';
+import { CameraCapture } from '@/components/camera/CameraCapture';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { describeObjects } from '@/domain/assist/objects';
+import { useTheme } from '@/theme/useTheme';
 
 /** "What's in front of me": take a photo and hear the objects in it, found on the phone (MediaPipe Object Detector). */
 export default function LookAroundScreen() {

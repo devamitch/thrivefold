@@ -8,7 +8,7 @@
  */
 
 import * as Haptics from 'expo-haptics';
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 
 export function isHapticsEnabled(): boolean {
   try {

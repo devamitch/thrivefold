@@ -5,11 +5,11 @@ import {
   pearson,
   recentLoad,
   type InsightCheckIn,
-} from '../../src/domain/ai/insights';
-import { searchDocuments, tokenize, type RetrievalDocument } from '../../src/domain/ai/localRetrieval';
-import { classifyLocalInput } from '../../src/domain/ai/localClassifier';
-import { evaluateDeterministicRoutine } from '../../src/domain/ai/deterministicRules';
-import { activeMemories, type MemoryItem } from '../../src/domain/ai/types';
+} from '@/domain/ai/insights';
+import { searchDocuments, tokenize, type RetrievalDocument } from '@/domain/ai/localRetrieval';
+import { classifyLocalInput } from '@/domain/ai/localClassifier';
+import { evaluateDeterministicRoutine } from '@/domain/ai/deterministicRules';
+import { activeMemories, type MemoryItem } from '@/domain/ai/types';
 
 const TODAY = '2026-10-23';
 

@@ -2,7 +2,7 @@ import {
   parseVoiceCommand,
   voiceCommandResponseSpeech,
   type VoiceCommand,
-} from '../../src/domain/coach/voiceCommands';
+} from '@/domain/coach/voiceCommands';
 
 describe('Voice Commands Engine', () => {
   it('correctly parses common workout commands', () => {

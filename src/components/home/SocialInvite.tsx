@@ -2,9 +2,9 @@ import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { shouldOfferSocialPath } from '../../domain/policy/socialReveal';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { shouldOfferSocialPath } from '@/domain/policy/socialReveal';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { Card } from '../ui/Card';
 

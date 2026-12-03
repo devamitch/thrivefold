@@ -4,26 +4,26 @@ import { useRouter } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { LootBoxModal } from '../../components/game/LootBoxModal';
-import { AppBottomSheetModal } from '../../components/ui/AppBottomSheetModal';
-import { AppHeader } from '../../components/ui/AppHeader';
-import { Badge } from '../../components/ui/Badge';
-import { Button } from '../../components/ui/Button';
-import { Card } from '../../components/ui/Card';
-import { Chip } from '../../components/ui/Chip';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { RewardAssets } from '../../constants/assets';
+import { LootBoxModal } from '@/components/game/LootBoxModal';
+import { AppBottomSheetModal } from '@/components/ui/AppBottomSheetModal';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { RewardAssets } from '@/constants/assets';
 import {
   chestKey,
   LEVEL_CHESTS,
   MARKET,
   type LevelChest,
   type MarketItem,
-} from '../../domain/game/rewards';
-import { hapticHeavy, hapticLight, hapticSuccess } from '../../services/haptics/hapticFeedback';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+} from '@/domain/game/rewards';
+import { hapticHeavy, hapticLight, hapticSuccess } from '@/services/haptics/hapticFeedback';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 type MarketplaceTab = 'market' | 'chests' | 'inventory';
 type DigitalFilter = 'all' | 'cards' | 'badges' | 'stickers';

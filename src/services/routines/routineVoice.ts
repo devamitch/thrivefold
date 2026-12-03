@@ -1,2 +1,2 @@
-export * from '../../components/routines/routineVoice';
+export * from '@/components/routines/routineVoice';
 

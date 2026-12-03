@@ -1,24 +1,24 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useState, useEffect, useRef } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Button } from '../../../components/ui/Button';
-import { TextField } from '../../../components/ui/TextField';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { ACTIVITY_TYPES } from '../../../domain/fitness/workouts';
-import { MET_BY_ACTIVITY, DEFAULT_WEIGHT_KG } from '../../../domain/activity/calories';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { useBetaEnabled } from '../../../hooks/useBetaEnabled';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Button } from '@/components/ui/Button';
+import { TextField } from '@/components/ui/TextField';
+import { BetaBadge } from '@/components/ui/Badge';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { ACTIVITY_TYPES } from '@/domain/fitness/workouts';
+import { MET_BY_ACTIVITY, DEFAULT_WEIGHT_KG } from '@/domain/activity/calories';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 
 const DISTANCE_TYPES = new Set(['Walking', 'Running', 'Treadmill', 'Walking pad', 'Cycling', 'Swimming', 'Rowing', 'Hiking']);
 

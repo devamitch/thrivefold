@@ -1,5 +1,5 @@
 import { BlurTargetView } from 'expo-blur';
-import { hapticLight } from '../../services/haptics';
+import { hapticLight } from '@/services/haptics';
 import { useSegments } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import React, { ReactNode, useEffect, useMemo, useState, type RefObject } from 'react';
@@ -23,8 +23,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { SquircleSurface } from '../ui';
 import {
   DRAWER_EDGE_WIDTH,

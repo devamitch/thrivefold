@@ -1,18 +1,18 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { Link, useLocalSearchParams, type Href } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../../components/ui/AppHeader';
-import { Button } from '../../../../components/ui/Button';
-import { Card } from '../../../../components/ui/Card';
-import { ScreenContainer } from '../../../../components/ui/ScreenContainer';
-import { YouTubePlayer } from '../../../../components/workout/YouTubePlayer';
-import { videoFor } from '../../../../content/exerciseVideos';
-import { exerciseById } from '../../../../domain/fitness/workouts';
-import { movementForExercise } from '../../../../domain/pose/movement';
-import { useTheme } from '../../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { YouTubePlayer } from '@/components/workout/YouTubePlayer';
+import { videoFor } from '@/content/exerciseVideos';
+import { exerciseById } from '@/domain/fitness/workouts';
+import { movementForExercise } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
 
 /** One exercise: how to do it, the tutorial, safety, and ways to do or log it. */
 export default function ExerciseDetailScreen() {

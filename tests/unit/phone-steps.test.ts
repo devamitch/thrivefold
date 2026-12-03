@@ -3,8 +3,8 @@ import {
   mergeReadings,
   phoneStepReadings,
   stepsByDate,
-} from '../../src/domain/interop/readings';
-import { getEqualizerBars } from '../../src/domain/analytics/dashboardAnalytics';
+} from '@/domain/interop/readings';
+import { getEqualizerBars } from '@/domain/analytics/dashboardAnalytics';
 
 describe('phone step readings', () => {
   it('maps device days to stable phone_sensor readings with provenance', () => {
@@ -44,7 +44,7 @@ describe('phone step readings', () => {
   });
 });
 
-import { dailyVitals } from '../../src/domain/interop/readings';
+import { dailyVitals } from '@/domain/interop/readings';
 
 describe('device vitals', () => {
   it('keeps the latest reading per day with min/max, and drops implausible values', () => {

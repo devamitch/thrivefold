@@ -1,8 +1,8 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import type { EqualizerBar } from '../../domain/analytics/dashboardAnalytics';
-import { useTheme } from '../../theme/useTheme';
+import type { EqualizerBar } from '@/domain/analytics/dashboardAnalytics';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 
 interface Props {

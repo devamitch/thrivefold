@@ -3,14 +3,14 @@ import { useFocusEffect } from 'expo-router';
 import React, { useCallback, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { AnvayKoshIcon } from '../../../components/brand/AnvayKoshIcon';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import type { VaultField, VaultProfile } from '../../../domain/ecosystem/anvayVault';
-import { googleAvailable, signInWithGoogle } from '../../../services/account/googleAccount';
+import { AnvayKoshIcon } from '@/components/brand/AnvayKoshIcon';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import type { VaultField, VaultProfile } from '@/domain/ecosystem/anvayVault';
+import { googleAvailable, signInWithGoogle } from '@/services/account/googleAccount';
 import {
   anvayIdStatus,
   deleteVault,
@@ -20,16 +20,16 @@ import {
   syncVault,
   type AnvayApp,
   type AnvayIdStatus,
-} from '../../../services/ecosystem/anvayKosh';
+} from '@/services/ecosystem/anvayKosh';
 import {
   pullProfile,
   pullProgress,
   pushProfile,
   pushProgress,
-} from '../../../services/account/profileSync';
-import { hapticSuccess } from '../../../services/haptics';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/account/profileSync';
+import { hapticSuccess } from '@/services/haptics';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const FIELD_LABEL: Record<VaultField, string> = {
   display_name: 'Name',

@@ -1,16 +1,16 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, ScrollView, View } from 'react-native';
 import { Link, type Href } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { useTheme } from '../../../theme/useTheme';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { useTheme } from '@/theme/useTheme';
 import MenHealthScreen from './men/index';
 import PrideHealthScreen from './pride/index';
-import { BetaStudioEntries } from '../../../components/beta/BetaStudioEntries';
+import { BetaStudioEntries } from '@/components/beta/BetaStudioEntries';
 
 export default function HealthIndexScreen() {
   const { colors, typography, spacing, experience } = useTheme();

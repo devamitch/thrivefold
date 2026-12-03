@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState, PermissionsAndroid, Platform } from 'react-native';
 
-import { StepCounter, type PhoneStepDay } from '../../../modules/step-counter';
-import { phoneStepReadings } from '../../domain/interop/readings';
-import { useRootStore } from '../../stores/useRootStore';
+import { StepCounter, type PhoneStepDay } from '@/modules/step-counter';
+import { phoneStepReadings } from '@/domain/interop/readings';
+import { useRootStore } from '@/stores/useRootStore';
 
 /**
  * Phone step counting (Android hardware step counter).

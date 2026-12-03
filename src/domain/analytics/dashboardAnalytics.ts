@@ -9,7 +9,7 @@
  */
 
 import { formatLocalDate } from '../calendar/universalCalendarEngine';
-import type { DailyCheckInRecord } from '../../stores/slices/healthSlice';
+import type { DailyCheckInRecord } from '@/stores/slices/healthSlice';
 import { stepsByDate, type DeviceReading } from '../interop/readings';
 
 export type TimeRange = 'today' | 'week' | 'month';

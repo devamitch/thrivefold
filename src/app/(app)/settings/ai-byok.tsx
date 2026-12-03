@@ -3,20 +3,20 @@ import React, { useState } from 'react';
 import { router } from 'expo-router';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { readerHref } from '../../../services/learn/reader';
+import { readerHref } from '@/services/learn/reader';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { TextField } from '../../../components/ui/TextField';
-import { testProviderKey } from '../../../services/ai/providers';
-import type { AiDeliveryMode, UserApiKeys } from '../../../stores/slices/appSlice';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { TextField } from '@/components/ui/TextField';
+import { testProviderKey } from '@/services/ai/providers';
+import type { AiDeliveryMode, UserApiKeys } from '@/stores/slices/appSlice';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 interface ProviderConfig {
   id: keyof UserApiKeys;

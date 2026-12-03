@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-import { hapticLight, hapticWarning } from '../../services/haptics/hapticFeedback';
-import { useTheme } from '../../theme/useTheme';
+import { hapticLight, hapticWarning } from '@/services/haptics/hapticFeedback';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from '../ui/PressableScale';
 
 const LETTERS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];

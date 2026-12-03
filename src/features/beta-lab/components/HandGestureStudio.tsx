@@ -3,17 +3,17 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Modal, StyleSheet, Text, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { HandTrackerSession, type HandState } from '../../../domain/vision/handTracker';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { HandTrackerSession, type HandState } from '@/domain/vision/handTracker';
 import { PoseDetectionAdapter } from '../experiments/pose-detection/PoseDetectionAdapter';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { hapticLight, hapticSuccess } from '../../../services/haptics';
-import { useTheme } from '../../../theme/useTheme';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
+import { useTheme } from '@/theme/useTheme';
 import type { NativeSyntheticEvent } from 'react-native';
-import type { PoseFrame } from '../../../../modules/pose-landmarker';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import { recordBetaSession } from '../../../services/beta/recordSession';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import { recordBetaSession } from '@/services/beta/recordSession';
 
 export function HandGestureStudio() {
   const { colors, typography, spacing } = useTheme();

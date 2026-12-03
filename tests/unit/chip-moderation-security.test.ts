@@ -1,5 +1,5 @@
-import { validateChipSequence, MAX_CHIPS_PER_COMPOSITION } from '../../src/domain/chips/moderation';
-import { APPROVED_CHIPS } from '../../src/domain/chips/catalog';
+import { validateChipSequence, MAX_CHIPS_PER_COMPOSITION } from '@/domain/chips/moderation';
+import { APPROVED_CHIPS } from '@/domain/chips/catalog';
 
 describe('Thrivefold Chip Moderation & Anti-Injection Security Tests', () => {
   test('Disallows empty or missing chip arrays', () => {

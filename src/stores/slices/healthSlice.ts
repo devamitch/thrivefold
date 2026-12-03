@@ -1,12 +1,12 @@
 import type { StateCreator } from 'zustand';
 
 import type { RootState } from '../rootTypes';
-import { CyclePhase } from '../../domain/health/cycleCalculations';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import type { PoseSessionSummary } from '../../domain/pose/movement';
-import type { MealItem } from '../../domain/nutrition/foods';
-import type { ActivityLog, WorkoutSession } from '../../domain/fitness/workouts';
-import type { VitalRecord } from '../../domain/health/vitals';
+import { CyclePhase } from '@/domain/health/cycleCalculations';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import type { PoseSessionSummary } from '@/domain/pose/movement';
+import type { MealItem } from '@/domain/nutrition/foods';
+import type { ActivityLog, WorkoutSession } from '@/domain/fitness/workouts';
+import type { VitalRecord } from '@/domain/health/vitals';
 
 
 export type FlowIntensity = 'none' | 'spotting' | 'light' | 'medium' | 'heavy';

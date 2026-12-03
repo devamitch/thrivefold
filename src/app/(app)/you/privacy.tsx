@@ -1,16 +1,16 @@
 import { Link, type Href } from 'expo-router';
 import React, { useState } from 'react';
 import { Platform, Share, Text } from 'react-native';
-import { Toggle } from '../../../components/ui/Toggle';
+import { Toggle } from '@/components/ui/Toggle';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SettingsRow } from '../../../components/ui/SettingsRow';
-import { buildLocalExport, exportRawJson, restoreFromBackup } from '../../../services/privacy/localData';
-import { firebaseAnalytics } from '../../../services/telemetry/firebaseAnalytics';
-import { clearSummaryOutbox, enqueueFinishedWeeks, flushSummaryOutbox, outboxStatus } from '../../../services/sync/summaryOutbox';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SettingsRow } from '@/components/ui/SettingsRow';
+import { buildLocalExport, exportRawJson, restoreFromBackup } from '@/services/privacy/localData';
+import { firebaseAnalytics } from '@/services/telemetry/firebaseAnalytics';
+import { clearSummaryOutbox, enqueueFinishedWeeks, flushSummaryOutbox, outboxStatus } from '@/services/sync/summaryOutbox';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** What stays on the phone, what can leave it, and the tools to export or share. */
 export default function PrivacyScreen() {

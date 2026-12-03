@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
-import { asyncKeyValueStorage as AsyncStorage } from '../../../stores/persistStorage';
+import { asyncKeyValueStorage as AsyncStorage } from '@/stores/persistStorage';
 import { GUIDES, parseIntent, type GuideName } from './intents';
 import { useThriveRig, type ThriveRig } from './rig';
 import type { Activity, FaceSignal, Mood, Period } from './types';

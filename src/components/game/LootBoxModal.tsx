@@ -16,11 +16,11 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { RewardAssets } from '../../constants/assets';
-import { chestKey, type LevelChest } from '../../domain/game/rewards';
-import { hapticHeavy, hapticLight, hapticSuccess } from '../../services/haptics/hapticFeedback';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { RewardAssets } from '@/constants/assets';
+import { chestKey, type LevelChest } from '@/domain/game/rewards';
+import { hapticHeavy, hapticLight, hapticSuccess } from '@/services/haptics/hapticFeedback';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 
 type Stage = 'idle' | 'opening' | 'burst' | 'revealed';

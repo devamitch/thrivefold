@@ -4,7 +4,7 @@ import {
   FaithTradition,
   generateObservanceCalendarEvents,
   ValuesProfile,
-} from '../../src/domain/community/religionEngine';
+} from '@/domain/community/religionEngine';
 
 describe('Thrivefold Religion & Values Finishing Engine', () => {
   test('Strict safety: All major traditions have curated, dignified wellbeing observances', () => {

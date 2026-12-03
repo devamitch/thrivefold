@@ -6,7 +6,7 @@
 import Constants from 'expo-constants';
 import { GoogleSignin, isErrorWithCode, isSuccessResponse, statusCodes } from '@react-native-google-signin/google-signin';
 
-import { birthDateFromPeople, factsFromPeople, type ProfileFacts } from '../../domain/account/googleProfile';
+import { birthDateFromPeople, factsFromPeople, type ProfileFacts } from '@/domain/account/googleProfile';
 import { supabase } from '../supabase/supabaseClient';
 import { crashReporting } from '../telemetry/crashReporting';
 

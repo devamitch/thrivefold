@@ -1,9 +1,9 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import type { CalorieBreakdown } from '../../domain/activity/calories';
-import type { EqualizerBar } from '../../domain/analytics/dashboardAnalytics';
-import { useTheme } from '../../theme/useTheme';
+import type { CalorieBreakdown } from '@/domain/activity/calories';
+import type { EqualizerBar } from '@/domain/analytics/dashboardAnalytics';
+import { useTheme } from '@/theme/useTheme';
 import { AppBottomSheetModal } from '../ui/AppBottomSheetModal';
 import { Card } from '../ui/Card';
 import { Chip } from '../ui/Chip';

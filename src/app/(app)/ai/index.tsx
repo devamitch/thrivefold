@@ -1,23 +1,23 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useMemo, useState } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Link, useRouter, type Href } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
-import { Badge } from '../../../components/ui/Badge';
-import { Header } from '../../../components/ui/Header';
-import { TextField } from '../../../components/ui/TextField';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { checkInsUntilInsights, computeInsights, type Insight } from '../../../domain/ai/insights';
-import { searchDocuments, type RetrievalDocument } from '../../../domain/ai/localRetrieval';
-import { activeMemories } from '../../../domain/ai/types';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { totals } from '../../../domain/nutrition/foods';
-import { PressableScale } from '../../../components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { Badge } from '@/components/ui/Badge';
+import { Header } from '@/components/ui/Header';
+import { TextField } from '@/components/ui/TextField';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { checkInsUntilInsights, computeInsights, type Insight } from '@/domain/ai/insights';
+import { searchDocuments, type RetrievalDocument } from '@/domain/ai/localRetrieval';
+import { activeMemories } from '@/domain/ai/types';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { totals } from '@/domain/nutrition/foods';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 const KIND_LABEL: Record<Insight['kind'], string> = {
   trend: 'This week',

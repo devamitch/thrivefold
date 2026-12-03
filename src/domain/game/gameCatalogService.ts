@@ -1,5 +1,5 @@
-import catalogV3Json from '../../content/game/thrivefold_real_game_catalog_v3.json';
-import { ProductExperience } from '../../theme/tokens';
+import catalogV3Json from '@/content/game/thrivefold_real_game_catalog_v3.json';
+import { ProductExperience } from '@/theme/tokens';
 import { levelProgress, type LevelProgress } from './progression';
 import {
   ChapterDefinition,

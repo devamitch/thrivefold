@@ -27,6 +27,23 @@ module.exports = defineConfig([
     rules: { 'import/namespace': 'off' },
   },
   {
+    // Prevent new deeply nested cross-module relative imports (use @/ or @/modules/).
+    files: ['src/**/*.{ts,tsx}', 'tests/**/*.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'warn',
+        {
+          patterns: [
+            {
+              group: ['../../../*', '../../../../*'],
+              message: 'Use @/ or @/modules/ path aliases for cross-module imports.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     ignores: ['dist/*', 'android/*', 'ios/*', 'modules/*/android/*', 'modules/*/ios/*'],
   },
 ]);

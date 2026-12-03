@@ -2,13 +2,13 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useRef, useState } from 'react';
 import { StyleSheet, Text, Vibration, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { importantSound } from '../../../domain/assist/sounds';
-import { useAudioSense } from '../../../services/voice/useAudioSense';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { importantSound } from '@/domain/assist/sounds';
+import { useAudioSense } from '@/services/voice/useAudioSense';
+import { useTheme } from '@/theme/useTheme';
 
 /**
  * Sound alerts for people who are hard of hearing: while this screen is open, the phone listens

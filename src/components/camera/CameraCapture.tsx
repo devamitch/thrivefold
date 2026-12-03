@@ -5,8 +5,8 @@ import { ActivityIndicator, Modal, StyleSheet, Text, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { FoodCameraView, type FoodCameraHandle } from '../../../modules/pose-landmarker/food';
-import { ensureCameraPermission } from '../../services/sensors/cameraPermission';
+import { FoodCameraView, type FoodCameraHandle } from '@/modules/pose-landmarker/food';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
 import { PressableScale } from '../ui/PressableScale';
 
 interface Props {

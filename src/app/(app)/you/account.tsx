@@ -2,13 +2,13 @@ import { useRouter } from 'expo-router';
 import React from 'react';
 import { Text } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SettingsRow } from '../../../components/ui/SettingsRow';
-import { deleteAccountEverywhere, signOutEverywhere } from '../../../services/account/accountService';
-import { eraseLocalData, exportDataToWorkbook, exportRawJson } from '../../../services/privacy/localData';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SettingsRow } from '@/components/ui/SettingsRow';
+import { deleteAccountEverywhere, signOutEverywhere } from '@/services/account/accountService';
+import { eraseLocalData, exportDataToWorkbook, exportRawJson } from '@/services/privacy/localData';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** Who is signed in, sign out, and erase. */
 export default function AccountScreen() {

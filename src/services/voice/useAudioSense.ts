@@ -7,7 +7,7 @@ import { ExpoSpeechRecognitionModule } from 'expo-speech-recognition';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { PermissionsAndroid, Platform } from 'react-native';
 
-import { AudioSense, type PitchEvent, type SoundEvent } from '../../../modules/pose-landmarker/audio';
+import { AudioSense, type PitchEvent, type SoundEvent } from '@/modules/pose-landmarker/audio';
 import { coachVoice } from '../ai/coachVoice';
 
 async function micPermission(): Promise<boolean> {

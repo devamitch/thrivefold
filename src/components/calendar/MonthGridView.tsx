@@ -1,6 +1,6 @@
 import { SquircleSurface } from '../ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection, hapticLight } from '../../services/haptics';
+import { hapticSelection, hapticLight } from '@/services/haptics';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
@@ -8,9 +8,9 @@ import {
   CalendarEvent,
   DayCalendarCell,
   getDayRangeInfo,
-} from '../../domain/calendar/universalCalendarEngine';
-import { CycleData, PersonalCalendarEvent } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+} from '@/domain/calendar/universalCalendarEngine';
+import { CycleData, PersonalCalendarEvent } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';
 

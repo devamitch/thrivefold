@@ -1,7 +1,7 @@
 import type { StateCreator } from 'zustand';
 
 import type { RootState } from '../rootTypes';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 
 
 export interface UserProfile {

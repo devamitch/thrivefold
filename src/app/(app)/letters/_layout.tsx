@@ -1,8 +1,8 @@
 import { Stack } from 'expo-router';
 
-import { canUseCorrespondence } from '../../../navigation/eligibility';
-import { SocialGate } from '../../../components/social/SocialGate';
-import { useRootStore } from '../../../stores/useRootStore';
+import { canUseCorrespondence } from '@/navigation/eligibility';
+import { SocialGate } from '@/components/social/SocialGate';
+import { useRootStore } from '@/stores/useRootStore';
 
 export default function LettersLayout() {
   // Route-level gate: a direct link cannot open correspondence for someone not eligible.

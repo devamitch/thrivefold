@@ -5,7 +5,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import { Easing, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import Svg, { Circle } from 'react-native-svg';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { useRouter, type Href } from 'expo-router';
 import { Avatar } from '../ui/Avatar';
 import { PressableScale } from '../ui/PressableScale';

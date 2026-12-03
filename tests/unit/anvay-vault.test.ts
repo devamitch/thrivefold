@@ -1,4 +1,4 @@
-import { fillEmpty, usable } from '../../src/domain/ecosystem/anvayVault';
+import { fillEmpty, usable } from '@/domain/ecosystem/anvayVault';
 
 describe('Anvay Vault merge', () => {
   const at = '2026-10-28T10:00:00.000Z';

@@ -1,4 +1,4 @@
-import { dailyBrief, type BriefInput } from '../../src/domain/assistant/dailyBrief';
+import { dailyBrief, type BriefInput } from '@/domain/assistant/dailyBrief';
 
 const base: BriefInput = {
   name: 'Amit', hour: 9, today: '2026-10-30', checkedInToday: false, waterGlasses: 1, waterTarget: 8,

@@ -1,4 +1,4 @@
-import { MODEL_CATALOG } from '../../modules/local-ai/src/modelCatalog';
+import { MODEL_CATALOG } from '@/modules/local-ai/src/modelCatalog';
 
 const mmkvMap = new Map<string, string>();
 jest.mock('react-native-mmkv', () => ({
@@ -31,10 +31,10 @@ jest.mock('react-native', () => ({
   Platform: { OS: 'android', Version: 35 },
 }));
 
-import { ensureLocalModel } from '../../src/services/ai/localModel';
-import { discoverInstalledModels, ensureRuntimeStagedForModel, readModelRegistry } from '../../src/services/ai/modelRegistry';
-import { connectPersistentModelFolder, setUpBrain } from '../../src/services/ai/modelSetup';
-import { useRootStore } from '../../src/stores/useRootStore';
+import { ensureLocalModel } from '@/services/ai/localModel';
+import { discoverInstalledModels, ensureRuntimeStagedForModel, readModelRegistry } from '@/services/ai/modelRegistry';
+import { connectPersistentModelFolder, setUpBrain } from '@/services/ai/modelSetup';
+import { useRootStore } from '@/stores/useRootStore';
 
 const files = new Map<string, { size: number; content?: string }>();
 
@@ -114,8 +114,8 @@ const mockMigrateLocalModel = jest.fn(async (_localPath: string, modelId: string
   alreadyPresent: false,
 }));
 
-jest.mock('../../modules/local-ai', () => {
-  const actual = jest.requireActual('../../modules/local-ai/src/modelCatalog');
+jest.mock('@/modules/local-ai', () => {
+  const actual = jest.requireActual('@/modules/local-ai/src/modelCatalog');
   return {
     ...actual,
     DurableDownloads: null,

@@ -1,5 +1,5 @@
-import type { Routine } from '../../domain/routines';
-import { useRootStore } from '../../stores/useRootStore';
+import type { Routine } from '@/domain/routines';
+import { useRootStore } from '@/stores/useRootStore';
 import { RoutineSheet } from './RoutineSheet';
 
 interface EditRoutineModalProps {

@@ -3,15 +3,15 @@ import { Link, type Href } from 'expo-router';
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { formatLocalDate, parseLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { totals } from '../../domain/nutrition/foods';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import type { ProductExperience } from '../../theme/tokens';
-import { useTheme } from '../../theme/useTheme';
+import { formatLocalDate, parseLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { totals } from '@/domain/nutrition/foods';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import type { ProductExperience } from '@/theme/tokens';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from '../ui/PressableScale';
 import { SquircleSurface } from '../ui/SquircleSurface';
 import { BetaBadge } from '../ui/Badge';
-import { useBetaEnabled } from '../../hooks/useBetaEnabled';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
 
 interface Tile {
   icon: keyof typeof Ionicons.glyphMap;

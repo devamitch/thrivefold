@@ -1,10 +1,10 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { StyleSheet, View, type NativeSyntheticEvent } from 'react-native';
 
-import type { PoseFrame } from '../../../../modules/pose-landmarker';
-import { PoseDetectionAdapter } from '../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import { useTheme } from '../../../theme/useTheme';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import { useTheme } from '@/theme/useTheme';
 import type { FaceSignal } from './types';
 
 const avg = (a?: number, b?: number) => ((a ?? 0) + (b ?? 0)) / 2;

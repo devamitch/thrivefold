@@ -1,7 +1,7 @@
 import React from 'react';
 import { Tabs } from 'expo-router';
-import { useTheme } from '../../../theme/useTheme';
-import { CustomTabBar } from '../../../components/navigation/CustomTabBar';
+import { useTheme } from '@/theme/useTheme';
+import { CustomTabBar } from '@/components/navigation/CustomTabBar';
 
 export default function TabsLayout() {
   const { colors } = useTheme();

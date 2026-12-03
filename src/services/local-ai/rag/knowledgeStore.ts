@@ -1,5 +1,5 @@
 import * as SQLite from 'expo-sqlite';
-import { LocalAI, type DocumentChunkResult } from '../../../../modules/local-ai';
+import { LocalAI, type DocumentChunkResult } from '@/modules/local-ai';
 import { cosineSimilarity } from '../memory/vectorMath';
 import { anvayFtsStore } from '../search/anvayFtsStore';
 import { getSharedLocalMemoryDb } from '../db/localMemoryDb';

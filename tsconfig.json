@@ -4,6 +4,7 @@
     "strict": true,
     "types": ["node", "jest"],
     "paths": {
+      "@/modules/*": ["./modules/*"],
       "@/*": ["./src/*"],
       "@assets/*": ["./assets/*"],
       "setu-squircle": ["./modules/setu-squircle"],

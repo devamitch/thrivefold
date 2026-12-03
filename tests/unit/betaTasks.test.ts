@@ -1,4 +1,4 @@
-import { betaInsights, betaTasksFor } from '../../src/domain/beta/betaTasks';
+import { betaInsights, betaTasksFor } from '@/domain/beta/betaTasks';
 
 const at = (d: number, h: number) => new Date(2026, 9, d, h).getTime();
 

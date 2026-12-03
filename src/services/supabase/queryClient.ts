@@ -1,7 +1,7 @@
 import { createSyncStoragePersister } from '@tanstack/query-sync-storage-persister';
 import { QueryClient } from '@tanstack/react-query';
 
-import { syncKeyValueStorage } from '../../stores/persistStorage';
+import { syncKeyValueStorage } from '@/stores/persistStorage';
 
 const DAY = 24 * 60 * 60 * 1000;
 

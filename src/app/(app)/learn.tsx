@@ -5,17 +5,17 @@ import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown, useReducedMotion } from 'react-native-reanimated';
 
-import { AppHeader } from '../../components/ui/AppHeader';
-import { Chip } from '../../components/ui/Chip';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { TextField } from '../../components/ui/TextField';
-import { articlesFor, type Article } from '../../content/learn';
-import { onlineLibrary, SOURCE_LABEL } from '../../services/learn/onlineLibrary';
-import { readerHref } from '../../services/learn/reader';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
-import { getArticleIllustration } from '../../utils/illustrationResolver';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { TextField } from '@/components/ui/TextField';
+import { articlesFor, type Article } from '@/content/learn';
+import { onlineLibrary, SOURCE_LABEL } from '@/services/learn/onlineLibrary';
+import { readerHref } from '@/services/learn/reader';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { getArticleIllustration } from '@/utils/illustrationResolver';
 
 const articleHref = (id: string) => `/(app)/learn-article?id=${id}` as Href;
 const libraryHref = (q?: string) => (q ? (`/(app)/learn-library?${new URLSearchParams({ q }).toString()}` as Href) : ('/(app)/learn-library' as Href));

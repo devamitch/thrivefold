@@ -2,14 +2,14 @@ import React, { useMemo } from 'react';
 import { Text } from 'react-native';
 import { Link, type Href } from 'expo-router';
 
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
-import { TrendBars, lastDays } from '../../../components/ui/TrendBars';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore } from '../../../stores/useRootStore';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { TrendBars, lastDays } from '@/components/ui/TrendBars';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 
 /** Mood, energy and stress over the last two weeks, from the person's own check-ins. */
 export default function MoodScreen() {

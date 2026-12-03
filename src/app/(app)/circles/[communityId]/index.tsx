@@ -3,18 +3,18 @@ import { useLocalSearchParams } from 'expo-router';
 import React, { useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { ChipComposer } from '../../../../components/dating/ChipComposer';
-import { AppBottomSheetModal } from '../../../../components/ui/AppBottomSheetModal';
-import { Badge } from '../../../../components/ui/Badge';
-import { Button } from '../../../../components/ui/Button';
-import { Card } from '../../../../components/ui/Card';
-import { Chip } from '../../../../components/ui/Chip';
-import { DatePickerModal } from '../../../../components/ui/DatePickerModal';
-import { Header } from '../../../../components/ui/Header';
-import { PressableScale } from '../../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../../components/ui/ScreenWrapper';
-import { TextField } from '../../../../components/ui/TextField';
-import type { ChipCategory } from '../../../../domain/chips/catalog';
+import { ChipComposer } from '@/components/dating/ChipComposer';
+import { AppBottomSheetModal } from '@/components/ui/AppBottomSheetModal';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { DatePickerModal } from '@/components/ui/DatePickerModal';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { TextField } from '@/components/ui/TextField';
+import type { ChipCategory } from '@/domain/chips/catalog';
 import {
   EVENT_LABEL,
   KIND_LABEL,
@@ -46,9 +46,9 @@ import {
   type GroupMember,
   type GroupMessage,
   type GroupRole,
-} from '../../../../services/supabase/groups';
-import { useRootStore } from '../../../../stores/useRootStore';
-import { useTheme } from '../../../../theme/useTheme';
+} from '@/services/supabase/groups';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const GROUP_CATEGORIES: { id: ChipCategory; label: string }[] = [
   { id: 'group_checkin', label: 'Check in' },

@@ -1,11 +1,11 @@
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { getPracticeMinuteBars } from '../../domain/analytics/dashboardAnalytics';
-import { useBetaEnabled } from '../../hooks/useBetaEnabled';
-import { useRootStore } from '../../stores/useRootStore';
+import { getPracticeMinuteBars } from '@/domain/analytics/dashboardAnalytics';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
+import { useRootStore } from '@/stores/useRootStore';
 import { MetricBarChart } from '../home/MetricBarChart';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { BetaEntryCard } from './BetaEntryCard';
 
 type Section = 'wellbeing' | 'movement' | 'steps' | 'progress';

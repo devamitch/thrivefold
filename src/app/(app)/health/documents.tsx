@@ -4,13 +4,13 @@ import { useMutation } from '@tanstack/react-query';
 import React, { useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { CameraCapture } from '../../../components/camera/CameraCapture';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
+import { CameraCapture } from '@/components/camera/CameraCapture';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import {
   readDocument,
   timeFromTiming,
@@ -18,9 +18,9 @@ import {
   type DocKind,
   type PrescriptionResult,
   type WorkoutPlanResult,
-} from '../../../services/documents/docReader';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/documents/docReader';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const KINDS: {
   kind: DocKind;

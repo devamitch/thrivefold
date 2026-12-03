@@ -1,4 +1,4 @@
-import { LocalAI } from '../../../../modules/local-ai';
+import { LocalAI } from '@/modules/local-ai';
 import { memoryStore } from '../memory/memoryStore';
 import type { MemoryRetrievalResult } from '../memory/types';
 

@@ -1,5 +1,5 @@
-import { getGameCatalog } from '../../src/domain/game/gameCatalogService';
-import { levelProgress, selectDailyTasks, type AssignmentContext } from '../../src/domain/game/progression';
+import { getGameCatalog } from '@/domain/game/gameCatalogService';
+import { levelProgress, selectDailyTasks, type AssignmentContext } from '@/domain/game/progression';
 import {
   EMPTY_BASELINE,
   fitFor,
@@ -7,7 +7,7 @@ import {
   SETUP_REWARDS,
   SETUP_XP_TOTAL,
   type SetupAnswers,
-} from '../../src/domain/game/setupProfile';
+} from '@/domain/game/setupProfile';
 
 const catalog = getGameCatalog();
 const answers = (over: Partial<SetupAnswers> = {}): SetupAnswers => ({

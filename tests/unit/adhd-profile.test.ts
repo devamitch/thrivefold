@@ -2,7 +2,7 @@ import {
   ADHD_QUESTIONS,
   ADHD_OPTIONS,
   evaluateAdhdAnswers,
-} from '../../src/domain/account/adhdProfile';
+} from '@/domain/account/adhdProfile';
 
 describe('ADHD & Focus Self-Reflection Screener', () => {
   it('has 6 HIPAA-aligned self-reflection questions from WHO ASRS-v1.1 Part A', () => {

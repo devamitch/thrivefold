@@ -1,15 +1,15 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Linking, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { globalVoiceController } from '../../../services/voice/globalVoiceController';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 
 export default function UrgentSupportScreen() {
   const { colors, typography, spacing, experience } = useTheme();

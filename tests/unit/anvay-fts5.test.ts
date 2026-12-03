@@ -1,4 +1,4 @@
-import { sanitizeFtsQuery, AnvayFtsStore, type SearchEntryInput } from '../../src/services/local-ai/search/anvayFtsStore';
+import { sanitizeFtsQuery, AnvayFtsStore, type SearchEntryInput } from '@/services/local-ai/search/anvayFtsStore';
 
 // In-memory mock database for testing FTS5 operations
 const mockSearchEntries: any[] = [];

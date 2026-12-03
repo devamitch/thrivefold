@@ -12,7 +12,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { SPLASH_BACKGROUND } from '../../theme/tokens';
+import { SPLASH_BACKGROUND } from '@/theme/tokens';
 import { AnimatedThrivefoldMark } from './AnimatedThrivefoldMark';
 
 /** Same width as expo-splash-screen's `imageWidth`, so the hand-over is seamless. */

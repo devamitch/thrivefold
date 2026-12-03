@@ -1,4 +1,4 @@
-import { routeForEvent } from '../../src/navigation/eventRoutes';
+import { routeForEvent } from '@/navigation/eventRoutes';
 
 const base = { title: 'x', date: '2026-10-25', status: 'recorded', category: 'health', privacy: 'private' } as const;
 

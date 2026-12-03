@@ -1,12 +1,12 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { useRouter } from 'expo-router';
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
 
-import { OnboardingScaffold } from '../../components/onboarding/OnboardingScaffold';
-import { Chip } from '../../components/ui/Chip';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { goalsFor } from '../../domain/onboarding/options';
+import { OnboardingScaffold } from '@/components/onboarding/OnboardingScaffold';
+import { Chip } from '@/components/ui/Chip';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { goalsFor } from '@/domain/onboarding/options';
 
 export default function GoalsScreen() {
   const router = useRouter();

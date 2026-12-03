@@ -5,9 +5,9 @@ import {
   getWeeklyHydrationBars,
   loggedActiveMinutes,
   trendDaysWithData,
-} from '../../src/domain/analytics/dashboardAnalytics';
-import type { DailyCheckInRecord } from '../../src/stores/slices/healthSlice';
-import type { DeviceReading } from '../../src/domain/interop/readings';
+} from '@/domain/analytics/dashboardAnalytics';
+import type { DailyCheckInRecord } from '@/stores/slices/healthSlice';
+import type { DeviceReading } from '@/domain/interop/readings';
 
 describe('dashboardAnalytics', () => {
   const mockCheckIn: DailyCheckInRecord = {

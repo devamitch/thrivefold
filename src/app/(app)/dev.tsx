@@ -1,4 +1,4 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Share, StyleSheet, Text, View } from 'react-native';
 import { Link, useRouter, type Href } from 'expo-router';
@@ -9,27 +9,27 @@ import {
   hapticMedium,
   hapticHeavy,
   hapticSelection,
-} from '../../services/haptics';
+} from '@/services/haptics';
 
-import { ScreenWrapper } from '../../components/ui/ScreenWrapper';
-import { Header } from '../../components/ui/Header';
-import { Card } from '../../components/ui/Card';
-import { Button } from '../../components/ui/Button';
-import { Badge, BetaBadge } from '../../components/ui/Badge';
-import { Chip } from '../../components/ui/Chip';
-import { PressableScale } from '../../components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Header } from '@/components/ui/Header';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { Badge, BetaBadge } from '@/components/ui/Badge';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
 
-import { buildLocalExport, eraseLocalData } from '../../services/privacy/localData';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { ProductExperience } from '../../theme/tokens';
-import { ThemeMode } from '../../stores/slices/appSlice';
-import { useTheme } from '../../theme/useTheme';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { LocalAI, MODEL_PRESETS, getRecommendedModel } from '../../../modules/local-ai';
-import { classifyReflection } from '../../services/local-ai/tasks/classification';
-import { extractWellnessEntities } from '../../services/local-ai/tasks/entityExtraction';
-import { statefulOrchestrator } from '../../services/local-ai/orchestration/langGraphOrchestrator';
-import { memoryStore } from '../../services/local-ai/memory/memoryStore';
+import { buildLocalExport, eraseLocalData } from '@/services/privacy/localData';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { ProductExperience } from '@/theme/tokens';
+import { ThemeMode } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { LocalAI, MODEL_PRESETS, getRecommendedModel } from '@/modules/local-ai';
+import { classifyReflection } from '@/services/local-ai/tasks/classification';
+import { extractWellnessEntities } from '@/services/local-ai/tasks/entityExtraction';
+import { statefulOrchestrator } from '@/services/local-ai/orchestration/langGraphOrchestrator';
+import { memoryStore } from '@/services/local-ai/memory/memoryStore';
 
 export default function DevToolsScreen() {
   const router = useRouter();

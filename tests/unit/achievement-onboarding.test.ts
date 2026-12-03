@@ -37,8 +37,8 @@ jest.mock('expo-sqlite', () => ({
   })),
 }));
 
-import { useRootStore } from '../../src/stores/useRootStore';
-import type { AchievementModalPayload } from '../../src/stores/slices/questSlice';
+import { useRootStore } from '@/stores/useRootStore';
+import type { AchievementModalPayload } from '@/stores/slices/questSlice';
 
 describe('Achievement Modal & Onboarding Lifecycle', () => {
   beforeEach(() => {

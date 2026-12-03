@@ -3,13 +3,13 @@ import { useRouter } from 'expo-router';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import {
   PHRASES,
   VOICED,
@@ -21,17 +21,17 @@ import {
   wordAccuracy,
   wordsPerMinute,
   type LevelSample,
-} from '../../../domain/voice/practice';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { hapticSuccess } from '../../../services/haptics';
-import { useAudioSense } from '../../../services/voice/useAudioSense';
-import { useVoiceInput } from '../../../services/voice/useVoiceInput';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useTheme } from '../../../theme/useTheme';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
-import { CoachGuide } from '../../../components/beta/CoachGuide';
+} from '@/domain/voice/practice';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { hapticSuccess } from '@/services/haptics';
+import { useAudioSense } from '@/services/voice/useAudioSense';
+import { useVoiceInput } from '@/services/voice/useVoiceInput';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
+import { CoachGuide } from '@/components/beta/CoachGuide';
 
 type Drill = 'sustain' | 'steady' | 'pitch' | 'repeat';
 const KINDS: BetaSessionKind[] = ['voice_practice'];

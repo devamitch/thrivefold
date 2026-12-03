@@ -1,4 +1,4 @@
-import { longestPhonation, steadiness, wordAccuracy, wordsPerMinute } from '../../src/domain/voice/practice';
+import { longestPhonation, steadiness, wordAccuracy, wordsPerMinute } from '@/domain/voice/practice';
 
 const run = (from: number, to: number, level: number, step = 100) =>
   Array.from({ length: Math.floor((to - from) / step) + 1 }, (_, k) => ({ at: from + k * step, level }));
@@ -30,7 +30,7 @@ describe('voice practice', () => {
   });
 });
 
-import { levelFromDbfs, noteName, pitchSteadiness } from '../../src/domain/voice/practice';
+import { levelFromDbfs, noteName, pitchSteadiness } from '@/domain/voice/practice';
 
 test('pitch helpers', () => {
   expect(noteName(440)).toBe('A4');

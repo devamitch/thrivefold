@@ -3,8 +3,8 @@ import { Canvas, Circle, LinearGradient, Path, Skia, vec } from '@shopify/react-
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, View, type LayoutChangeEvent } from 'react-native';
 
-import type { DayTrendPoint } from '../../domain/analytics/dashboardAnalytics';
-import { useTheme } from '../../theme/useTheme';
+import type { DayTrendPoint } from '@/domain/analytics/dashboardAnalytics';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';
 

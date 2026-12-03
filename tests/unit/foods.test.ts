@@ -1,4 +1,4 @@
-import { searchFoods, totals } from '../../src/domain/nutrition/foods';
+import { searchFoods, totals } from '@/domain/nutrition/foods';
 
 test('meal totals add servings of each food', () => {
   const t = totals([

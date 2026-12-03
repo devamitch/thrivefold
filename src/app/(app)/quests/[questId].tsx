@@ -1,14 +1,14 @@
 import { View } from 'react-native';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 
 import { useLocalSearchParams, useRouter } from 'expo-router';
 
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { QuestPanel } from '../../../components/game/QuestPanel';
-import { useRootStore } from '../../../stores/useRootStore';
-import { getTaskById } from '../../../domain/game/gameCatalogService';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { QuestPanel } from '@/components/game/QuestPanel';
+import { useRootStore } from '@/stores/useRootStore';
+import { getTaskById } from '@/domain/game/gameCatalogService';
 
 /** Full-screen view of one of today's quests (deep-linkable by assignment id). */
 export default function QuestDetailScreen() {

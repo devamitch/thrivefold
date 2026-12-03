@@ -12,23 +12,23 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { LootBoxModal } from '../../components/game/LootBoxModal';
-import { AppHeader } from '../../components/ui/AppHeader';
-import { Badge } from '../../components/ui/Badge';
-import { Button } from '../../components/ui/Button';
-import { Card } from '../../components/ui/Card';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { AssetIllustrations, RewardAssets } from '../../constants/assets';
+import { LootBoxModal } from '@/components/game/LootBoxModal';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AssetIllustrations, RewardAssets } from '@/constants/assets';
 import {
   currentLevelProgress,
   getRoadmapChapters,
   getRoadmapStages,
   getTaskById,
-} from '../../domain/game/gameCatalogService';
-import { chestKey, LEVEL_CHESTS, type LevelChest } from '../../domain/game/rewards';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+} from '@/domain/game/gameCatalogService';
+import { chestKey, LEVEL_CHESTS, type LevelChest } from '@/domain/game/rewards';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const STAGE_NAME: Record<string, string> = {
   orientation: 'Get oriented',

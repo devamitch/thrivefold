@@ -1,27 +1,27 @@
-import { refreshOwnerStatus } from '../../services/account/owner';
-import { supabase } from '../../services/supabase/supabaseClient';
+import { refreshOwnerStatus } from '@/services/account/owner';
+import { supabase } from '@/services/supabase/supabaseClient';
 import * as Notifications from 'expo-notifications';
-import { coachVoice } from '../../services/ai/coachVoice';
-import { applyKosh, pullProfile, pushProfile } from '../../services/account/profileSync';
-import { syncProgress } from '../../services/account/progressSync';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { applyKosh, pullProfile, pushProfile } from '@/services/account/profileSync';
+import { syncProgress } from '@/services/account/progressSync';
 import React, { useEffect, useRef } from 'react';
 import { AppState, StyleSheet, View } from 'react-native';
 import type { ViewInstance } from 'react-native';
 import { Redirect, Stack, usePathname, useRouter, type Href } from 'expo-router';
-import { restorableRoute } from '../../navigation/restore';
+import { restorableRoute } from '@/navigation/restore';
 
-import { useRootStore } from '../../stores/useRootStore';
-import { markProfileSyncDirty, markProgressSyncDirty, startBackgroundCoordinator } from '../../services/sync/backgroundCoordinator';
-import { flushProgressionSync } from '../../services/sync/progressionSync';
-import { syncQuestReminders } from '../../services/notifications/questReminders';
-import { AppDrawer } from '../../components/navigation/AppDrawer';
-import { DrawerSceneWrapper } from '../../components/navigation/DrawerSceneWrapper';
-import { enqueueFinishedWeeks, flushSummaryOutbox } from '../../services/sync/summaryOutbox';
-import { analytics } from '../../services/telemetry/analyticsService';
-import { firebaseAnalytics } from '../../services/telemetry/firebaseAnalytics';
-import { crashReporting } from '../../services/telemetry/crashReporting';
-import { useTheme } from '../../theme/useTheme';
-import { syncServerProfile, useAgeCheckStatus, useSyncAgeVerified } from '../../services/supabase/ageCheck';
+import { useRootStore } from '@/stores/useRootStore';
+import { markProfileSyncDirty, markProgressSyncDirty, startBackgroundCoordinator } from '@/services/sync/backgroundCoordinator';
+import { flushProgressionSync } from '@/services/sync/progressionSync';
+import { syncQuestReminders } from '@/services/notifications/questReminders';
+import { AppDrawer } from '@/components/navigation/AppDrawer';
+import { DrawerSceneWrapper } from '@/components/navigation/DrawerSceneWrapper';
+import { enqueueFinishedWeeks, flushSummaryOutbox } from '@/services/sync/summaryOutbox';
+import { analytics } from '@/services/telemetry/analyticsService';
+import { firebaseAnalytics } from '@/services/telemetry/firebaseAnalytics';
+import { crashReporting } from '@/services/telemetry/crashReporting';
+import { useTheme } from '@/theme/useTheme';
+import { syncServerProfile, useAgeCheckStatus, useSyncAgeVerified } from '@/services/supabase/ageCheck';
 
 /** Queues finished weeks and sends them if this person opted in; never throws. */
 function runSummaryQueue() {

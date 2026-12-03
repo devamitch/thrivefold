@@ -5,9 +5,9 @@ import { useRouter, type Href } from 'expo-router';
 import React from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { useBetaEnabled } from '../../hooks/useBetaEnabled';
-import { useTheme } from '../../theme/useTheme';
-import { getSanctuaryIllustration, type SanctuaryIllustrationKey } from '../../utils/illustrationResolver';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration, type SanctuaryIllustrationKey } from '@/utils/illustrationResolver';
 import { PressableScale } from '../ui/PressableScale';
 
 const TILES: { title: string; sub: string; route: string; art: SanctuaryIllustrationKey }[] = [

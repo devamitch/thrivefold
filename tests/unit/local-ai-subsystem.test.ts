@@ -28,25 +28,25 @@ import {
   euclideanDistance,
   topKSimilar,
   normalizeVector,
-} from '../../src/services/local-ai/memory/vectorMath';
-import { isConversationRecallQuery } from '../../src/domain/ai/localRetrieval';
+} from '@/services/local-ai/memory/vectorMath';
+import { isConversationRecallQuery } from '@/domain/ai/localRetrieval';
 import {
   MODEL_PRESETS,
   getModelPresetById,
   getRecommendedModel,
-} from '../../modules/local-ai/src/modelCatalog';
-import { classifyReflection } from '../../src/services/local-ai/tasks/classification';
-import { extractWellnessEntities } from '../../src/services/local-ai/tasks/entityExtraction';
-import { summarizeWellnessJournal } from '../../src/services/local-ai/tasks/summarization';
-import { suggestOrganization } from '../../src/services/local-ai/tasks/organizationSuggestions';
+} from '@/modules/local-ai/src/modelCatalog';
+import { classifyReflection } from '@/services/local-ai/tasks/classification';
+import { extractWellnessEntities } from '@/services/local-ai/tasks/entityExtraction';
+import { summarizeWellnessJournal } from '@/services/local-ai/tasks/summarization';
+import { suggestOrganization } from '@/services/local-ai/tasks/organizationSuggestions';
 import {
   checkCrisisInterception,
   routeLocalAiTask,
-} from '../../src/services/local-ai/orchestration/taskRouter';
+} from '@/services/local-ai/orchestration/taskRouter';
 import {
   statefulOrchestrator,
   type NonSensitiveCohortFeatures,
-} from '../../src/services/local-ai/orchestration/langGraphOrchestrator';
+} from '@/services/local-ai/orchestration/langGraphOrchestrator';
 
 describe('Local AI - Vector Math & Similarity Engine', () => {
   test('P0: Cosine similarity of identical vectors is 1.0', () => {

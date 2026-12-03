@@ -10,10 +10,10 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { PressableScale } from '../ui/PressableScale';
 import { CoachGlass, ProgressRing } from '../workout/CoachGlass';
-import { exerciseById } from '../../domain/fitness/workouts';
-import { movementForExercise } from '../../domain/pose/movement';
-import { useTheme } from '../../theme/useTheme';
-import type { PlanItem } from '../../domain/fitness/workouts';
+import { exerciseById } from '@/domain/fitness/workouts';
+import { movementForExercise } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
+import type { PlanItem } from '@/domain/fitness/workouts';
 
 interface RestOverlayProps {
   rest: number;

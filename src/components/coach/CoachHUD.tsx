@@ -11,9 +11,9 @@ import type { AnimatedStyle } from 'react-native-reanimated';
 import Animated from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { Exercise } from '../../domain/fitness/workouts';
-import type { MovementDefinition, RepState } from '../../domain/pose/movement';
-import { useTheme } from '../../theme/useTheme';
+import type { Exercise } from '@/domain/fitness/workouts';
+import type { MovementDefinition, RepState } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
 import { GlassIconButton, GlassMarks } from '../ui/GlassOrbButton';
 import { CoachGlass } from '../workout/CoachGlass';
 

@@ -10,7 +10,7 @@
 import * as Network from 'expo-network';
 import { AppState } from 'react-native';
 
-import { asyncKeyValueStorage, flushPersistedState } from '../../stores/persistStorage';
+import { asyncKeyValueStorage, flushPersistedState } from '@/stores/persistStorage';
 import { restoreOrAutoSetupBrain } from '../ai/modelSetup';
 import { pushProfile } from '../account/profileSync';
 import { syncProgress } from '../account/progressSync';

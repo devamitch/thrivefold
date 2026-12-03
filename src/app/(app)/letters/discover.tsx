@@ -3,14 +3,14 @@ import { Link, type Href } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { letterErrorText, useIntroCandidates } from '../../../services/supabase/letters';
-import { useTheme } from '../../../theme/useTheme';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { letterErrorText, useIntroCandidates } from '@/services/supabase/letters';
+import { useTheme } from '@/theme/useTheme';
 
 /**
  * People open to a first letter, chosen by the server: verified adults who accept

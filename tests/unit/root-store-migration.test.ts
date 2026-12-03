@@ -1,4 +1,4 @@
-import { migrateRootState, ROOT_STORE_VERSION } from '../../src/stores/migrateRootState';
+import { migrateRootState, ROOT_STORE_VERSION } from '@/stores/migrateRootState';
 
 describe('root store migration', () => {
   it('turns crash reporting off for settings saved before consent was opt-in', () => {

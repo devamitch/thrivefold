@@ -12,12 +12,12 @@ import {
   type GestureResponderEvent,
 } from 'react-native';
 
-import { MediaPipeTools } from '../../../../modules/pose-landmarker/tools';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { MediaPipeTools } from '@/modules/pose-landmarker/tools';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /**
  * Tap-to-cut-out: choose a photo, tap the thing you want, and get it on a transparent background

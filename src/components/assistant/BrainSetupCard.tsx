@@ -15,8 +15,8 @@ import {
   setUpBrain,
   subscribeSetup,
   type SetupState,
-} from '../../services/ai/modelSetup';
-import { useTheme } from '../../theme/useTheme';
+} from '@/services/ai/modelSetup';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui';
 import { Button } from '../ui/Button';
 

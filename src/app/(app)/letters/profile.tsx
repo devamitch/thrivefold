@@ -1,15 +1,15 @@
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { TextField } from '../../../components/ui/TextField';
-import { letterErrorText, useMySocialProfile, useSaveSocialProfile } from '../../../services/supabase/letters';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { TextField } from '@/components/ui/TextField';
+import { letterErrorText, useMySocialProfile, useSaveSocialProfile } from '@/services/supabase/letters';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const INTERESTS = ['Mindful habits', 'Books and poetry', 'Nature and walks', 'Language exchange', 'Tea and quiet living', 'Movement', 'Philosophy', 'Art and photography'];
 const LANGUAGES = ['English', 'Hindi', 'Spanish', 'French', 'German', 'Japanese', 'Swedish', 'Bengali'];

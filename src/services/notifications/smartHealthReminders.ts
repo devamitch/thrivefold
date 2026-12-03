@@ -11,8 +11,8 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { useRootStore } from '../../stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { useRootStore } from '@/stores/useRootStore';
 
 const SMART_CHANNEL = 'smart-health-reminders';
 const SMART_KIND = 'smart-health-reminder';

@@ -1,7 +1,7 @@
 import {
   resolveLocalCoachReply,
   type LocalCoachContext,
-} from '../../src/domain/coach/localCoachAI';
+} from '@/domain/coach/localCoachAI';
 
 describe('Local Coach AI Engine', () => {
   const baseContext: LocalCoachContext = {

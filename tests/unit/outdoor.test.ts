@@ -1,4 +1,4 @@
-import { describeCode, inPolygon, parsePolygon, planWalk, walkScore, type HourForecast, type OfficialAlert } from '../../src/domain/world/outdoor';
+import { describeCode, inPolygon, parsePolygon, planWalk, walkScore, type HourForecast, type OfficialAlert } from '@/domain/world/outdoor';
 
 const hour = (h: number, o: Partial<HourForecast> = {}): HourForecast => ({
   time: `2026-10-29T${String(h).padStart(2, '0')}:00`, tempC: 26, feelsC: 27, rainChance: 10, uv: 3, code: 1, ...o,

@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
 
-import { dedupeAlerts, parseCap, parseFeed } from '../../src/services/world/officialAlerts';
+import { dedupeAlerts, parseCap, parseFeed } from '@/services/world/officialAlerts';
 
 // Real responses saved from NDMA SACHET on 2026-10-29.
 const fixture = (f: string) => readFileSync(join(__dirname, '../fixtures/sachet', f), 'utf8');

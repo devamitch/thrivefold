@@ -5,7 +5,7 @@
  * set/rep tracking, rest timers, and session completion/saving.
  */
 
-import { hapticLight, hapticSuccess } from '../../services/haptics';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
 import { useKeepAwake } from 'expo-keep-awake';
 import { poseModelVersion } from 'pose-landmarker';
 import { useCallback, useEffect, useRef, useState } from 'react';

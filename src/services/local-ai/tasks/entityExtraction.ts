@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { LocalAI } from '../../../../modules/local-ai';
+import { LocalAI } from '@/modules/local-ai';
 
 export const ExtractedEntitiesSchema = z.object({
   symptoms: z.array(z.string()),

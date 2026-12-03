@@ -1,8 +1,8 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
-import { plannedReminders } from '../../domain/game/reminders';
-import { useRootStore } from '../../stores/useRootStore';
+import { plannedReminders } from '@/domain/game/reminders';
+import { useRootStore } from '@/stores/useRootStore';
 
 const CHANNEL = 'quest-reminders';
 const KIND = 'quest-reminder';

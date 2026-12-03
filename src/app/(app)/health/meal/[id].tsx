@@ -1,16 +1,16 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Image } from 'expo-image';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../../components/ui/AppHeader';
-import { Button } from '../../../../components/ui/Button';
-import { Card } from '../../../../components/ui/Card';
-import { ScreenContainer } from '../../../../components/ui/ScreenContainer';
-import { itemFood, totals } from '../../../../domain/nutrition/foods';
-import { useRootStore, useShallow } from '../../../../stores/useRootStore';
-import { useTheme } from '../../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { itemFood, totals } from '@/domain/nutrition/foods';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /** One saved meal: photo, foods, estimated totals, and delete. */
 export default function MealScreen() {

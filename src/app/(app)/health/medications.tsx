@@ -1,24 +1,24 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { useRouter, type Href } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import { Linking, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { Button } from '../../../components/ui/Button';
-import { TextField } from '../../../components/ui/TextField';
-import { CameraCapture } from '../../../components/camera/CameraCapture';
-import { LocalAI, scriptForLanguage } from '../../../../modules/local-ai';
-import { parseMedicineLabel } from '../../../domain/health/medicineLabel';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { DatePickerModal } from '../../../components/ui/DatePickerModal';
-import { syncCareReminders } from '../../../services/notifications/careReminders';
-import { Toggle } from '../../../components/ui/Toggle';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Button } from '@/components/ui/Button';
+import { TextField } from '@/components/ui/TextField';
+import { CameraCapture } from '@/components/camera/CameraCapture';
+import { LocalAI, scriptForLanguage } from '@/modules/local-ai';
+import { parseMedicineLabel } from '@/domain/health/medicineLabel';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { DatePickerModal } from '@/components/ui/DatePickerModal';
+import { syncCareReminders } from '@/services/notifications/careReminders';
+import { Toggle } from '@/components/ui/Toggle';
 
 const isTime = (t: string) => /^([01]\d|2[0-3]):[0-5]\d$/.test(t);
 

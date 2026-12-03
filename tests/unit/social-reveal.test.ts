@@ -1,4 +1,4 @@
-import { shouldOfferSocialPath } from '../../src/domain/policy/socialReveal';
+import { shouldOfferSocialPath } from '@/domain/policy/socialReveal';
 
 const base = { signedIn: true, revealed: false, dismissedAt: null, checkInDays: 2 };
 

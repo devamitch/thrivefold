@@ -1,16 +1,16 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AnvayCompanion } from '../../../components/brand/AnvayCompanion';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Chip } from '../../../components/ui/Chip';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SettingsGroup, SettingsRow } from '../../../components/ui/SettingsRow';
-import { Toggle } from '../../../components/ui/Toggle';
-import { queueCoachSpeech } from '../../../services/ai/coachVoiceService';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AnvayCompanion } from '@/components/brand/AnvayCompanion';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SettingsGroup, SettingsRow } from '@/components/ui/SettingsRow';
+import { Toggle } from '@/components/ui/Toggle';
+import { queueCoachSpeech } from '@/services/ai/coachVoiceService';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const RATES = [
   { label: 'Slower', value: 0.85 },

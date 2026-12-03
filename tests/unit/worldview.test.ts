@@ -12,7 +12,7 @@ import {
   worldviewFullLabel,
   worldviewLabel,
   getWorldview,
-} from '../../src/domain/identity/worldview';
+} from '@/domain/identity/worldview';
 
 const ids = new Set(WORLDVIEWS.map((w) => w.id));
 

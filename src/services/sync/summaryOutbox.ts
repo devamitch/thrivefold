@@ -6,9 +6,9 @@
  */
 import * as SQLite from 'expo-sqlite';
 
-import { finishedWeeks, type WeeklySummary } from '../../domain/sync/weeklySummary';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { useRootStore } from '../../stores/useRootStore';
+import { finishedWeeks, type WeeklySummary } from '@/domain/sync/weeklySummary';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { useRootStore } from '@/stores/useRootStore';
 import { supabase } from '../supabase/supabaseClient';
 
 let db: SQLite.SQLiteDatabase | null = null;

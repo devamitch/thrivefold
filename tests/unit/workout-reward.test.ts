@@ -1,4 +1,4 @@
-import { formQualifies, workoutRewardXp, workoutRewardsOn, type LedgerEntry } from '../../src/domain/game/progression';
+import { formQualifies, workoutRewardXp, workoutRewardsOn, type LedgerEntry } from '@/domain/game/progression';
 
 test('good camera-checked form earns ten times the base', () => {
   expect(workoutRewardXp(null)).toBe(5);

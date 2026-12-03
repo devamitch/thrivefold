@@ -4,15 +4,15 @@ import { Image } from 'expo-image';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter, type Href } from 'expo-router';
 
-import { useTheme } from '../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../utils/illustrationResolver';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 import { BetaBadge } from '../ui/Badge';
-import { identifyWorkSchedule } from '../../domain/productivity/screenTime';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { useBetaEnabled } from '../../hooks/useBetaEnabled';
+import { identifyWorkSchedule } from '@/domain/productivity/screenTime';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
 
 export function ScreenTimeCard() {
   const router = useRouter();

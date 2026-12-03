@@ -4,10 +4,10 @@
  * Only what the person typed or confirmed: name, birthday, chosen space, onboarding goals,
  * constraints, routine length and diet. Never observances, health records or anything inferred.
  */
-import { ageBandFor, ageOn } from '../../domain/account/googleProfile';
-import { PHONE_RE, mergeKosh, type EmergencyContact, type KoshProfile } from '../../domain/account/koshProfile';
-import type { ProductExperience } from '../../theme/tokens';
-import { useRootStore } from '../../stores/useRootStore';
+import { ageBandFor, ageOn } from '@/domain/account/googleProfile';
+import { PHONE_RE, mergeKosh, type EmergencyContact, type KoshProfile } from '@/domain/account/koshProfile';
+import type { ProductExperience } from '@/theme/tokens';
+import { useRootStore } from '@/stores/useRootStore';
 import { supabase } from '../supabase/supabaseClient';
 import { crashReporting } from '../telemetry/crashReporting';
 

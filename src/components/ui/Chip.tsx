@@ -1,7 +1,7 @@
-import { hapticLight } from '../../services/haptics';
+import { hapticLight } from '@/services/haptics';
 import React from 'react';
 import { StyleProp, StyleSheet, Text, TextStyle, ViewStyle, View } from 'react-native';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from './PressableScale';
 import { SquircleSurface } from './SquircleSurface';
 

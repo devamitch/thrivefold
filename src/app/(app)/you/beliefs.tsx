@@ -3,13 +3,13 @@ import { getLocales } from 'expo-localization';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { TextField } from '../../../components/ui/TextField';
-import { Toggle } from '../../../components/ui/Toggle';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { TextField } from '@/components/ui/TextField';
+import { Toggle } from '@/components/ui/Toggle';
 import {
   CATEGORY_LABELS,
   childrenOf,
@@ -20,9 +20,9 @@ import {
   worldviewFullLabel,
   worldviewLabel,
   type WorldviewCategory,
-} from '../../../domain/identity/worldview';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/domain/identity/worldview';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const BROWSE: WorldviewCategory[] = ['religion', 'indigenous', 'spiritual', 'secular', 'ideology', 'philosophy'];
 

@@ -2,11 +2,11 @@ import { Ionicons } from '@expo/vector-icons';
 import { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { format12Hour, isHHMM, type Routine } from '../../domain/routines';
-import { formatDuration, overnightMinutes } from '../../domain/routineSchedule';
-import { hapticLight, hapticSuccess } from '../../services/haptics/hapticFeedback';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { format12Hour, isHHMM, type Routine } from '@/domain/routines';
+import { formatDuration, overnightMinutes } from '@/domain/routineSchedule';
+import { hapticLight, hapticSuccess } from '@/services/haptics/hapticFeedback';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';
 import { Toggle } from '../ui/Toggle';

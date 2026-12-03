@@ -3,22 +3,22 @@ import { Text, StyleSheet, View } from 'react-native';
 import { Image } from 'expo-image';
 import { useRouter, type Href , Link } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { ActivityRow } from '../../../components/game/ActivityRow';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { ActivityRow } from '@/components/game/ActivityRow';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Header } from '../../../components/ui/Header';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { useTheme } from '../../../theme/useTheme';
-import { getSanctuaryIllustration, getWorkoutPlanIllustration } from '../../../utils/illustrationResolver';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { fitFor } from '../../../domain/game/setupProfile';
-import { questFamily } from '../../../domain/game/progression';
-import { PLANS, suggestPlans, activeMinutesThisWeek, activitiesThisWeek, exerciseById, planById, sessionsThisWeek, type WorkoutPlan } from '../../../domain/fitness/workouts';
-import { BetaStudioEntries } from '../../../components/beta/BetaStudioEntries';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Header } from '@/components/ui/Header';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration, getWorkoutPlanIllustration } from '@/utils/illustrationResolver';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { fitFor } from '@/domain/game/setupProfile';
+import { questFamily } from '@/domain/game/progression';
+import { PLANS, suggestPlans, activeMinutesThisWeek, activitiesThisWeek, exerciseById, planById, sessionsThisWeek, type WorkoutPlan } from '@/domain/fitness/workouts';
+import { BetaStudioEntries } from '@/components/beta/BetaStudioEntries';
 
 const SETTINGS: { id: 'all' | WorkoutPlan['setting']; label: string }[] = [
   { id: 'all', label: 'All' },

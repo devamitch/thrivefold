@@ -2,17 +2,17 @@ import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { PeriodLoggerModal } from '../../../components/ui/PeriodLoggerModal';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { PeriodLoggerModal } from '@/components/ui/PeriodLoggerModal';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 import {
   calculatePregnancyProgress,
   computeAdvancedCycleMetrics,
@@ -20,10 +20,10 @@ import {
   getCyclePredictions,
   getPhaseEnergyProfile,
   PHASE_CONFIG,
-} from '../../../domain/health/cycleCalculations';
-import type { PeriodLogRecord, ReproductiveContext } from '../../../stores/slices/healthSlice';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/domain/health/cycleCalculations';
+import type { PeriodLogRecord, ReproductiveContext } from '@/stores/slices/healthSlice';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const CONTEXT_OPTIONS: { id: ReproductiveContext; label: string; icon: string; desc: string }[] = [
   {

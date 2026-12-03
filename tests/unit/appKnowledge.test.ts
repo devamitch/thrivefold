@@ -1,4 +1,4 @@
-import { ARTICLES } from '../../src/content/learn';
+import { ARTICLES } from '@/content/learn';
 import {
   chatDoc,
   hashText,
@@ -9,10 +9,10 @@ import {
   screensDoc,
   standingLines,
   type RecentDaysInput,
-} from '../../src/domain/assistant/appKnowledge';
-import { DESTINATIONS, findScreenFor } from '../../src/domain/search/destinations';
-import { plainText } from '../../src/domain/assistant/plainText';
-import { PERSONAS, personaFor } from '../../src/domain/assistant/personas';
+} from '@/domain/assistant/appKnowledge';
+import { DESTINATIONS, findScreenFor } from '@/domain/search/destinations';
+import { plainText } from '@/domain/assistant/plainText';
+import { PERSONAS, personaFor } from '@/domain/assistant/personas';
 
 const NOW = new Date(2026, 9, 30, 10, 0, 0);
 

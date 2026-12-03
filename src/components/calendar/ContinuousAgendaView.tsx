@@ -2,8 +2,8 @@ import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AgendaDayGroup, CalendarEvent } from '../../domain/calendar/universalCalendarEngine';
-import { useTheme } from '../../theme/useTheme';
+import { AgendaDayGroup, CalendarEvent } from '@/domain/calendar/universalCalendarEngine';
+import { useTheme } from '@/theme/useTheme';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
 import { Card } from '../ui/Card';

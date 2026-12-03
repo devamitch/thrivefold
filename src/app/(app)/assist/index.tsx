@@ -2,12 +2,12 @@ import { useRouter, type Href } from 'expo-router';
 import React from 'react';
 import { Text } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SettingsRow } from '../../../components/ui/SettingsRow';
-import { useTheme } from '../../../theme/useTheme';
-import { AssetIllustrations } from '../../../constants/assets';
-import { SanctuaryImageBackground } from '../../../components/ui/SanctuaryImageBackground';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SettingsRow } from '@/components/ui/SettingsRow';
+import { useTheme } from '@/theme/useTheme';
+import { AssetIllustrations } from '@/constants/assets';
+import { SanctuaryImageBackground } from '@/components/ui/SanctuaryImageBackground';
 
 /** Accessibility and everyday helpers, all running on the phone. */
 export default function AssistScreen() {

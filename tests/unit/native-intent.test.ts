@@ -1,4 +1,4 @@
-import { redirectSystemPath } from '../../src/app/+native-intent';
+import { redirectSystemPath } from '@/app/+native-intent';
 
 describe('retired ecosystem deep links', () => {
   it.each([

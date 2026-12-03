@@ -1,10 +1,10 @@
-import { EXERCISES } from '../../src/domain/fitness/workouts';
+import { EXERCISES } from '@/domain/fitness/workouts';
 import {
   getAllExerciseCapabilities,
   getCapabilityRegistrySummary,
   getExerciseCapability,
   isCameraVerifiedExercise,
-} from '../../src/domain/pose/capabilityRegistry';
+} from '@/domain/pose/capabilityRegistry';
 
 describe('Exercise Capability Registry (§7)', () => {
   test('all 56 catalog exercises have an explicit capability record', () => {

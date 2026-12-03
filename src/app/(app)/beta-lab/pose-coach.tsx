@@ -3,19 +3,19 @@ import { useRouter } from 'expo-router';
 import React, { useCallback } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { PoseOverlay } from '../../../components/workout/PoseOverlay';
-import { PoseDetectionAdapter } from '../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { useBetaSettings } from '../../../features/beta-lab/flags/betaFlags';
-import { useBetaPoseLab } from '../../../features/beta-lab/hooks/useBetaPoseLab';
-import { hapticSelection } from '../../../services/haptics';
-import { useTheme } from '../../../theme/useTheme';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { PoseOverlay } from '@/components/workout/PoseOverlay';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { useBetaSettings } from '@/features/beta-lab/flags/betaFlags';
+import { useBetaPoseLab } from '@/features/beta-lab/hooks/useBetaPoseLab';
+import { hapticSelection } from '@/services/haptics';
+import { useTheme } from '@/theme/useTheme';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 
 export default function PoseCoachBetaScreen() {
   const router = useRouter();

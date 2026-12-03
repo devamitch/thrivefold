@@ -1,16 +1,16 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useMemo } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Link, type Href } from 'expo-router';
 
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Card } from '../../../components/ui/Card';
-import { Button } from '../../../components/ui/Button';
-import { Chip } from '../../../components/ui/Chip';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { Chip } from '@/components/ui/Chip';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 
 const COMMON = ['Headache', 'Fatigue', 'Cramps', 'Bloating', 'Back pain', 'Nausea', 'Muscle soreness', 'Joint stiffness', 'Tension', 'Restless', 'Acne', 'Dizziness'];
 

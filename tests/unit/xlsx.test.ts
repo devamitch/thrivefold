@@ -3,7 +3,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 
-import { buildXlsx, crc32, toBase64 } from '../../src/services/privacy/xlsx';
+import { buildXlsx, crc32, toBase64 } from '@/services/privacy/xlsx';
 
 describe('xlsx export writer', () => {
   it('computes standard CRC-32', () => {

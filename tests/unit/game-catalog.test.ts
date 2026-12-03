@@ -4,8 +4,8 @@ import {
   getSpecialQuestParents,
   getTaskById,
   validateCatalogIntegrity,
-} from '../../src/domain/game/gameCatalogService';
-import { evaluateObjective, objectiveFormFor, type ObjectiveEvidence } from '../../src/domain/game/objectives';
+} from '@/domain/game/gameCatalogService';
+import { evaluateObjective, objectiveFormFor, type ObjectiveEvidence } from '@/domain/game/objectives';
 import {
   appendLedger,
   dailyTargetFor,
@@ -19,8 +19,8 @@ import {
   settleMilestones,
   type AssignmentContext,
   type LedgerEntry,
-} from '../../src/domain/game/progression';
-import { migrateQuestState } from '../../src/stores/slices/questSlice';
+} from '@/domain/game/progression';
+import { migrateQuestState } from '@/stores/slices/questSlice';
 
 const catalog = getGameCatalog();
 const ctx = (over: Partial<AssignmentContext> = {}): AssignmentContext => ({

@@ -2,9 +2,9 @@
  * Carries out a chat action: tables from the store, guided jobs that open the right screen, and
  * anything destructive only after the person confirms in the app's own alert.
  */
-import { buildTable, GUIDES, matchMedicine, type ChatAction, type ChatTable } from '../../domain/assistant/chatActions';
-import type { ToolExecutionResult } from '../../domain/assistant/toolRegistry';
-import { useRootStore } from '../../stores/useRootStore';
+import { buildTable, GUIDES, matchMedicine, type ChatAction, type ChatTable } from '@/domain/assistant/chatActions';
+import type { ToolExecutionResult } from '@/domain/assistant/toolRegistry';
+import { useRootStore } from '@/stores/useRootStore';
 import { signOutEverywhere } from '../account/accountService';
 
 export type ChatActionResult = ToolExecutionResult<{ table?: ChatTable }>;

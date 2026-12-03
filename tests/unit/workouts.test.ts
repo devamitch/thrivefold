@@ -1,4 +1,4 @@
-import { EXERCISES, PLANS, exerciseById, sessionsThisWeek, suggestNext, suggestPlans, weightHistory, type WorkoutSession } from '../../src/domain/fitness/workouts';
+import { EXERCISES, PLANS, exerciseById, sessionsThisWeek, suggestNext, suggestPlans, weightHistory, type WorkoutSession } from '@/domain/fitness/workouts';
 
 const session = (over: Partial<WorkoutSession>): WorkoutSession => ({
   id: 'w1',

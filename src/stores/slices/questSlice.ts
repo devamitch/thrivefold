@@ -15,17 +15,17 @@ import {
   type ActionKind,
   type EarnResult,
   type LevelChest,
-} from '../../domain/game/rewards';
+} from '@/domain/game/rewards';
 import type { StateCreator } from 'zustand';
 
 import type { RootState } from '../rootTypes';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 import {
   getGameCatalog,
   getSpecialQuestParents,
   getTaskById,
-} from '../../domain/game/gameCatalogService';
-import { evaluateObjective, objectiveFormFor, type ObjectiveEvidence } from '../../domain/game/objectives';
+} from '@/domain/game/gameCatalogService';
+import { evaluateObjective, objectiveFormFor, type ObjectiveEvidence } from '@/domain/game/objectives';
 import {
   appendLedger,
   dailyPointsFor,
@@ -49,7 +49,7 @@ import {
   workoutRewardsOn,
   workoutRewardXp,
   checkInRewardXp,
-} from '../../domain/game/progression';
+} from '@/domain/game/progression';
 import {
   EMPTY_BASELINE,
   fitFor,
@@ -58,9 +58,9 @@ import {
   setupLedgerKey,
   setupReward,
   type SetupSection,
-} from '../../domain/game/setupProfile';
-import type { TaskAssignment, TaskDefinition, VerificationResult } from '../../domain/game/types';
-import { evidenceFromWorkout, type WorkoutFacts } from '../../domain/game/workoutEvidence';
+} from '@/domain/game/setupProfile';
+import type { TaskAssignment, TaskDefinition, VerificationResult } from '@/domain/game/types';
+import { evidenceFromWorkout, type WorkoutFacts } from '@/domain/game/workoutEvidence';
 
 /** Reward events waiting to be confirmed by the server (only used with an account). */
 export type SyncItem =

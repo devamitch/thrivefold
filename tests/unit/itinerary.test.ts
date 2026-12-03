@@ -1,4 +1,4 @@
-import { haversineM, orderStops, summarise } from '../../src/domain/world/itinerary';
+import { haversineM, orderStops, summarise } from '@/domain/world/itinerary';
 
 describe('outing itinerary', () => {
   it('measures distances', () => {

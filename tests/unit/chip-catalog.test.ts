@@ -1,4 +1,4 @@
-import { validateChipSequence, MAX_CHIPS_PER_COMPOSITION } from '../../src/domain/chips/moderation';
+import { validateChipSequence, MAX_CHIPS_PER_COMPOSITION } from '@/domain/chips/moderation';
 
 describe('Thrivefold Chip Catalog & Anti-Bypass Moderation', () => {
   test('P0: Approved chip sequence passes validation and creates assembled preview', () => {

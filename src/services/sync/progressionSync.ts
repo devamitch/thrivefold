@@ -5,7 +5,7 @@
  * items the server rejects for good are dropped from the queue.
  */
 import { supabase } from '../supabase/supabaseClient';
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 import { invalidateServerProgress } from '../supabase/queries';
 
 const PERMANENT = /unknown task|unknown setup step|workout limit reached|stale game date|limit reached|account restricted|UNKNOWN_FEATURE|OWNED/i;

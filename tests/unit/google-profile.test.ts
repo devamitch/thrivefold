@@ -1,4 +1,4 @@
-import { ageBandFor, ageOn, birthDateFromPeople, factsFromPeople, suggestedExperience } from '../../src/domain/account/googleProfile';
+import { ageBandFor, ageOn, birthDateFromPeople, factsFromPeople, suggestedExperience } from '@/domain/account/googleProfile';
 
 const TODAY = new Date(2026, 9, 24); // 24 Oct 2026, local time
 

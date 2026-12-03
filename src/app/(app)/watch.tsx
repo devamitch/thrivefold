@@ -1,13 +1,13 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React from 'react';
 import { StatusBar, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { PressableScale } from '../../components/ui/PressableScale';
-import { YouTubePlayer } from '../../components/workout/YouTubePlayer';
-import { useTheme } from '../../theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { YouTubePlayer } from '@/components/workout/YouTubePlayer';
+import { useTheme } from '@/theme/useTheme';
 
 /**
  * Watch tutorials without leaving Thrivefold: a verified video plays in the embedded

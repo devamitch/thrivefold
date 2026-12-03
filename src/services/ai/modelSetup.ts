@@ -20,9 +20,9 @@ import {
   type ModelDownloadHandle,
   type ModelPreset,
   type SafStatus,
-} from '../../../modules/local-ai';
-import { asyncKeyValueStorage, flushPersistedState } from '../../stores/persistStorage';
-import { useRootStore } from '../../stores/useRootStore';
+} from '@/modules/local-ai';
+import { asyncKeyValueStorage, flushPersistedState } from '@/stores/persistStorage';
+import { useRootStore } from '@/stores/useRootStore';
 import { ensureLocalModel } from './localModel';
 import {
   discoverInstalledModels,

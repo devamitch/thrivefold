@@ -29,8 +29,8 @@ jest.mock('expo-crypto', () => ({
   digestStringAsync: jest.fn(async () => 'mock-hash'),
 }));
 
-import { pickGeminiKey, pickGroqKey, pickOpenRouterKey, isLocalOnly, hasAiKeys, setRuntimeUserKeys } from '../../src/services/ai/env';
-import { useRootStore } from '../../src/stores/useRootStore';
+import { pickGeminiKey, pickGroqKey, pickOpenRouterKey, isLocalOnly, hasAiKeys, setRuntimeUserKeys } from '@/services/ai/env';
+import { useRootStore } from '@/stores/useRootStore';
 
 describe('BYOK & Local-First AI Architecture', () => {
   beforeEach(() => {

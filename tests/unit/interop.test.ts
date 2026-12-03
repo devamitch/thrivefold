@@ -1,4 +1,4 @@
-import { buildFhirBundle, fhirGender } from '../../src/domain/interop/fhir';
+import { buildFhirBundle, fhirGender } from '@/domain/interop/fhir';
 import {
   base64ToBytes,
   dailyHeartRate,
@@ -7,7 +7,7 @@ import {
   mergeReadings,
   nightlySleep,
   parseHeartRateMeasurement,
-} from '../../src/domain/interop/readings';
+} from '@/domain/interop/readings';
 
 describe('Health Connect normalisation', () => {
   test('steps are summed per local day and sleep counts on the wake-up day', () => {

@@ -8,12 +8,12 @@
  * Hydration: Fetches ONLY selected candidate records by ID from SQLite, guarding device RAM.
  */
 
-import { LocalAI } from '../../../../modules/local-ai';
+import { LocalAI } from '@/modules/local-ai';
 import { memoryStore } from '../memory/memoryStore';
 import type { UserMemory } from '../memory/types';
 import { knowledgeStore, type KnowledgeChunk } from './knowledgeStore';
-import { tokenize, makeSnippet } from '../../../domain/ai/localRetrieval';
-import { EXERCISES } from '../../../domain/fitness/workouts';
+import { tokenize, makeSnippet } from '@/domain/ai/localRetrieval';
+import { EXERCISES } from '@/domain/fitness/workouts';
 import { anvayFtsStore, type FtsSearchHit } from '../search/anvayFtsStore';
 import { getSharedLocalMemoryDb } from '../db/localMemoryDb';
 

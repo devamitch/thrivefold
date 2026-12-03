@@ -5,18 +5,18 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { WebView, type WebViewMessageEvent, type WebViewNavigation } from 'react-native-webview';
 
-import { LocalAI, scriptForLanguage } from '../../../modules/local-ai';
-import { useRootStore } from '../../stores/useRootStore';
-import { useCoach } from '../../components/assistant/CoachProvider';
-import { AppHeader } from '../../components/ui/AppHeader';
-import { PressableScale } from '../../components/ui/PressableScale';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { hashText } from '../../domain/assistant/appKnowledge';
-import { speakCoachLine, stopCoachSpeech } from '../../services/ai/coachVoiceService';
-import { documentText } from '../../services/assistant/chatAttachments';
-import { thriveRag } from '../../services/local-ai/rag/thriveRag';
-import { LANGUAGES } from '../../domain/languages';
-import { useTheme } from '../../theme/useTheme';
+import { LocalAI, scriptForLanguage } from '@/modules/local-ai';
+import { useRootStore } from '@/stores/useRootStore';
+import { useCoach } from '@/components/assistant/CoachProvider';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { hashText } from '@/domain/assistant/appKnowledge';
+import { speakCoachLine, stopCoachSpeech } from '@/services/ai/coachVoiceService';
+import { documentText } from '@/services/assistant/chatAttachments';
+import { thriveRag } from '@/services/local-ai/rag/thriveRag';
+import { LANGUAGES } from '@/domain/languages';
+import { useTheme } from '@/theme/useTheme';
 
 // react-native-webview 14's combined prop types collapse to `never` under TypeScript 6.
 const WebViewView = WebView as unknown as React.ComponentType<Record<string, unknown>>;

@@ -8,7 +8,7 @@
  * Coordinates are from the player's point of view: +x = player's right, +y = down. Each game
  * calibrates a personal centre and range first, which also proves the eyes (not a finger) drive it.
  */
-import type { PoseFrame } from '../../../modules/pose-landmarker';
+import type { PoseFrame } from '@/modules/pose-landmarker';
 
 export interface GazeSample {
   x: number;

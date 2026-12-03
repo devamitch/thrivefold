@@ -1,25 +1,25 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useMemo, useRef, useState } from 'react';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import { StyleSheet, Text, TextInput, type AccessibilityActionEvent, View } from 'react-native';
 import { Image } from 'expo-image';
 import { Link, useRouter, type Href } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSuccess, hapticSelection } from '../../../services/haptics';
+import { hapticSuccess, hapticSelection } from '@/services/haptics';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import type { DailyCheckInRecord } from '../../../stores/useRootStore';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
-import { useTheme } from '../../../theme/useTheme';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { classifyLocalInput } from '../../../domain/ai/localClassifier';
-import { ProductExperience } from '../../../theme/tokens';
-import { PressableScale } from '../../../components/ui/PressableScale';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import type { DailyCheckInRecord } from '@/stores/useRootStore';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
+import { useTheme } from '@/theme/useTheme';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { classifyLocalInput } from '@/domain/ai/localClassifier';
+import { ProductExperience } from '@/theme/tokens';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 const SYMPTOMS_BY_EXPERIENCE: Record<ProductExperience, string[]> = {
   women_health: ['Cramps', 'Bloating', 'Headache', 'Fatigue', 'Breast tenderness', 'Acne', 'Back pain', 'Nausea', 'Calm mood', 'High energy'],

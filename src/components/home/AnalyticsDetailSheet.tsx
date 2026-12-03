@@ -2,15 +2,15 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { useTheme } from '../../theme/useTheme';
-import { hapticLight, hapticSuccess } from '../../services/haptics';
+import { useTheme } from '@/theme/useTheme';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
 import { AppBottomSheetModal } from '../ui/AppBottomSheetModal';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';
 import { SquircleSurface } from '../ui/SquircleSurface';
 import { MetricBarChart } from './MetricBarChart';
 import { TrendAreaChart } from './TrendAreaChart';
-import type { DayTrendPoint, EqualizerBar } from '../../domain/analytics/dashboardAnalytics';
+import type { DayTrendPoint, EqualizerBar } from '@/domain/analytics/dashboardAnalytics';
 
 export interface AnalyticsDetailSheetProps {
   visible: boolean;

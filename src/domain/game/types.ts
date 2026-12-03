@@ -1,4 +1,4 @@
-import { ProductExperience } from '../../theme/tokens';
+import { ProductExperience } from '@/theme/tokens';
 
 export type TaskCategory =
   | 'movement'

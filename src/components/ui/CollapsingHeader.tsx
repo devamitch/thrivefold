@@ -9,7 +9,7 @@ import Animated, {
   useSharedValue,
   type SharedValue,
 } from 'react-native-reanimated';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import {
   HEADER_BAR_HEIGHT,
   HEADER_BUTTON_SIZE,

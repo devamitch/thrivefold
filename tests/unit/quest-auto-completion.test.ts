@@ -37,8 +37,8 @@ jest.mock('expo-sqlite', () => ({
   })),
 }));
 
-import { useRootStore } from '../../src/stores/useRootStore';
-import { formatLocalDate } from '../../src/domain/calendar/universalCalendarEngine';
+import { useRootStore } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 
 describe('Gaming Engine - Quest Auto-Completion & Health Integration', () => {
   const today = formatLocalDate(new Date());

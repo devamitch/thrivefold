@@ -9,7 +9,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { CoachGlass } from '../workout/CoachGlass';
 import { COACH_HUD_HEIGHT } from './CoachHUD';
 

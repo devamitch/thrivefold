@@ -1,20 +1,20 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { Link, type Href } from 'expo-router';
 import React, { useEffect } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { BaselineQuestions } from '../../components/onboarding/BaselineQuestions';
-import { AppHeader } from '../../components/ui/AppHeader';
-import { Card } from '../../components/ui/Card';
-import { Chip } from '../../components/ui/Chip';
-import { ScreenContainer } from '../../components/ui/ScreenContainer';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { EMPTY_BASELINE, fitFor, isSetupSectionAnswered, SETUP_REWARDS, setupLedgerKey } from '../../domain/game/setupProfile';
-import { constraintsFor, goalsFor, ROUTINE_LENGTHS } from '../../domain/onboarding/options';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
-import { PressableScale } from '../../components/ui/PressableScale';
+import { BaselineQuestions } from '@/components/onboarding/BaselineQuestions';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { EMPTY_BASELINE, fitFor, isSetupSectionAnswered, SETUP_REWARDS, setupLedgerKey } from '@/domain/game/setupProfile';
+import { constraintsFor, goalsFor, ROUTINE_LENGTHS } from '@/domain/onboarding/options';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 const DIETS = [
   'No preference',

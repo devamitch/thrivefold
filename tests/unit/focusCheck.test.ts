@@ -1,4 +1,4 @@
-import { scoreFocusCheck } from '../../src/domain/wellbeing/focusCheck';
+import { scoreFocusCheck } from '@/domain/wellbeing/focusCheck';
 
 test('ASRS Part A scoring uses the shaded thresholds', () => {
   expect(scoreFocusCheck([2, 2, 2, 3, 3, 3])).toEqual({ answered: 6, inRange: 6, flagged: true });

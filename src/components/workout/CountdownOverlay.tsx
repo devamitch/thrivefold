@@ -8,8 +8,8 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
 
-import type { FramingCue } from '../../domain/pose/movement';
-import { useTheme } from '../../theme/useTheme';
+import type { FramingCue } from '@/domain/pose/movement';
+import { useTheme } from '@/theme/useTheme';
 import { CoachGlass, ProgressRing } from '../workout/CoachGlass';
 
 interface CountdownOverlayProps {

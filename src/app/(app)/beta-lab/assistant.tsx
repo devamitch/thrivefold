@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
 
-import { useCoach } from '../../../components/assistant/CoachProvider';
+import { useCoach } from '@/components/assistant/CoachProvider';
 
 /**
  * Old address of the separate "Thrive Coach" screen. There is one coach now: links here open the

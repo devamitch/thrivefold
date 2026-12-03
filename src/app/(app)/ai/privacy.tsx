@@ -1,12 +1,12 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { Badge } from '../../../components/ui/Badge';
-import { useTheme } from '../../../theme/useTheme';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { Badge } from '@/components/ui/Badge';
+import { useTheme } from '@/theme/useTheme';
 
 const FACTS: { icon: keyof typeof Ionicons.glyphMap; title: string; body: string }[] = [
   {

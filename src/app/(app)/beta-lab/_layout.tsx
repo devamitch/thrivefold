@@ -1,7 +1,7 @@
 import { Redirect, Stack } from 'expo-router';
 import React from 'react';
 
-import { useBetaAccess } from '../../../hooks/useBetaEnabled';
+import { useBetaAccess } from '@/hooks/useBetaEnabled';
 
 export default function BetaLabLayout() {
   // Beta Lab exists in development builds and for server-confirmed owners only.

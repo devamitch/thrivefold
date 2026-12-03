@@ -2,27 +2,27 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Text, StyleSheet, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticLight, hapticSuccess } from '../../services/haptics';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
 import { Chip } from '../ui/Chip';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { getTaskById } from '../../domain/game/gameCatalogService';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { getTaskById } from '@/domain/game/gameCatalogService';
 import {
   describeReason,
   evaluateObjective,
   objectiveFormFor,
   type ObjectiveEvidence,
   type ObjectiveField,
-} from '../../domain/game/objectives';
-import { questFamily, type ReplacementOption } from '../../domain/game/progression';
-import { formatLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { suggestPlans } from '../../domain/fitness/workouts';
-import { fitFor } from '../../domain/game/setupProfile';
+} from '@/domain/game/objectives';
+import { questFamily, type ReplacementOption } from '@/domain/game/progression';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { suggestPlans } from '@/domain/fitness/workouts';
+import { fitFor } from '@/domain/game/setupProfile';
 import { useRouter, type Href } from 'expo-router';
-import { watchHref } from '../../content/exerciseVideos';
+import { watchHref } from '@/content/exerciseVideos';
 import { PressableScale } from '../ui/PressableScale';
 
 type Answers = ObjectiveEvidence['answers'];

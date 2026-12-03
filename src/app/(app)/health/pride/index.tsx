@@ -1,18 +1,18 @@
-import { SquircleSurface } from '../../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React, { useState } from 'react';
 import { Text, View, StyleSheet } from 'react-native';
 import { Image } from 'expo-image';
 import { Link, useRouter, type Href } from 'expo-router';
 
-import { ScreenWrapper } from '../../../../components/ui/ScreenWrapper';
-import { Header } from '../../../../components/ui/Header';
-import { Card } from '../../../../components/ui/Card';
-import { Button } from '../../../../components/ui/Button';
-import { TextField } from '../../../../components/ui/TextField';
-import { GuidedTimer } from '../../../../components/ui/GuidedTimer';
-import { useTheme } from '../../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../../stores/useRootStore';
-import { BetaStudioEntries } from '../../../../components/beta/BetaStudioEntries';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Header } from '@/components/ui/Header';
+import { Card } from '@/components/ui/Card';
+import { Button } from '@/components/ui/Button';
+import { TextField } from '@/components/ui/TextField';
+import { GuidedTimer } from '@/components/ui/GuidedTimer';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { BetaStudioEntries } from '@/components/beta/BetaStudioEntries';
 
 /** LGBTQ+ wellbeing hub: private identity settings, care tracking, support and community. */
 export default function PrideWellbeingScreen() {

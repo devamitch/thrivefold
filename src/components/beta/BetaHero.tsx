@@ -4,7 +4,7 @@ import React, { useRef, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import type { ViewInstance } from 'react-native';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { ImageViewer, type ViewerOrigin } from '../ui/ImageViewer';
 import { PressableScale } from '../ui/PressableScale';
 

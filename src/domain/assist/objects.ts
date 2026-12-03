@@ -1,4 +1,4 @@
-import type { DetectedObject } from '../../../modules/pose-landmarker/tools';
+import type { DetectedObject } from '@/modules/pose-landmarker/tools';
 
 /** A spoken sentence for detected objects, with where each kind is in the photo. */
 export function describeObjects(objs: DetectedObject[]): string {

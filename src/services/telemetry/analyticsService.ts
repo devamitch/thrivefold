@@ -11,7 +11,7 @@
  */
 
 import { AppState, type AppStateStatus } from 'react-native';
-import { useRootStore } from '../../stores/useRootStore';
+import { useRootStore } from '@/stores/useRootStore';
 import { safeStackFrames, sanitizeDiagnosticContext } from './crashReporting';
 
 export type MicroEventType =

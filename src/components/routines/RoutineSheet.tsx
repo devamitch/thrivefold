@@ -2,12 +2,12 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Keyboard, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { format12Hour, isHHMM, parseRoutineRequest, to24Hour, type Routine, type RoutineKind } from '../../domain/routines';
-import { daysOverlap, formatCountdown, nextTrigger } from '../../domain/routineSchedule';
-import { hapticLight, hapticSuccess, hapticWarning } from '../../services/haptics/hapticFeedback';
-import { isRoutineVoiceAvailable, listenForRoutine } from '../../services/routines/routineVoice';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { format12Hour, isHHMM, parseRoutineRequest, to24Hour, type Routine, type RoutineKind } from '@/domain/routines';
+import { daysOverlap, formatCountdown, nextTrigger } from '@/domain/routineSchedule';
+import { hapticLight, hapticSuccess, hapticWarning } from '@/services/haptics/hapticFeedback';
+import { isRoutineVoiceAvailable, listenForRoutine } from '@/services/routines/routineVoice';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Button } from '../ui/Button';
 import { PressableScale } from '../ui/PressableScale';
 import { Toggle } from '../ui/Toggle';

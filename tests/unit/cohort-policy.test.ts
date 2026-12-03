@@ -1,4 +1,4 @@
-import { calculateAgeBand, evaluateFeatureEligibility, DEFAULT_POLICY } from '../../src/domain/policy/ageAssurance';
+import { calculateAgeBand, evaluateFeatureEligibility, DEFAULT_POLICY } from '@/domain/policy/ageAssurance';
 
 describe('Thrivefold Cohort Policy & Age Assurance Tests', () => {
   describe('calculateAgeBand boundary conditions', () => {

@@ -2,14 +2,14 @@ import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useRouter } from 'expo-router';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { HandGestureStudio } from '../../../features/beta-lab/components/HandGestureStudio';
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { BetaEntryCard } from '../../../components/beta/BetaEntryCard';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { BetaBadge } from '@/components/ui/Badge';
+import { HandGestureStudio } from '@/features/beta-lab/components/HandGestureStudio';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { BetaEntryCard } from '@/components/beta/BetaEntryCard';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
 
 const GRIP_KINDS: BetaSessionKind[] = ['hand_grip'];
 

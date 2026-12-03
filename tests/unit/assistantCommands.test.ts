@@ -1,5 +1,5 @@
-import { parseCommand } from '../../src/domain/assistant/commands';
-import { parseRoutineRequest } from '../../src/domain/routines';
+import { parseCommand } from '@/domain/assistant/commands';
+import { parseRoutineRequest } from '@/domain/routines';
 
 describe('assistant commands', () => {
   it.each([

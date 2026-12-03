@@ -1,11 +1,11 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection, hapticMedium, hapticSuccess } from '../../services/haptics';
+import { hapticSelection, hapticMedium, hapticSuccess } from '@/services/haptics';
 import React, { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import type { PeriodLogRecord, FlowIntensity } from '../../stores/slices/healthSlice';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import type { PeriodLogRecord, FlowIntensity } from '@/stores/slices/healthSlice';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { AppBottomSheetModal, SheetFooterRow } from './AppBottomSheetModal';
 import { Button } from './Button';
 import { DatePickerModal } from './DatePickerModal';

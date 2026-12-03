@@ -6,7 +6,7 @@
 import * as Notifications from 'expo-notifications';
 import { Platform } from 'react-native';
 
-import type { FollowUp, MedicationEntry } from '../../stores/slices/healthSlice';
+import type { FollowUp, MedicationEntry } from '@/stores/slices/healthSlice';
 
 const CHANNEL = 'care-reminders';
 const KIND = 'care-reminder';

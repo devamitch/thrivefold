@@ -1,6 +1,6 @@
 import React, { type ReactNode } from 'react';
 import { ActivityIndicator, StyleProp, StyleSheet, Text, TextStyle, ViewStyle, View } from 'react-native';
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale, type PressableScaleProps } from './PressableScale';
 import { SquircleSurface } from './SquircleSurface';
 

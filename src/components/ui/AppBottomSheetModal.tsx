@@ -1,4 +1,4 @@
-import { useKeyboardInset } from '../../hooks/useKeyboardInset';
+import { useKeyboardInset } from '@/hooks/useKeyboardInset';
 import { Ionicons } from '@expo/vector-icons';
 import React, { useCallback, useEffect, useState } from 'react';
 import {
@@ -25,7 +25,7 @@ import Animated, {
 } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import FrostedView from './FrostedView';
 import { PressableScale } from './PressableScale';
 import { SquircleSurface } from './SquircleSurface';

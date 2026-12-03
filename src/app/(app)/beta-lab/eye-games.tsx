@@ -5,12 +5,12 @@ import { StyleSheet, Text, View, useWindowDimensions, type NativeSyntheticEvent 
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { PoseFrame } from '../../../../modules/pose-landmarker';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { BetaBadge } from '@/components/ui/Badge';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
 import {
   buildCalibration,
   directionOf,
@@ -24,16 +24,16 @@ import {
   type GazeCalibration,
   type GazeDirection,
   type GazeSample,
-} from '../../../domain/vision/gaze';
-import { PoseDetectionAdapter } from '../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { hapticLight, hapticSuccess } from '../../../services/haptics';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useTheme } from '../../../theme/useTheme';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
-import { CoachGuide } from '../../../components/beta/CoachGuide';
+} from '@/domain/vision/gaze';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
+import { CoachGuide } from '@/components/beta/CoachGuide';
 
 /**
  * Eye games, ported from BlinkQuest's EyeGame (Gaze Pop, Direction Trail, Slider Chase, Orbit

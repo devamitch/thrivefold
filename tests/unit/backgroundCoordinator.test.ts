@@ -9,7 +9,7 @@ jest.mock('react-native', () => ({
 
 const mockStoreMap = new Map<string, string>();
 const mockFlush = jest.fn();
-jest.mock('../../src/stores/persistStorage', () => ({
+jest.mock('@/stores/persistStorage', () => ({
   asyncKeyValueStorage: {
     getItem: jest.fn(async (k: string) => mockStoreMap.get(k) ?? null),
     setItem: jest.fn(async (k: string, v: string) => {
@@ -23,28 +23,28 @@ jest.mock('../../src/stores/persistStorage', () => ({
 }));
 
 const mockRestoreBrain = jest.fn(async () => undefined);
-jest.mock('../../src/services/ai/modelSetup', () => ({
+jest.mock('@/services/ai/modelSetup', () => ({
   restoreOrAutoSetupBrain: () => mockRestoreBrain(),
 }));
 
 const mockPushProfile = jest.fn(async () => true);
-jest.mock('../../src/services/account/profileSync', () => ({
+jest.mock('@/services/account/profileSync', () => ({
   pushProfile: () => mockPushProfile(),
 }));
 
 const mockSyncProgress = jest.fn(async () => true);
-jest.mock('../../src/services/account/progressSync', () => ({
+jest.mock('@/services/account/progressSync', () => ({
   syncProgress: () => mockSyncProgress(),
 }));
 
 const mockFlushProgression = jest.fn(async () => ({ sent: 0, pending: 0 }));
-jest.mock('../../src/services/sync/progressionSync', () => ({
+jest.mock('@/services/sync/progressionSync', () => ({
   flushProgressionSync: () => mockFlushProgression(),
 }));
 
 const mockEnqueueWeeks = jest.fn(() => 0);
 const mockFlushSummary = jest.fn(async () => 0);
-jest.mock('../../src/services/sync/summaryOutbox', () => ({
+jest.mock('@/services/sync/summaryOutbox', () => ({
   enqueueFinishedWeeks: () => mockEnqueueWeeks(),
   flushSummaryOutbox: () => mockFlushSummary(),
 }));
@@ -54,7 +54,7 @@ import {
   markProfileSyncDirty,
   markProgressSyncDirty,
   runBackgroundRecoveryPass,
-} from '../../src/services/sync/backgroundCoordinator';
+} from '@/services/sync/backgroundCoordinator';
 
 describe('backgroundCoordinator', () => {
   beforeEach(() => {

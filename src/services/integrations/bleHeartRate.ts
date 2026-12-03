@@ -6,7 +6,7 @@
 import { PermissionsAndroid, Platform } from 'react-native';
 import { BleManager, State, type Device, type Subscription } from 'react-native-ble-plx';
 
-import { base64ToBytes, parseHeartRateMeasurement } from '../../domain/interop/readings';
+import { base64ToBytes, parseHeartRateMeasurement } from '@/domain/interop/readings';
 
 const HR_SERVICE = '0000180d-0000-1000-8000-00805f9b34fb';
 const HR_MEASUREMENT = '00002a37-0000-1000-8000-00805f9b34fb';

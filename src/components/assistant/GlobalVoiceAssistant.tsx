@@ -44,43 +44,43 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import * as Clipboard from 'expo-clipboard';
 import { Image } from 'expo-image';
-import { LocalAI } from '../../../modules/local-ai';
-import type { ChatTable } from '../../domain/assistant/chatActions';
-import { dailyBrief, type BriefInput } from '../../domain/assistant/dailyBrief';
-import { PERSONAS } from '../../domain/assistant/personas';
-import { plainText } from '../../domain/assistant/plainText';
-import { resolveScreenCapability } from '../../domain/assistant/screenRegistry';
-import type { ToolExecutionResult } from '../../domain/assistant/toolRegistry';
-import { hasSanctuaryStatus } from '../../domain/game/rewards';
-import { languageOf, LANGUAGES } from '../../domain/languages';
-import { speakCoachLine, stopCoachSpeech } from '../../services/ai/coachVoiceService';
-import { SUPPORTED_COUNTRIES } from '../../services/ai/emergencyDirectory';
+import { LocalAI } from '@/modules/local-ai';
+import type { ChatTable } from '@/domain/assistant/chatActions';
+import { dailyBrief, type BriefInput } from '@/domain/assistant/dailyBrief';
+import { PERSONAS } from '@/domain/assistant/personas';
+import { plainText } from '@/domain/assistant/plainText';
+import { resolveScreenCapability } from '@/domain/assistant/screenRegistry';
+import type { ToolExecutionResult } from '@/domain/assistant/toolRegistry';
+import { hasSanctuaryStatus } from '@/domain/game/rewards';
+import { languageOf, LANGUAGES } from '@/domain/languages';
+import { speakCoachLine, stopCoachSpeech } from '@/services/ai/coachVoiceService';
+import { SUPPORTED_COUNTRIES } from '@/services/ai/emergencyDirectory';
 import {
   detectCrisisIntent,
   GROUNDING_EXERCISES,
   type CrisisDetectionResult,
-} from '../../services/ai/emergencySupport';
-import { getSetupState, subscribeSetup, type SetupState } from '../../services/ai/modelSetup';
-import { setChatActionHooks } from '../../services/assistant/chatActions';
+} from '@/services/ai/emergencySupport';
+import { getSetupState, subscribeSetup, type SetupState } from '@/services/ai/modelSetup';
+import { setChatActionHooks } from '@/services/assistant/chatActions';
 import {
   pickFile,
   readAttachment,
   type PickedFile,
-} from '../../services/assistant/chatAttachments';
-import { CHAT_PAGE, chatStore, type ChatMessage } from '../../services/assistant/chatStore';
-import { hapticMedium, hapticSelection } from '../../services/haptics';
-import { thriveRag } from '../../services/local-ai/rag/thriveRag';
+} from '@/services/assistant/chatAttachments';
+import { CHAT_PAGE, chatStore, type ChatMessage } from '@/services/assistant/chatStore';
+import { hapticMedium, hapticSelection } from '@/services/haptics';
+import { thriveRag } from '@/services/local-ai/rag/thriveRag';
 import {
   resolveEmergencyJurisdiction,
   setExplicitUserCountry,
   type ResolvedJurisdiction,
-} from '../../services/location/emergencyLocationResolver';
+} from '@/services/location/emergencyLocationResolver';
 import {
   globalVoiceController,
   type VoiceAssistantState,
-} from '../../services/voice/globalVoiceController';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+} from '@/services/voice/globalVoiceController';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { AnvayCompanion } from '../brand/AnvayCompanion';
 import { CameraCapture } from '../camera/CameraCapture';
 import { Button } from '../ui/Button';

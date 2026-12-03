@@ -1,16 +1,16 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { Link, useRouter, type Href } from 'expo-router';
 import React from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { Button } from '../../components/ui/Button';
-import { Card } from '../../components/ui/Card';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { fitFor, SETUP_XP_TOTAL } from '../../domain/game/setupProfile';
-import { useTheme } from '../../theme/useTheme';
-import { PressableScale } from '../../components/ui/PressableScale';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { fitFor, SETUP_XP_TOTAL } from '@/domain/game/setupProfile';
+import { useTheme } from '@/theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 const CAPACITY_LABEL = {
   gentle: 'Starting gentle',

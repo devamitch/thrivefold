@@ -5,7 +5,7 @@ import {
   generateDayAgenda,
   rescheduleCalendarEvent,
   toggleEventStatus,
-} from '../../src/domain/calendar/universalCalendarEngine';
+} from '@/domain/calendar/universalCalendarEngine';
 
 const QUESTS = [
   { id: 'asg_a', title: 'Choose one meaningful goal', date: '2026-10-23', status: 'assigned' },

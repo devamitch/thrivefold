@@ -1,5 +1,5 @@
-import { calculateBmi, validateVital, synthesizeLocalHealthInsights } from '../../src/domain/health/vitals';
-import { checkInRewardXp } from '../../src/domain/game/progression';
+import { calculateBmi, validateVital, synthesizeLocalHealthInsights } from '@/domain/health/vitals';
+import { checkInRewardXp } from '@/domain/game/progression';
 
 describe('Vitals, Height, Weight & BMI Engine', () => {
   test('calculateBmi accurately calculates BMI and screening categories', () => {

@@ -1,4 +1,4 @@
-import { analyseBody, analyseColours, analyseFace, analysePosture, bodyNumbers } from '../../src/domain/vision/portrait';
+import { analyseBody, analyseColours, analyseFace, analysePosture, bodyNumbers } from '@/domain/vision/portrait';
 
 function mesh(pts: Record<number, [number, number]>): number[] {
   const f = new Array(478 * 3).fill(0.5);

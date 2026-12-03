@@ -2,9 +2,9 @@ import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { hapticLight, hapticSuccess } from '../../services/haptics';
-import type { WaterLogEntry } from '../../stores/slices/healthSlice';
-import { useTheme } from '../../theme/useTheme';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
+import type { WaterLogEntry } from '@/stores/slices/healthSlice';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { PressableScale } from '../ui/PressableScale';
 

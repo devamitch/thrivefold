@@ -1,8 +1,8 @@
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { useEffect } from 'react';
 
-import { TERMS_VERSION } from '../../domain/legal/terms';
-import { useRootStore } from '../../stores/useRootStore';
+import { TERMS_VERSION } from '@/domain/legal/terms';
+import { useRootStore } from '@/stores/useRootStore';
 import { queryClient } from './queryClient';
 import { supabase } from './supabaseClient';
 

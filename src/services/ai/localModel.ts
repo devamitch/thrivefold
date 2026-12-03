@@ -3,8 +3,8 @@
  * native module). Discovers persisted models on disk, loads the chosen GGUF model lazily on
  * first use, keeps one loaded at a time, and answers with short, grounded replies.
  */
-import { LocalAI, getLocalModelFilePath, getModelPresetById } from '../../../modules/local-ai';
-import { useRootStore } from '../../stores/useRootStore';
+import { LocalAI, getLocalModelFilePath, getModelPresetById } from '@/modules/local-ai';
+import { useRootStore } from '@/stores/useRootStore';
 import { importedFileOf, importedPath, isImportedId } from './modelImport';
 import { discoverInstalledModels, ensureRuntimeStagedForModel, isInstalledModelUsable } from './modelRegistry';
 

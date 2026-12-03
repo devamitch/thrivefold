@@ -16,9 +16,9 @@ import {
   getLocalModelFilePath,
   getModelPresetById,
   type ModelPreset,
-} from '../../../modules/local-ai';
-import { flushPersistedState } from '../../stores/persistStorage';
-import { useRootStore } from '../../stores/useRootStore';
+} from '@/modules/local-ai';
+import { flushPersistedState } from '@/stores/persistStorage';
+import { useRootStore } from '@/stores/useRootStore';
 import { importedFileOf, importedPath, isImportedId, listImportedModels } from './modelImport';
 
 export type ModelInstallStatus = 'missing' | 'downloading' | 'verifying' | 'installed' | 'failed';

@@ -1,4 +1,4 @@
-import { HOLD_MS, ROUND_MS, ROUNDS, isFinished, nextTarget, startGame, stepGame } from '../../src/domain/vision/fingerGame';
+import { HOLD_MS, ROUND_MS, ROUNDS, isFinished, nextTarget, startGame, stepGame } from '@/domain/vision/fingerGame';
 
 describe('finger count game', () => {
   it('never repeats the previous target', () => {
@@ -32,7 +32,7 @@ describe('finger count game', () => {
   });
 });
 
-import { getPracticeMinuteBars } from '../../src/domain/analytics/dashboardAnalytics';
+import { getPracticeMinuteBars } from '@/domain/analytics/dashboardAnalytics';
 
 test('practice minutes are summed per local day', () => {
   const ref = new Date(2026, 9, 29, 12);

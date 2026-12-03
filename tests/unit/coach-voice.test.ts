@@ -7,7 +7,7 @@ import {
   gestureIntroSpeech,
   gestureTriggerSpeech,
   humanCoachingEncouragement,
-} from '../../src/domain/pose/coachVoice';
+} from '@/domain/pose/coachVoice';
 
 test('rep lines: count, praise, halfway, last ones', () => {
   expect(repLine(1, 10, true)).toBe('1');

@@ -3,14 +3,14 @@ import React, { useMemo } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { currentLevelProgress } from '../../domain/game/gameCatalogService';
-import { useServerProgress } from '../../services/supabase/queries';
-import { FEATURE_UNLOCKS, ownedEmblems, unlockStatus, type LedgerEntry } from '../../domain/game/progression';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { currentLevelProgress } from '@/domain/game/gameCatalogService';
+import { useServerProgress } from '@/services/supabase/queries';
+import { FEATURE_UNLOCKS, ownedEmblems, unlockStatus, type LedgerEntry } from '@/domain/game/progression';
 import { PressableScale } from '../ui/PressableScale';
 
 const KIND_LABEL: Record<LedgerEntry['kind'], string> = {

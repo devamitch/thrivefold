@@ -1,7 +1,7 @@
-import { foodSuggestions } from '../../src/domain/nutrition/foodLabels';
-import { itemFood, totals } from '../../src/domain/nutrition/foods';
+import { foodSuggestions } from '@/domain/nutrition/foodLabels';
+import { itemFood, totals } from '@/domain/nutrition/foods';
 
-import { parseEstimate } from '../../src/domain/nutrition/estimate';
+import { parseEstimate } from '@/domain/nutrition/estimate';
 
 describe('on-device food labels', () => {
   it('keeps only food labels above the threshold, best first, mapped where we have a table entry', () => {

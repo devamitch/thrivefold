@@ -1,7 +1,7 @@
-import { describeObjects } from '../../src/domain/assist/objects';
-import { importantSound } from '../../src/domain/assist/sounds';
+import { describeObjects } from '@/domain/assist/objects';
+import { importantSound } from '@/domain/assist/sounds';
 
-jest.mock('../../modules/pose-landmarker/tools', () => ({ MediaPipeTools: null }));
+jest.mock('@/modules/pose-landmarker/tools', () => ({ MediaPipeTools: null }));
 
 describe('assist', () => {
   it('maps YAMNet labels to alerts above a confidence floor', () => {

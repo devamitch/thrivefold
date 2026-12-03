@@ -4,12 +4,12 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View, type NativeSyntheticEvent } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { HandGestureName, PoseFrame } from '../../../../modules/pose-landmarker';
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { HandTrackerSession } from '../../../domain/vision/handTracker';
+import type { HandGestureName, PoseFrame } from '@/modules/pose-landmarker';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { BetaBadge } from '@/components/ui/Badge';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { HandTrackerSession } from '@/domain/vision/handTracker';
 import {
   HOLD_MS,
   ROUND_MS,
@@ -18,15 +18,15 @@ import {
   startGame,
   stepGame,
   type FingerGameState,
-} from '../../../domain/vision/fingerGame';
-import { PoseDetectionAdapter } from '../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { hapticSuccess, hapticWarning } from '../../../services/haptics';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useTheme } from '../../../theme/useTheme';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { BetaHero } from '../../../components/beta/BetaHero';
+} from '@/domain/vision/fingerGame';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { hapticSuccess, hapticWarning } from '@/services/haptics';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { BetaHero } from '@/components/beta/BetaHero';
 
 const KINDS: BetaSessionKind[] = ['finger_game'];
 type Mode = 'fingers' | 'gestures';

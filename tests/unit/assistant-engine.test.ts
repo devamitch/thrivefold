@@ -62,15 +62,15 @@ jest.mock('expo-sqlite', () => ({
   })),
 }));
 
-import { resolveScreenCapability } from '../../src/domain/assistant/screenRegistry';
-import { executeTool } from '../../src/domain/assistant/toolRegistry';
-import { lookupMedicine, analyzePrescriptionText } from '../../src/services/ai/medicineResearch';
-import { isGuestAccount } from '../../src/services/ai/aiInteractionStore';
+import { resolveScreenCapability } from '@/domain/assistant/screenRegistry';
+import { executeTool } from '@/domain/assistant/toolRegistry';
+import { lookupMedicine, analyzePrescriptionText } from '@/services/ai/medicineResearch';
+import { isGuestAccount } from '@/services/ai/aiInteractionStore';
 import {
   agentEngine,
   isInsufficientPrecisionAnswer,
   shouldEscalateToCloud,
-} from '../../src/services/assistant/agentEngine';
+} from '@/services/assistant/agentEngine';
 
 describe('Local-first cloud escalation policy', () => {
   it('treats missing and guest profiles as local-only', () => {

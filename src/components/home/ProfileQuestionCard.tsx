@@ -3,10 +3,10 @@ import { useRouter, type Href } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { koshCompleteness } from '../../domain/account/koshProfile';
-import { SNOOZE_MS, nextProfileQuestion, type ProfileQuestion } from '../../domain/account/profileQuestions';
-import { useRootStore, useShallow } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { koshCompleteness } from '@/domain/account/koshProfile';
+import { SNOOZE_MS, nextProfileQuestion, type ProfileQuestion } from '@/domain/account/profileQuestions';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 
 const WHY: Record<ProfileQuestion, string> = {

@@ -3,7 +3,7 @@
  * for the local knowledge store (SQLite + vectors). Pure: built from the store snapshot only, so
  * nothing here is invented and it can be tested without a phone.
  */
-import type { Article } from '../../content/learn';
+import type { Article } from '@/content/learn';
 import type { Destination } from '../search/destinations';
 import type { ReadingKind } from '../interop/readings';
 import { format12Hour } from '../routines';

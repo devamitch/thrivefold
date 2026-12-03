@@ -5,73 +5,73 @@ import { useCallback, useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { BrainSetupCard } from '../../../components/assistant/BrainSetupCard';
-import { BetaStrip } from '../../../components/beta/BetaStrip';
-import { BetaTodayCard } from '../../../components/beta/BetaTodayCard';
-import { ActivityRow } from '../../../components/game/ActivityRow';
-import { QuestSheet } from '../../../components/game/QuestSheet';
-import { AnalyticalMetricGrid } from '../../../components/home/AnalyticalMetricGrid';
-import { AnalyticsDetailSheet } from '../../../components/home/AnalyticsDetailSheet';
-import { CalorieDetailSheet } from '../../../components/home/CalorieDetailSheet';
-import { DashboardHeader } from '../../../components/home/DashboardHeader';
-import { DashboardScreenContainer } from '../../../components/home/DashboardScreenContainer';
-import { HomeGuide } from '../../../components/home/HomeGuide';
-import { HydrationTrackerCard } from '../../../components/home/HydrationTrackerCard';
-import { MetricBarChart } from '../../../components/home/MetricBarChart';
-import { ProfileQuestionCard } from '../../../components/home/ProfileQuestionCard';
-import { SocialInvite } from '../../../components/home/SocialInvite';
-import { StepsDetailSheet } from '../../../components/home/StepsDetailSheet';
-import { ToolsGrid } from '../../../components/home/ToolsGrid';
-import { TrendAreaChart } from '../../../components/home/TrendAreaChart';
+import { BrainSetupCard } from '@/components/assistant/BrainSetupCard';
+import { BetaStrip } from '@/components/beta/BetaStrip';
+import { BetaTodayCard } from '@/components/beta/BetaTodayCard';
+import { ActivityRow } from '@/components/game/ActivityRow';
+import { QuestSheet } from '@/components/game/QuestSheet';
+import { AnalyticalMetricGrid } from '@/components/home/AnalyticalMetricGrid';
+import { AnalyticsDetailSheet } from '@/components/home/AnalyticsDetailSheet';
+import { CalorieDetailSheet } from '@/components/home/CalorieDetailSheet';
+import { DashboardHeader } from '@/components/home/DashboardHeader';
+import { DashboardScreenContainer } from '@/components/home/DashboardScreenContainer';
+import { HomeGuide } from '@/components/home/HomeGuide';
+import { HydrationTrackerCard } from '@/components/home/HydrationTrackerCard';
+import { MetricBarChart } from '@/components/home/MetricBarChart';
+import { ProfileQuestionCard } from '@/components/home/ProfileQuestionCard';
+import { SocialInvite } from '@/components/home/SocialInvite';
+import { StepsDetailSheet } from '@/components/home/StepsDetailSheet';
+import { ToolsGrid } from '@/components/home/ToolsGrid';
+import { TrendAreaChart } from '@/components/home/TrendAreaChart';
 import {
   VitalityHero,
   VitalityHeroDecor,
   type HeroAction,
-} from '../../../components/home/VitalityHero';
-import { VitalsCard } from '../../../components/home/VitalsCard';
-import { WeekGlance } from '../../../components/home/WeekGlance';
-import { Badge } from '../../../components/ui/Badge';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { SettingsRow } from '../../../components/ui/SettingsRow';
-import { RewardAssets } from '../../../constants/assets';
-import { activeCalories } from '../../../domain/activity/calories';
-import { stepInsights } from '../../../domain/activity/stepInsights';
-import { evaluateDeterministicRoutine } from '../../../domain/ai/deterministicRules';
-import { computeInsights, recentLoad } from '../../../domain/ai/insights';
+} from '@/components/home/VitalityHero';
+import { VitalsCard } from '@/components/home/VitalsCard';
+import { WeekGlance } from '@/components/home/WeekGlance';
+import { Badge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { SettingsRow } from '@/components/ui/SettingsRow';
+import { RewardAssets } from '@/constants/assets';
+import { activeCalories } from '@/domain/activity/calories';
+import { stepInsights } from '@/domain/activity/stepInsights';
+import { evaluateDeterministicRoutine } from '@/domain/ai/deterministicRules';
+import { computeInsights, recentLoad } from '@/domain/ai/insights';
 import {
   computeVitalityScore,
   getEqualizerBars,
   getWeeklyHydrationBars,
   getWeeklyTrendPoints,
   loggedActiveMinutes,
-} from '../../../domain/analytics/dashboardAnalytics';
+} from '@/domain/analytics/dashboardAnalytics';
 import {
   formatLocalDate,
   generateDayAgenda,
   type CalendarEvent,
-} from '../../../domain/calendar/universalCalendarEngine';
-import { currentLevelProgress } from '../../../domain/game/gameCatalogService';
-import { questFamily, type QuestFamily } from '../../../domain/game/progression';
-import { chestsReady } from '../../../domain/game/rewards';
+} from '@/domain/calendar/universalCalendarEngine';
+import { currentLevelProgress } from '@/domain/game/gameCatalogService';
+import { questFamily, type QuestFamily } from '@/domain/game/progression';
+import { chestsReady } from '@/domain/game/rewards';
 import {
   EMPTY_BASELINE,
   isSetupSectionAnswered,
   SETUP_REWARDS,
   setupLedgerKey,
-} from '../../../domain/game/setupProfile';
-import { DAY_PART_LABEL, dayPartAt, splitByTime } from '../../../domain/game/timeOfDay';
-import { getCyclePredictions } from '../../../domain/health/cycleCalculations';
-import { stepsByDate, type DailySteps } from '../../../domain/interop/readings';
-import { useAgendaSources } from '../../../hooks/useAgendaSources';
-import { useBetaEnabled } from '../../../hooks/useBetaEnabled';
-import { routeForEvent } from '../../../navigation/eventRoutes';
-import { hapticLight } from '../../../services/haptics';
-import { usePhoneSteps } from '../../../services/sensors/phoneSteps';
-import type { Quest } from '../../../stores/slices/questSlice';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/domain/game/setupProfile';
+import { DAY_PART_LABEL, dayPartAt, splitByTime } from '@/domain/game/timeOfDay';
+import { getCyclePredictions } from '@/domain/health/cycleCalculations';
+import { stepsByDate, type DailySteps } from '@/domain/interop/readings';
+import { useAgendaSources } from '@/hooks/useAgendaSources';
+import { useBetaEnabled } from '@/hooks/useBetaEnabled';
+import { routeForEvent } from '@/navigation/eventRoutes';
+import { hapticLight } from '@/services/haptics';
+import { usePhoneSteps } from '@/services/sensors/phoneSteps';
+import type { Quest } from '@/stores/slices/questSlice';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const EVENT_ICON: Partial<Record<CalendarEvent['kind'], keyof typeof Ionicons.glyphMap>> = {
   exercise: 'barbell-outline',

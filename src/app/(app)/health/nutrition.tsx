@@ -2,17 +2,17 @@ import React from 'react';
 import { Text, StyleSheet, ScrollView, View } from 'react-native';
 import { Link, type Href } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { HydrationTrackerCard } from '../../../components/home/HydrationTrackerCard';
-import { useTheme } from '../../../theme/useTheme';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { TodayMeals } from '../../../components/home/TodayMeals';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { HydrationTrackerCard } from '@/components/home/HydrationTrackerCard';
+import { useTheme } from '@/theme/useTheme';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { TodayMeals } from '@/components/home/TodayMeals';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 
 interface MealRecommendation {
   id: string;

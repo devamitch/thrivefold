@@ -7,8 +7,8 @@ import * as Location from 'expo-location';
 import * as Notifications from 'expo-notifications';
 import { Linking, Platform } from 'react-native';
 
-import type { EmergencyContact } from '../../domain/account/koshProfile';
-import { useRootStore } from '../../stores/useRootStore';
+import type { EmergencyContact } from '@/domain/account/koshProfile';
+import { useRootStore } from '@/stores/useRootStore';
 
 const CHANNEL = 'trip-checkins';
 

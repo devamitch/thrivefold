@@ -1,4 +1,4 @@
-import { PATTERNS, breathAt, cycleSeconds } from '../../src/domain/wellbeing/breathing';
+import { PATTERNS, breathAt, cycleSeconds } from '@/domain/wellbeing/breathing';
 
 const box = PATTERNS.find((p) => p.id === 'box')!;
 const calm = PATTERNS.find((p) => p.id === 'calm')!;

@@ -13,8 +13,8 @@
 import { router } from 'expo-router';
 import { useEffect } from 'react';
 import { View } from 'react-native';
-import { globalVoiceController } from '../../../services/voice/globalVoiceController';
-import { useRootStore } from '../../../stores/useRootStore';
+import { globalVoiceController } from '@/services/voice/globalVoiceController';
+import { useRootStore } from '@/stores/useRootStore';
 
 export default function SomeoneToTalkRedirect() {
   useEffect(() => {

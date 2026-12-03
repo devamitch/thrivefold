@@ -3,15 +3,15 @@ import { useRouter } from 'expo-router';
 import React, { useCallback } from 'react';
 import { StyleSheet, Switch, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { useBetaSettings, type PoseEngineOption } from '../../../features/beta-lab/flags/betaFlags';
-import { hapticSelection } from '../../../services/haptics';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { useBetaSettings, type PoseEngineOption } from '@/features/beta-lab/flags/betaFlags';
+import { hapticSelection } from '@/services/haptics';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 export default function BetaSettingsScreen() {
   const router = useRouter();

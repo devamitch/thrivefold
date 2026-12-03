@@ -3,7 +3,7 @@
  * commercial use needs an Open-Meteo API plan. Attribution: "Weather data by Open-Meteo.com" (CC BY 4.0).
  * Only the person's chosen place (a city they searched for) is sent, never device location.
  */
-import type { HourForecast } from '../../domain/world/outdoor';
+import type { HourForecast } from '@/domain/world/outdoor';
 import { getJson } from './http';
 
 export interface Place {

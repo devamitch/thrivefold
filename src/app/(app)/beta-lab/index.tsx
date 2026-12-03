@@ -3,19 +3,19 @@ import { useRouter } from 'expo-router';
 import React, { useCallback } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Badge, BetaBadge } from '../../../components/ui/Badge';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { BETA_CAPABILITIES, type BetaCapability } from '../../../domain/health/metricRegistry';
-import { hapticSelection } from '../../../services/haptics';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { AssetIllustrations } from '../../../constants/assets';
-import { SanctuaryImageBackground } from '../../../components/ui/SanctuaryImageBackground';
-import { Toggle } from '../../../components/ui/Toggle';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Badge, BetaBadge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { BETA_CAPABILITIES, type BetaCapability } from '@/domain/health/metricRegistry';
+import { hapticSelection } from '@/services/haptics';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { AssetIllustrations } from '@/constants/assets';
+import { SanctuaryImageBackground } from '@/components/ui/SanctuaryImageBackground';
+import { Toggle } from '@/components/ui/Toggle';
 
 interface StudioProduct {
   id: string;

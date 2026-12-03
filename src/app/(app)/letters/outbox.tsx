@@ -1,12 +1,12 @@
 import React from 'react';
 import { ActivityIndicator, Text, View } from 'react-native';
 
-import { LetterRow } from '../../../components/letters/LetterRow';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { letterErrorText, useLetterOutbox, usePseudonyms } from '../../../services/supabase/letters';
-import { useTheme } from '../../../theme/useTheme';
+import { LetterRow } from '@/components/letters/LetterRow';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { letterErrorText, useLetterOutbox, usePseudonyms } from '@/services/supabase/letters';
+import { useTheme } from '@/theme/useTheme';
 
 export default function LetterOutboxScreen() {
   const { colors, typography, spacing } = useTheme();

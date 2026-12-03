@@ -1,12 +1,12 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import React from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Link, type Href } from 'expo-router';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { useTheme } from '../../../theme/useTheme';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { useTheme } from '@/theme/useTheme';
 
 export default function OrganizationsScreen() {
   const { colors, typography } = useTheme();

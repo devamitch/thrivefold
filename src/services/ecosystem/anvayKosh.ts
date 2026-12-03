@@ -16,8 +16,8 @@ import {
   usable,
   type VaultField,
   type VaultProfile,
-} from '../../domain/ecosystem/anvayVault';
-import { useRootStore } from '../../stores/useRootStore';
+} from '@/domain/ecosystem/anvayVault';
+import { useRootStore } from '@/stores/useRootStore';
 import { supabase } from '../supabase/supabaseClient';
 
 export const THIS_APP = 'com.amit.thrivefold';

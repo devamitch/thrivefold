@@ -8,7 +8,7 @@
  *  - framing cues evaluated at most every 100 ms.
  */
 
-import { hapticWarning, hapticLight, hapticMedium } from '../../services/haptics';
+import { hapticWarning, hapticLight, hapticMedium } from '@/services/haptics';
 import { landmarksOf, type PoseFrame } from 'pose-landmarker';
 import { useCallback, useRef, useState } from 'react';
 import {

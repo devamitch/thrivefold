@@ -1,4 +1,4 @@
-import { parseCommand, splitSteps } from '../../src/domain/assistant/commands';
+import { parseCommand, splitSteps } from '@/domain/assistant/commands';
 
 describe('assistant commands', () => {
   it('understands export requests', () => {

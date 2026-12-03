@@ -12,7 +12,7 @@ import { useQueries } from '@tanstack/react-query';
 import * as Network from 'expo-network';
 import * as SQLite from 'expo-sqlite';
 
-import { hashText } from '../../domain/assistant/appKnowledge';
+import { hashText } from '@/domain/assistant/appKnowledge';
 import { thriveRag } from '../local-ai/rag/thriveRag';
 import { getSharedLocalMemoryDb } from '../local-ai/db/localMemoryDb';
 

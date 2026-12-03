@@ -10,8 +10,8 @@ import Animated, {
   type SharedValue,
 } from 'react-native-reanimated';
 
-import { hapticLight } from '../../services/haptics/hapticFeedback';
-import { useTheme } from '../../theme/useTheme';
+import { hapticLight } from '@/services/haptics/hapticFeedback';
+import { useTheme } from '@/theme/useTheme';
 
 export const ITEM_H = 40;
 export const VISIBLE_ROWS = 5; // odd: the middle row is the selection

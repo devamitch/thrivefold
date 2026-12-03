@@ -6,20 +6,20 @@ import React, { useState } from 'react';
 import { Modal, StyleSheet, Text, TextInput, View } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 
-import { Badge } from '../../../components/ui/Badge';
-import { Card } from '../../../components/ui/Card';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { useRootStore } from '../../../stores/useRootStore';
-import { canUseCorrespondence } from '../../../navigation/eligibility';
-import { SettingsGroup, SettingsRow } from '../../../components/ui/SettingsRow';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { AppBottomSheetModal, SheetFooterRow } from '../../../components/ui/AppBottomSheetModal';
-import { Button } from '../../../components/ui/Button';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { TextField } from '../../../components/ui/TextField';
-import { Toggle } from '../../../components/ui/Toggle';
-import { useTheme } from '../../../theme/useTheme';
+import { Badge } from '@/components/ui/Badge';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { useRootStore } from '@/stores/useRootStore';
+import { canUseCorrespondence } from '@/navigation/eligibility';
+import { SettingsGroup, SettingsRow } from '@/components/ui/SettingsRow';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { AppBottomSheetModal, SheetFooterRow } from '@/components/ui/AppBottomSheetModal';
+import { Button } from '@/components/ui/Button';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { TextField } from '@/components/ui/TextField';
+import { Toggle } from '@/components/ui/Toggle';
+import { useTheme } from '@/theme/useTheme';
 
 const AVATAR_OPTIONS = [
   { id: 'lotus', icon: 'flower-outline' as const, label: 'Lotus' },

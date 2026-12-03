@@ -4,10 +4,10 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View, type NativeSyntheticEvent } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { PoseFrame } from '../../../../modules/pose-landmarker';
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { PressableScale } from '../../../components/ui/PressableScale';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { BetaBadge } from '@/components/ui/Badge';
+import { PressableScale } from '@/components/ui/PressableScale';
 import {
   FACE_ROUTINE,
   averageMeasures,
@@ -17,17 +17,17 @@ import {
   stepRep,
   type FaceMeasures,
   type RepState,
-} from '../../../domain/vision/faceExercises';
-import { PoseDetectionAdapter } from '../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { hapticLight, hapticSuccess } from '../../../services/haptics';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
-import { useTheme } from '../../../theme/useTheme';
-import { CoachGuide } from '../../../components/beta/CoachGuide';
+} from '@/domain/vision/faceExercises';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { hapticLight, hapticSuccess } from '@/services/haptics';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
+import { useTheme } from '@/theme/useTheme';
+import { CoachGuide } from '@/components/beta/CoachGuide';
 
 const KINDS: BetaSessionKind[] = ['face_exercise'];
 const CALIBRATE_MS = 2500;

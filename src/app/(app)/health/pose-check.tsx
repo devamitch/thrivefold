@@ -1,5 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticLight } from '../../../services/haptics';
+import { hapticLight } from '@/services/haptics';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useCallback, useRef, useState } from 'react';
 import { PermissionsAndroid, Platform, StyleSheet, Text, View } from 'react-native';
@@ -13,17 +13,17 @@ import {
   type PoseFrame,
 } from 'pose-landmarker';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { FrostedView } from '../../../components/ui/FrostedView';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { Squircle } from '../../../components/ui/Squircle';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { PoseOverlay } from '../../../components/workout/PoseOverlay';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { FrostedView } from '@/components/ui/FrostedView';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { Squircle } from '@/components/ui/Squircle';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { PoseOverlay } from '@/components/workout/PoseOverlay';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
 import {
   initialRepState,
   liveCue,
@@ -33,9 +33,9 @@ import {
   type MovementDefinition,
   type PoseSessionSummary,
   type RepState,
-} from '../../../domain/pose/movement';
-import { useRootStore, useShallow } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/domain/pose/movement';
+import { useRootStore, useShallow } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const NO_JOINTS: number[] = [];
 

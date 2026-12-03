@@ -1,10 +1,10 @@
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { formatLocalDate, generateDayAgenda, parseLocalDate } from '../../domain/calendar/universalCalendarEngine';
-import { useAgendaSources } from '../../hooks/useAgendaSources';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { formatLocalDate, generateDayAgenda, parseLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { useAgendaSources } from '@/hooks/useAgendaSources';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 import { PressableScale } from '../ui/PressableScale';
 import { SquircleSurface } from '../ui/SquircleSurface';
 

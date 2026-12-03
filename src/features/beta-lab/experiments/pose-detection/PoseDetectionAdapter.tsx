@@ -1,7 +1,7 @@
 import React, { memo, useCallback } from 'react';
 import { View, Text, StyleSheet, type NativeSyntheticEvent } from 'react-native';
 import { PoseCameraView, type PoseFrame, type PoseCameraViewProps, poseLandmarkerAvailable } from 'pose-landmarker';
-import type { PoseEngineOption } from '../../flags/betaFlags';
+import type { PoseEngineOption } from '@/features/beta-lab/flags/betaFlags';
 
 export interface PoseDetectionAdapterProps {
   engine: PoseEngineOption;

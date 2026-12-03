@@ -2,9 +2,9 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React, { useState, useEffect, useCallback } from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticLight, hapticMedium, hapticSuccess } from '../../services/haptics';
+import { hapticLight, hapticMedium, hapticSuccess } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';

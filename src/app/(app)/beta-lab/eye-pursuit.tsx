@@ -5,22 +5,22 @@ import { StyleSheet, Text, View, useWindowDimensions, type NativeSyntheticEvent 
 import Animated, { useAnimatedStyle, useFrameCallback, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import type { PoseFrame } from '../../../../modules/pose-landmarker';
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { CoachGuide } from '../../../components/beta/CoachGuide';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { eyePursuitDirection } from '../../../domain/vision/gaze';
-import { measureFace, pursuitScore } from '../../../domain/vision/faceExercises';
-import { PoseDetectionAdapter } from '../../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { hapticSuccess } from '../../../services/haptics';
-import { ensureCameraPermission } from '../../../services/sensors/cameraPermission';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useTheme } from '../../../theme/useTheme';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { BetaBadge } from '@/components/ui/Badge';
+import { CoachGuide } from '@/components/beta/CoachGuide';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { eyePursuitDirection } from '@/domain/vision/gaze';
+import { measureFace, pursuitScore } from '@/domain/vision/faceExercises';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { hapticSuccess } from '@/services/haptics';
+import { ensureCameraPermission } from '@/services/sensors/cameraPermission';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useTheme } from '@/theme/useTheme';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
 
 const KINDS: BetaSessionKind[] = ['eye_pursuit'];
 const RUN_MS = 30_000;

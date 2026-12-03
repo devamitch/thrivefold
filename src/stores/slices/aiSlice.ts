@@ -1,7 +1,7 @@
 import type { StateCreator } from 'zustand';
 
 import type { RootState } from '../rootTypes';
-import type { MemoryItem } from '../../domain/ai/types';
+import type { MemoryItem } from '@/domain/ai/types';
 
 /** Insight-derived memories are kept for 90 days unless the person keeps them again. */
 const INSIGHT_MEMORY_DAYS = 90;

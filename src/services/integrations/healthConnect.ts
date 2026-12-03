@@ -25,7 +25,7 @@ import {
   latestWeights,
   nightlySleep,
   type DeviceReading,
-} from '../../domain/interop/readings';
+} from '@/domain/interop/readings';
 
 export type HcDataType =
   | 'Steps'

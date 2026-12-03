@@ -9,7 +9,7 @@ import {
   detectCrisisIntent,
   EMERGENCY_CONTACTS,
   GROUNDING_EXERCISES,
-} from '../../src/services/ai/emergencySupport';
+} from '@/services/ai/emergencySupport';
 
 describe('Emergency Support & Crisis Detection', () => {
   test('accurately detects immediate crisis triggers', () => {

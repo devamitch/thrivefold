@@ -3,7 +3,7 @@ import { Image } from 'expo-image';
 import React, { memo } from 'react';
 import { StyleSheet, Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 
 /** Placeholder names that are not the person's own and must never become initials. */
 const PLACEHOLDER_NAMES = new Set(['friend', 'guest', 'you', 'user']);

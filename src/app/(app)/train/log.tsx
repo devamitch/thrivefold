@@ -1,18 +1,18 @@
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { formatLocalDate } from '../../../domain/calendar/universalCalendarEngine';
-import { EXERCISES, exerciseById } from '../../../domain/fitness/workouts';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { PressableScale } from '../../../components/ui/PressableScale';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { formatLocalDate } from '@/domain/calendar/universalCalendarEngine';
+import { EXERCISES, exerciseById } from '@/domain/fitness/workouts';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 /**
  * Record a workout already done, e.g. "10 squats tonight". Saved as self-reported (never as

@@ -3,8 +3,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import React, { memo, useMemo, type ReactNode } from 'react';
 import { StyleSheet, View, type ImageStyle, type StyleProp, type ViewStyle } from 'react-native';
 
-import { AssetIllustrations } from '../../constants/assets';
-import { useTheme } from '../../theme/useTheme';
+import { AssetIllustrations } from '@/constants/assets';
+import { useTheme } from '@/theme/useTheme';
 
 export interface SanctuaryImageBackgroundProps {
   /**

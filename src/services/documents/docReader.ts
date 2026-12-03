@@ -4,7 +4,7 @@
  */
 import * as FileSystem from 'expo-file-system/legacy';
 
-import { resizeForUpload } from '../../../modules/pose-landmarker/food';
+import { resizeForUpload } from '@/modules/pose-landmarker/food';
 import { supabase } from '../supabase/supabaseClient';
 
 export type DocKind = 'prescription' | 'diet_chart' | 'workout_plan';

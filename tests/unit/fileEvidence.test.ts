@@ -1,4 +1,4 @@
-import { bestFileLines, scoreFileLines } from '../../src/domain/ai/fileEvidence';
+import { bestFileLines, scoreFileLines } from '@/domain/ai/fileEvidence';
 
 const stored =
   '[blood-report.pdf, page 1]\nBlood test report\nVitamin D: 18 ng/mL (low; normal 30 to 100)\n' +

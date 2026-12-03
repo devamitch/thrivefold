@@ -12,11 +12,11 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
-import type { PoseFrame } from '../../../modules/pose-landmarker';
-import type { EyeState } from '../../domain/vision/eyeTracker';
-import { PoseDetectionAdapter } from '../../features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
-import { hapticLight } from '../../services/haptics';
-import { useTheme } from '../../theme/useTheme';
+import type { PoseFrame } from '@/modules/pose-landmarker';
+import type { EyeState } from '@/domain/vision/eyeTracker';
+import { PoseDetectionAdapter } from '@/features/beta-lab/experiments/pose-detection/PoseDetectionAdapter';
+import { hapticLight } from '@/services/haptics';
+import { useTheme } from '@/theme/useTheme';
 import { GlassIconButton, GlassMarks, PlayPauseButton } from '../ui/GlassOrbButton';
 import { PressableScale } from '../ui/PressableScale';
 import { EyeOverlay } from './EyeOverlay';

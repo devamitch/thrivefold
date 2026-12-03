@@ -2,9 +2,9 @@ import { SquircleSurface } from '../ui/SquircleSurface';
 import React from 'react';
 import { Text, StyleSheet, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection, hapticLight } from '../../services/haptics';
+import { hapticSelection, hapticLight } from '@/services/haptics';
 
-import { useTheme } from '../../theme/useTheme';
+import { useTheme } from '@/theme/useTheme';
 import { Card } from '../ui/Card';
 import { Badge } from '../ui/Badge';
 import { PressableScale } from '../ui/PressableScale';
@@ -12,7 +12,7 @@ import {
   DayRangeInfo,
   formatLocalDate,
   parseLocalDate,
-} from '../../domain/calendar/universalCalendarEngine';
+} from '@/domain/calendar/universalCalendarEngine';
 import { PhaseConfig } from './SelectedDateOverviewCard';
 
 export interface SingleDayDetailViewProps {

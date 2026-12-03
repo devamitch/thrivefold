@@ -2,13 +2,13 @@ import { useRouter } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { Toggle } from '../../../components/ui/Toggle';
-import { APPROVED_CHIPS } from '../../../domain/chips/catalog';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { Toggle } from '@/components/ui/Toggle';
+import { APPROVED_CHIPS } from '@/domain/chips/catalog';
 import {
   AGE_BANDS,
   INTENTION_LABEL,
@@ -21,9 +21,9 @@ import {
   type DatingGender,
   type DatingIntention,
   type DatingPace,
-} from '../../../services/supabase/dating';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+} from '@/services/supabase/dating';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const GENDERS: { id: DatingGender; label: string }[] = [
   { id: 'woman', label: 'Woman' },

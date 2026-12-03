@@ -1,4 +1,4 @@
-import { FACE_ROUTINE, averageMeasures, initialRep, measureFace, movement, stepRep } from '../../src/domain/vision/faceExercises';
+import { FACE_ROUTINE, averageMeasures, initialRep, measureFace, movement, stepRep } from '@/domain/vision/faceExercises';
 
 /** A synthetic face array: 118 points at 0.5,0.5 with the measured ones placed. */
 function face(over: Record<number, [number, number]>): number[] {
@@ -60,7 +60,7 @@ describe('face exercises', () => {
   });
 });
 
-import { pursuitScore } from '../../src/domain/vision/faceExercises';
+import { pursuitScore } from '@/domain/vision/faceExercises';
 
 test('pursuit score is high when gaze follows the target and low when it does not', () => {
   const follow = Array.from({ length: 120 }, (_, i) => ({ target: Math.sin(i / 10), gaze: 0.5 + 0.1 * Math.sin(i / 10) }));

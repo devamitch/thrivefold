@@ -1,22 +1,22 @@
 import { Ionicons } from '@expo/vector-icons';
-import { hapticSelection, hapticSuccess } from '../../../services/haptics';
+import { hapticSelection, hapticSuccess } from '@/services/haptics';
 import { Link, useLocalSearchParams, useRouter, type Href } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { Badge } from '../../../components/ui/Badge';
-import { Button } from '../../../components/ui/Button';
-import { Card } from '../../../components/ui/Card';
-import { Chip } from '../../../components/ui/Chip';
-import { Header } from '../../../components/ui/Header';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenWrapper } from '../../../components/ui/ScreenWrapper';
-import { SquircleSurface } from '../../../components/ui/SquircleSurface';
-import { APPROVED_CHIPS, type ChipCategory } from '../../../domain/chips/catalog';
-import { STAMP_CATALOG } from '../../../domain/letters/stampCatalog';
-import { letterErrorText, useSendLetter } from '../../../services/supabase/letters';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
+import { Badge } from '@/components/ui/Badge';
+import { Button } from '@/components/ui/Button';
+import { Card } from '@/components/ui/Card';
+import { Chip } from '@/components/ui/Chip';
+import { Header } from '@/components/ui/Header';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenWrapper } from '@/components/ui/ScreenWrapper';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
+import { APPROVED_CHIPS, type ChipCategory } from '@/domain/chips/catalog';
+import { STAMP_CATALOG } from '@/domain/letters/stampCatalog';
+import { letterErrorText, useSendLetter } from '@/services/supabase/letters';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 const MAX_CARDS = 5;
 

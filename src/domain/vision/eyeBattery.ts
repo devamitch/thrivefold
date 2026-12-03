@@ -9,7 +9,7 @@
  *     and time spent away from screen (idle recharge).
  */
 
-import { syncKeyValueStorage } from '../../stores/persistStorage';
+import { syncKeyValueStorage } from '@/stores/persistStorage';
 
 export const BATTERY_VERSION = 'battery-1.0.0';
 

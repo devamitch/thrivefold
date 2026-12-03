@@ -1,15 +1,15 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { Link, useRouter, type Href } from 'expo-router';
 import React, { useEffect } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { OnboardingScaffold } from '../../components/onboarding/OnboardingScaffold';
-import { Card } from '../../components/ui/Card';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
-import { TERMS_VERSION } from '../../domain/legal/terms';
-import { PressableScale } from '../../components/ui/PressableScale';
+import { OnboardingScaffold } from '@/components/onboarding/OnboardingScaffold';
+import { Card } from '@/components/ui/Card';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { TERMS_VERSION } from '@/domain/legal/terms';
+import { PressableScale } from '@/components/ui/PressableScale';
 
 const POINTS = [
   {

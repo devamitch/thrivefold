@@ -10,22 +10,22 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
-import { BetaSessionHistory } from '../../../components/beta/BetaSessionHistory';
-import { AppHeader } from '../../../components/ui/AppHeader';
-import { BetaBadge } from '../../../components/ui/Badge';
-import { Chip } from '../../../components/ui/Chip';
-import { PressableScale } from '../../../components/ui/PressableScale';
-import { ScreenContainer } from '../../../components/ui/ScreenContainer';
-import { PATTERNS, breathAt, type BreathPattern, type BreathPhase } from '../../../domain/wellbeing/breathing';
-import { coachVoice } from '../../../services/ai/coachVoice';
-import { hapticSelection } from '../../../services/haptics';
-import type { BetaSessionKind } from '../../../stores/slices/appSlice';
-import { useRootStore } from '../../../stores/useRootStore';
-import { useTheme } from '../../../theme/useTheme';
-import { recordBetaSession } from '../../../services/beta/recordSession';
-import { BetaHero } from '../../../components/beta/BetaHero';
-import { getSanctuaryIllustration } from '../../../utils/illustrationResolver';
-import { CoachGuide } from '../../../components/beta/CoachGuide';
+import { BetaSessionHistory } from '@/components/beta/BetaSessionHistory';
+import { AppHeader } from '@/components/ui/AppHeader';
+import { BetaBadge } from '@/components/ui/Badge';
+import { Chip } from '@/components/ui/Chip';
+import { PressableScale } from '@/components/ui/PressableScale';
+import { ScreenContainer } from '@/components/ui/ScreenContainer';
+import { PATTERNS, breathAt, type BreathPattern, type BreathPhase } from '@/domain/wellbeing/breathing';
+import { coachVoice } from '@/services/ai/coachVoice';
+import { hapticSelection } from '@/services/haptics';
+import type { BetaSessionKind } from '@/stores/slices/appSlice';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
+import { recordBetaSession } from '@/services/beta/recordSession';
+import { BetaHero } from '@/components/beta/BetaHero';
+import { getSanctuaryIllustration } from '@/utils/illustrationResolver';
+import { CoachGuide } from '@/components/beta/CoachGuide';
 
 const KINDS: BetaSessionKind[] = ['breathing'];
 const LENGTHS = [1, 3, 5];

@@ -1,15 +1,15 @@
-import { SquircleSurface } from '../../components/ui/SquircleSurface';
+import { SquircleSurface } from '@/components/ui/SquircleSurface';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { BaselineQuestions } from '../../components/onboarding/BaselineQuestions';
-import { OnboardingScaffold } from '../../components/onboarding/OnboardingScaffold';
-import { Card } from '../../components/ui/Card';
-import { fitFor } from '../../domain/game/setupProfile';
-import { useRootStore } from '../../stores/useRootStore';
-import { useTheme } from '../../theme/useTheme';
+import { BaselineQuestions } from '@/components/onboarding/BaselineQuestions';
+import { OnboardingScaffold } from '@/components/onboarding/OnboardingScaffold';
+import { Card } from '@/components/ui/Card';
+import { fitFor } from '@/domain/game/setupProfile';
+import { useRootStore } from '@/stores/useRootStore';
+import { useTheme } from '@/theme/useTheme';
 
 /**
  * Where the person is today, in four taps. The answers only shape quest length, difficulty
