@@ -130,6 +130,7 @@ interface LocalAINative {
   dmEnqueue?(url: string, fileName: string, title: string): number;
   dmQuery?(id: number): DurableDownloadState;
   dmRemove?(id: number): boolean;
+  dmInstallModel?(localUri: string, modelId: string, expectedSizeBytes: number, expectedSha256: string): Promise<{ filePath: string; sizeBytes: number }>;
   listCachedModels(): CachedModelFile[];
   deleteCachedModel(fileName: string): boolean;
   isLoaded(): boolean;
@@ -159,6 +160,15 @@ interface LocalAINative {
   computeTermFrequencies(text: string): Record<string, number>;
   extractDocumentText?(uri: string, mime: string | null, script: string | null): Promise<ExtractedDocument>;
   translateText?(text: string, target: string, source: string | null): Promise<{ text: string; source: string; target: string }>;
+
+  getSafStatus?(): SafStatus;
+  pickSafModelDirectory?(): Promise<SafStatus & { cancelled?: boolean }>;
+  scanSafModels?(): Promise<SafDiscoveredModel[]>;
+  stageSafModelToRuntime?(safUri: string, modelId: string, expectedSizeBytes: number, expectedSha256: string): Promise<{ filePath: string; sizeBytes: number }>;
+  migrateLocalModelToSaf?(localPath: string, modelId: string, expectedSha256?: string | null): Promise<{ modelId: string; version: string; safUri: string; alreadyPresent: boolean }>;
+  startSafDownload?(modelId: string, version: string, url: string, title: string, expectedSizeBytes: number, expectedSha256: string): string;
+  getSafDownloadStatus?(modelId: string, version: string): SafDownloadStatus;
+  cancelSafDownload?(modelId: string, version: string): boolean;
 
   addListener(eventName: string, listener: (event: unknown) => void): { remove: () => void };
   removeAllListeners(eventName: string): void;
@@ -438,6 +448,75 @@ export const DurableDownloads = native?.dmEnqueue
       enqueue: (url: string, fileName: string, title: string) => native.dmEnqueue!(url, fileName, title),
       query: (id: number): DurableDownloadState => native.dmQuery!(id),
       remove: (id: number) => native.dmRemove!(id),
+      installModel: native.dmInstallModel
+        ? (localUri: string, modelId: string, expectedSizeBytes: number, expectedSha256: string) =>
+            native.dmInstallModel!(localUri, modelId, expectedSizeBytes, expectedSha256)
+        : undefined,
+    }
+  : null;
+
+export interface SafStatus {
+  connected: boolean;
+  treeUri?: string | null;
+  available: boolean;
+  availableBytes: number;
+}
+
+export interface SafDiscoveredModel {
+  modelId: string;
+  version: string;
+  fileName: string;
+  sizeBytes: number;
+  expectedSizeBytes: number;
+  sha256: string;
+  state: string;
+  safUri?: string | null;
+  fileValid: boolean;
+  runtimeStaged: boolean;
+  runtimePath: string;
+}
+
+export interface SafDownloadStatus {
+  modelId: string;
+  version: string;
+  state: string;
+  bytesDownloaded: number;
+  totalBytes: number;
+  error?: string | null;
+  safUri?: string | null;
+}
+
+export interface SafDownloadProgressEvent {
+  modelId: string;
+  version: string;
+  bytesDownloaded: number;
+  totalBytes: number;
+  state: string;
+  error?: string | null;
+  safUri?: string | null;
+}
+
+/**
+ * Persistent SAF AI Model Library (survives app uninstall/reinstall).
+ * Null on platforms or older native builds without SAF support.
+ */
+export const SafModelLibrary = native?.getSafStatus
+  ? {
+      getStatus: (): SafStatus => native.getSafStatus!(),
+      pickDirectory: () => native.pickSafModelDirectory!(),
+      scanModels: (): Promise<SafDiscoveredModel[]> => native.scanSafModels!(),
+      stageToRuntime: (safUri: string, modelId: string, expectedSizeBytes: number, expectedSha256: string) =>
+        native.stageSafModelToRuntime!(safUri, modelId, expectedSizeBytes, expectedSha256),
+      migrateLocalModel: (localPath: string, modelId: string, expectedSha256?: string | null) =>
+        native.migrateLocalModelToSaf!(localPath, modelId, expectedSha256 ?? null),
+      startDownload: (modelId: string, version: string, url: string, title: string, expectedSizeBytes: number, expectedSha256: string) =>
+        native.startSafDownload!(modelId, version, url, title, expectedSizeBytes, expectedSha256),
+      getDownloadStatus: (modelId: string, version: string): SafDownloadStatus =>
+        native.getSafDownloadStatus!(modelId, version),
+      cancelDownload: (modelId: string, version: string): boolean =>
+        native.cancelSafDownload!(modelId, version),
+      onDownloadProgress: (cb: (event: SafDownloadProgressEvent) => void): { remove: () => void } =>
+        native.addListener('onSafDownloadProgress', cb as (e: unknown) => void),
     }
   : null;
 

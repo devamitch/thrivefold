@@ -1,5 +1,7 @@
 package expo.modules.localai
 
+import android.app.Activity
+import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import expo.modules.kotlin.Promise
@@ -9,6 +11,7 @@ import kotlinx.coroutines.launch
 import java.io.File
 
 private const val TAG = "AnvaykoshAIModule"
+private const val REQUEST_SAF_TREE = 9482
 
 /**
  * Anvaykosh AI Native Expo Module.
@@ -24,6 +27,21 @@ private const val TAG = "AnvaykoshAIModule"
 class LocalAIModule : Module() {
 
   private val engine = AnvaykoshAiEngine()
+  private var pendingSafPromise: Promise? = null
+  private val safListener = object : SafDownloadCoordinator.Listener {
+    override fun onDownloadEvent(event: Map<String, Any?>) {
+      val bundle = Bundle().apply {
+        putString("modelId", event["modelId"] as? String ?: "")
+        putString("version", event["version"] as? String ?: "")
+        putDouble("bytesDownloaded", ((event["bytesDownloaded"] as? Number)?.toDouble() ?: 0.0))
+        putDouble("totalBytes", ((event["totalBytes"] as? Number)?.toDouble() ?: 0.0))
+        putString("state", event["state"] as? String ?: "")
+        (event["error"] as? String)?.let { putString("error", it) }
+        (event["safUri"] as? String)?.let { putString("safUri", it) }
+      }
+      runCatching { sendEvent("onSafDownloadProgress", bundle) }
+    }
+  }
 
   override fun definition() = ModuleDefinition {
     Name("LocalAI")
@@ -32,8 +50,41 @@ class LocalAIModule : Module() {
       "onToken",
       "onStreamComplete",
       "onStreamError",
-      "onModelLoadProgress"
+      "onModelLoadProgress",
+      "onSafDownloadProgress"
     )
+
+    OnCreate {
+      SafDownloadCoordinator.addListener(safListener)
+    }
+
+    OnDestroy {
+      SafDownloadCoordinator.removeListener(safListener)
+    }
+
+    OnActivityResult { _, payload ->
+      if (payload.requestCode == REQUEST_SAF_TREE) {
+        val promise = pendingSafPromise
+        pendingSafPromise = null
+        if (promise == null) return@OnActivityResult
+        if (payload.resultCode != Activity.RESULT_OK || payload.data?.data == null) {
+          promise.resolve(mapOf("cancelled" to true, "connected" to false))
+          return@OnActivityResult
+        }
+        val ctx = appContext.reactContext
+        val uri = payload.data?.data
+        if (ctx == null || uri == null) {
+          promise.reject("CONTEXT_NULL", "ReactContext is unavailable", null)
+          return@OnActivityResult
+        }
+        try {
+          val status = SafModelStorage.saveTreeUri(ctx, uri)
+          promise.resolve(status + ("cancelled" to false))
+        } catch (e: Throwable) {
+          promise.reject("SAF_PICK_FAILED", e.message ?: "Selected folder cannot be used", e)
+        }
+      }
+    }
 
     Constant("isSupported") { true }
     Constant("nativeEngine") { "Anvaykosh AI (Llamatik/llama.cpp)" }
@@ -82,11 +133,12 @@ class LocalAIModule : Module() {
      */
     // ---- Durable downloads through Android's DownloadManager: they keep going after the app is
     // closed or killed, and survive restarts. Files land in this app's own external files folder
-    // (removed on uninstall); JS verifies the SHA-256 and moves the file into place.
+    // (removed on uninstall); native verifies size + SHA-256 and atomically promotes into filesDir.
     Function("dmEnqueue") { url: String, fileName: String, title: String ->
       val ctx = appContext.reactContext ?: throw IllegalStateException("No context")
       val dm = ctx.getSystemService(android.content.Context.DOWNLOAD_SERVICE) as android.app.DownloadManager
       val dir = ctx.getExternalFilesDir("model_downloads") ?: throw IllegalStateException("No storage")
+      if (!dir.exists()) dir.mkdirs()
       File(dir, fileName).delete()
       val req = android.app.DownloadManager.Request(android.net.Uri.parse(url))
         .setTitle(title)
@@ -95,7 +147,9 @@ class LocalAIModule : Module() {
         .setDestinationInExternalFilesDir(ctx, "model_downloads", fileName)
         .setAllowedOverMetered(true)
         .setAllowedOverRoaming(false)
-      dm.enqueue(req).toDouble()
+      val id = dm.enqueue(req)
+      Log.i(TAG, "DownloadManager enqueued id=$id fileName=$fileName")
+      id.toDouble()
     }
 
     Function("dmQuery") { id: Double ->
@@ -129,7 +183,75 @@ class LocalAIModule : Module() {
     Function("dmRemove") { id: Double ->
       val ctx = appContext.reactContext ?: return@Function false
       val dm = ctx.getSystemService(android.content.Context.DOWNLOAD_SERVICE) as android.app.DownloadManager
+      Log.i(TAG, "DownloadManager removing id=${id.toLong()}")
       dm.remove(id.toLong()) > 0
+    }
+
+    AsyncFunction("dmInstallModel") { localUri: String, modelId: String, expectedSizeBytes: Double, expectedSha256: String, promise: Promise ->
+      val ctx = appContext.reactContext
+      if (ctx == null) {
+        promise.reject("CONTEXT_NULL", "ReactContext is not available", null)
+        return@AsyncFunction
+      }
+      engine.scope.launch {
+        try {
+          val modelsDir = AssetModelExtractor.getModelsDirectory(ctx)
+          val stageFile = File(modelsDir, "$modelId.install.tmp")
+          val finalFile = File(modelsDir, "$modelId.gguf")
+          if (stageFile.exists()) stageFile.delete()
+
+          val parsedUri = android.net.Uri.parse(localUri)
+          if (parsedUri.scheme == "content") {
+            ctx.contentResolver.openInputStream(parsedUri)?.use { input ->
+              stageFile.outputStream().use { out ->
+                input.copyTo(out, bufferSize = 64 * 1024)
+              }
+            } ?: throw IllegalStateException("Unable to open DownloadManager content URI: $localUri")
+          } else {
+            val srcFile = File(localUri.removePrefix("file://"))
+            if (!srcFile.exists() || !srcFile.isFile) {
+              throw IllegalStateException("Downloaded file not found at ${srcFile.absolutePath}")
+            }
+            srcFile.inputStream().use { input ->
+              stageFile.outputStream().use { out ->
+                input.copyTo(out, bufferSize = 64 * 1024)
+              }
+            }
+          }
+
+          val actualSize = stageFile.length()
+          val expSize = expectedSizeBytes.toLong()
+          if (actualSize <= 0 || (expSize > 0 && kotlin.math.abs(actualSize - expSize) > expSize * 0.01)) {
+            stageFile.delete()
+            throw IllegalStateException("Downloaded model size mismatch: actual=$actualSize expected=$expSize")
+          }
+
+          if (expectedSha256.isNotBlank()) {
+            val actualHash = AssetModelExtractor.computeSha256(stageFile)
+            if (!actualHash.equals(expectedSha256.trim(), ignoreCase = true)) {
+              stageFile.delete()
+              throw IllegalStateException("Model SHA-256 mismatch: actual=$actualHash expected=$expectedSha256")
+            }
+          }
+
+          if (finalFile.exists()) finalFile.delete()
+          if (!stageFile.renameTo(finalFile)) {
+            stageFile.copyTo(finalFile, overwrite = true)
+            stageFile.delete()
+          }
+
+          Log.i(TAG, "Atomically installed model $modelId (${finalFile.length()} bytes) at ${finalFile.absolutePath}")
+          promise.resolve(
+            mapOf(
+              "filePath" to finalFile.absolutePath,
+              "sizeBytes" to finalFile.length().toDouble()
+            )
+          )
+        } catch (e: Throwable) {
+          Log.e(TAG, "dmInstallModel failed for $modelId: ${e.message}", e)
+          promise.reject("INSTALL_FAILED", e.message ?: "Failed to install model", e)
+        }
+      }
     }
 
     AsyncFunction("verifyModelChecksum") { filePath: String, expectedSha256: String, promise: Promise ->
@@ -421,6 +543,98 @@ class LocalAIModule : Module() {
      */
     Function("computeTermFrequencies") { text: String ->
       AnvaykoshDocumentProcessor.computeTermFrequencies(text)
+    }
+
+    // ---- Persistent SAF AI Model Library (survives uninstall/reinstall) ----
+
+    Function("getSafStatus") {
+      val ctx = appContext.reactContext ?: return@Function mapOf("connected" to false, "available" to false, "availableBytes" to 0L)
+      SafModelStorage.getSafStatus(ctx)
+    }
+
+    AsyncFunction("pickSafModelDirectory") { promise: Promise ->
+      val activity = appContext.currentActivity
+      if (activity == null) {
+        promise.reject("NO_ACTIVITY", "Current activity is unavailable", null)
+        return@AsyncFunction
+      }
+      if (pendingSafPromise != null) {
+        promise.reject("PICKER_BUSY", "Folder picker is already open", null)
+        return@AsyncFunction
+      }
+      pendingSafPromise = promise
+      val intent = Intent(Intent.ACTION_OPEN_DOCUMENT_TREE).apply {
+        addFlags(
+          Intent.FLAG_GRANT_READ_URI_PERMISSION or
+            Intent.FLAG_GRANT_WRITE_URI_PERMISSION or
+            Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION or
+            Intent.FLAG_GRANT_PREFIX_URI_PERMISSION
+        )
+      }
+      activity.startActivityForResult(intent, REQUEST_SAF_TREE)
+    }
+
+    AsyncFunction("scanSafModels") { promise: Promise ->
+      val ctx = appContext.reactContext
+      if (ctx == null) {
+        promise.reject("CONTEXT_NULL", "ReactContext is unavailable", null)
+        return@AsyncFunction
+      }
+      engine.scope.launch {
+        try {
+          promise.resolve(SafModelStorage.scanSafModels(ctx))
+        } catch (e: Throwable) {
+          promise.reject("SAF_SCAN_FAILED", e.message ?: "Failed to scan SAF model library", e)
+        }
+      }
+    }
+
+    AsyncFunction("stageSafModelToRuntime") { safUri: String, modelId: String, expectedSizeBytes: Double, expectedSha256: String, promise: Promise ->
+      val ctx = appContext.reactContext
+      if (ctx == null) {
+        promise.reject("CONTEXT_NULL", "ReactContext is unavailable", null)
+        return@AsyncFunction
+      }
+      engine.scope.launch {
+        try {
+          val file = SafModelStorage.stageModelToRuntime(ctx, safUri, modelId, expectedSizeBytes.toLong(), expectedSha256)
+          promise.resolve(mapOf("filePath" to file.absolutePath, "sizeBytes" to file.length().toDouble()))
+        } catch (e: Throwable) {
+          promise.reject("SAF_STAGE_FAILED", e.message ?: "Failed to stage model to runtime", e)
+        }
+      }
+    }
+
+    AsyncFunction("migrateLocalModelToSaf") { localPath: String, modelId: String, expectedSha256: String?, promise: Promise ->
+      val ctx = appContext.reactContext
+      if (ctx == null) {
+        promise.reject("CONTEXT_NULL", "ReactContext is unavailable", null)
+        return@AsyncFunction
+      }
+      engine.scope.launch {
+        try {
+          val file = File(localPath.removePrefix("file://"))
+          promise.resolve(SafModelStorage.migrateLocalModelToSaf(ctx, file, modelId, expectedSha256))
+        } catch (e: Throwable) {
+          promise.reject("SAF_MIGRATE_FAILED", e.message ?: "Failed to migrate model to SAF", e)
+        }
+      }
+    }
+
+    Function("startSafDownload") { modelId: String, version: String, url: String, title: String, expectedSizeBytes: Double, expectedSha256: String ->
+      val ctx = appContext.reactContext ?: throw IllegalStateException("ReactContext is unavailable")
+      SafDownloadCoordinator.enqueueDownload(ctx, modelId, version, url, title, expectedSizeBytes.toLong(), expectedSha256)
+    }
+
+    Function("getSafDownloadStatus") { modelId: String, version: String ->
+      val ctx = appContext.reactContext ?: return@Function mapOf("state" to "IDLE")
+      SafDownloadCoordinator.getStatus(ctx, modelId, version)
+    }
+
+    Function("cancelSafDownload") { modelId: String, version: String ->
+      val ctx = appContext.reactContext ?: return@Function false
+      SafDownloadCoordinator.cancelDownload(ctx, modelId, version)
+      true
     }
 
     OnActivityDestroys {
