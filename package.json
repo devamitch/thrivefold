@@ -22,8 +22,8 @@
     "build:bundle": "cd android && ./gradlew bundleRelease",
     "build:apk": "cd android && ./gradlew assembleRelease",
     "submit:play": "eas submit --platform android --latest",
-    "ota:preview": "eas update --channel preview --auto",
-    "ota:production": "eas update --channel production --auto",
+    "ota:preview": "eas update --channel preview --environment preview --auto",
+    "ota:production": "eas update --channel production --environment production --auto",
     "workflow:create": "eas workflow:run create-production-builds.yml",
     "workflow:submit": "eas workflow:run submit-build.yml",
     "workflow:release": "eas workflow:run production.yml"
