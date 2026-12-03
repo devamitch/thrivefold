@@ -1,0 +1,23 @@
+name: OTA Production Update
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  validate:
+    name: Validate JS/TS before Production OTA
+    steps:
+      - uses: eas/checkout
+      - uses: eas/use_pnpm
+      - uses: eas/install_node_modules
+      - run: pnpm compile
+      - run: pnpm lint
+      - run: pnpm test --runInBand
+
+  publish_production_update:
+    name: Publish Production OTA Update
+    type: update
+    needs: [validate]
+    params:
+      branch: production
+      platform: all

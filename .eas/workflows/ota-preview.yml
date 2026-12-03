@@ -1,0 +1,26 @@
+name: OTA Preview Update
+
+on:
+  push:
+    branches:
+      - preview
+  workflow_dispatch: {}
+
+jobs:
+  validate:
+    name: Validate JS/TS before OTA
+    steps:
+      - uses: eas/checkout
+      - uses: eas/use_pnpm
+      - uses: eas/install_node_modules
+      - run: pnpm compile
+      - run: pnpm lint
+      - run: pnpm test --runInBand
+
+  publish_preview_update:
+    name: Publish Preview OTA Update
+    type: update
+    needs: [validate]
+    params:
+      branch: preview
+      platform: all

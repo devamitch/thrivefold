@@ -22,10 +22,8 @@
     "build:bundle": "cd android && ./gradlew bundleRelease",
     "build:apk": "cd android && ./gradlew assembleRelease",
     "submit:play": "eas submit --platform android --latest",
-    "fastlane:build": "bundle exec fastlane android build",
-    "fastlane:internal": "bundle exec fastlane android internal",
-    "fastlane:beta": "bundle exec fastlane android beta",
-    "fastlane:release": "bundle exec fastlane android release",
+    "ota:preview": "eas update --channel preview --auto",
+    "ota:production": "eas update --channel production --auto",
     "workflow:create": "eas workflow:run create-production-builds.yml",
     "workflow:submit": "eas workflow:run submit-build.yml",
     "workflow:release": "eas workflow:run production.yml"

@@ -1,0 +1,20 @@
+name: PR Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    name: TypeScript, ESLint, and Jest
+    steps:
+      - uses: eas/checkout
+      - uses: eas/use_pnpm
+      - uses: eas/install_node_modules
+      - name: TypeScript check
+        run: pnpm compile
+      - name: ESLint check
+        run: pnpm lint
+      - name: Jest unit tests
+        run: pnpm test --runInBand

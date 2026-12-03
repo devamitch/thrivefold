@@ -1,0 +1,35 @@
+name: Android Build and Play Submit
+
+on:
+  workflow_dispatch:
+    inputs:
+      submit_profile:
+        type: string
+        default: internal
+
+jobs:
+  validate:
+    name: Validate JS/TS before Android Build
+    steps:
+      - uses: eas/checkout
+      - uses: eas/use_pnpm
+      - uses: eas/install_node_modules
+      - run: pnpm compile
+      - run: pnpm lint
+      - run: pnpm test --runInBand
+
+  build_android:
+    name: Build Android Production AAB
+    type: build
+    needs: [validate]
+    params:
+      platform: android
+      profile: production
+
+  submit_android:
+    name: Submit Android AAB to Google Play
+    type: submit
+    needs: [build_android]
+    params:
+      build_id: ${{ needs.build_android.outputs.build_id }}
+      profile: ${{ inputs.submit_profile }}
