@@ -16,7 +16,6 @@ import { AchievementModal } from '../components/ui/AchievementModal';
 import { CustomAlert } from '../components/ui/CustomAlert';
 import { MindfulNotificationBanner } from '../components/ui/MindfulNotificationBanner';
 import { PERSIST_MAX_AGE, queryClient, queryPersister } from '../services/supabase/queryClient';
-import { startOtaUpdateMonitor } from '../services/updates/otaUpdateService';
 import * as Notifications from 'expo-notifications';
 
 // Global notification handler for alarm-clock style alerts
@@ -44,8 +43,6 @@ export default function RootLayout() {
   useEffect(() => {
     resetDailyQuotaIfNewDay();
   }, [resetDailyQuotaIfNewDay]);
-
-  useEffect(() => startOtaUpdateMonitor(), []);
 
   return (
     <PersistQueryClientProvider

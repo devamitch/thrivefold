@@ -1,4 +1,4 @@
-import { checkForUpdateInteractive, getOtaDiagnostics } from '@/services/updates/otaUpdateService';
+import * as Updates from 'expo-updates';
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { Link, useRouter, type Href } from 'expo-router';
@@ -75,18 +75,27 @@ export default function SettingsScreen() {
 
   // Expo Updates state
   const [checkingUpdates, setCheckingUpdates] = useState(false);
-  const [updateStatusText, setUpdateStatusText] = useState<string | null>(() => {
-    const diag = getOtaDiagnostics();
-    if (!diag.isEnabled) return null;
-    return diag.channel ? `Channel: ${diag.channel} (${diag.runtimeVersion ?? 'v?'})` : null;
-  });
+  const [updateStatusText, setUpdateStatusText] = useState<string | null>(null);
 
   const handleCheckUpdates = async () => {
+    if (__DEV__) {
+      setUpdateStatusText('Updates are disabled in development mode');
+      return;
+    }
     try {
       setCheckingUpdates(true);
       setUpdateStatusText('Checking for updates...');
-      const result = await checkForUpdateInteractive();
-      setUpdateStatusText(result.message);
+      const check = await Updates.checkForUpdateAsync();
+      if (check.isAvailable) {
+        setUpdateStatusText('Downloading update...');
+        await Updates.fetchUpdateAsync();
+        setUpdateStatusText('Update ready. Restarting app...');
+        await Updates.reloadAsync();
+      } else {
+        setUpdateStatusText('Up to date');
+      }
+    } catch (e) {
+      setUpdateStatusText('Could not check updates');
     } finally {
       setCheckingUpdates(false);
     }
