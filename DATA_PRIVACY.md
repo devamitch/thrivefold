@@ -24,6 +24,16 @@ that every integration has been independently audited.
   to enable it in Privacy and data.
 - Cloud AI is off by default and requires consent. Connected health services run only after the
   person connects them and grants the requested access.
+- Location is optional and off by default:
+  - When the person requests nearby emergency medical care (`findNearbyEmergencyCare`), the phone
+    sends the current GPS coordinates ephemerally to OpenStreetMap Overpass (`overpass-api.de`) to
+    locate nearby hospitals/clinics, or to the platform Geocoder (`reverseGeocodeAsync`) to resolve
+    the country emergency number. Thrivefold does not store or transmit GPS coordinates to its own
+    servers.
+  - When the person taps "Share my location" in Trip check-in, the app opens their SMS app with a
+    draft Google Maps link; Thrivefold's backend never receives it.
+  - On Android versions below 12, Bluetooth heart-rate scanning requests location permission as
+    required by the OS for local BLE discovery; no location data is collected or transmitted.
 - Social features remain gated until real age assurance, consent, and server-side safeguards are
   available. The shared AnvayKosh identity, vault, connect, and sync services are not live.
 
