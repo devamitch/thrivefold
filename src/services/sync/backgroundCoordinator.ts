@@ -53,7 +53,7 @@ async function isOnline(): Promise<boolean> {
     const net = await Network.getNetworkStateAsync();
     return Boolean(net.isConnected) && net.isInternetReachable !== false;
   } catch {
-    return true;
+    return false;
   }
 }
 

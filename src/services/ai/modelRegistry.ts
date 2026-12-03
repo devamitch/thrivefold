@@ -281,6 +281,37 @@ export async function discoverInstalledModels(): Promise<{
             }
           }
         }
+
+        // Also copy-verify-register any user-imported GGUF models not yet in SAF (retaining originals).
+        for (const item of imported) {
+          if (item.sizeMb <= 0) continue;
+          const alreadyInSaf = safModels.some((sm) => sm.modelId === item.id && sm.fileValid);
+          if (!alreadyInSaf) {
+            try {
+              const path = importedPath(item.fileName);
+              const migrated = await SafModelLibrary.migrateLocalModel(path, item.id, null);
+              reg.models[item.id] = {
+                ...reg.models[item.id],
+                modelId: item.id,
+                version: migrated.version,
+                filePath: path,
+                safUri: migrated.safUri,
+                installState: 'MODEL_REGISTERED',
+                sizeBytes: item.sizeMb * 1048576,
+                expectedSizeBytes: item.sizeMb * 1048576,
+                sha256: reg.models[item.id]?.sha256 ?? null,
+                status: 'installed',
+                installedAt: reg.models[item.id]?.installedAt ?? now,
+                lastVerifiedAt: now,
+                errorMessage: null,
+              };
+              dirty = true;
+              log(`Migrated imported model ${item.id} to SAF (original retained)`);
+            } catch (e) {
+              log(`SAF migration skipped/deferred for ${item.id}`, e instanceof Error ? e.message : String(e));
+            }
+          }
+        }
       }
     } catch (e) {
       log('SAF discovery error', e instanceof Error ? e.message : String(e));
